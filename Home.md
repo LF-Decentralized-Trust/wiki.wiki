@@ -1,4 +1,6 @@
-Welcome to the LF Decentralized Trust wiki.  This is currently a place for us to try out how the wiki feature of Github works.  If you'd like to get access and try it out yourself, send us an email at community-architects@lfdecentralizedtrust.org.
+Welcome to the LF Decentralized Trust wiki.  There is information here about all of the activities that are happening the community and you are welcome to get involved with anything that looks interesting. We just ask that you follow our [Code of Conduct](https://lf-decentralized-trust.github.io/governance/governing-documents/code-of-conduct.html) when participating in a call, in a discussion online or in an in-person community event.
+
+If you have any questions about the wiki or the community, send us an email at community-architects@lfdecentralizedtrust.org.
 
 # Graduated Projects
 

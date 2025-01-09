@@ -2,6 +2,7 @@ Workshops are in depth technical events that show you how to get started using a
 
 ### Upcoming Workshops
 
+* [Unleash the Power of Hiero: A Developer’s Guide to Our SDKs](https://zoom.us/meeting/register/2GokuipCQvS9-QgQuCGDNA) on February 13, 2025 at 9 AM Pacific
 * More workshops to be scheduled soon.
 
 ### Completed Workshops

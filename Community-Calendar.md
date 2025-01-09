@@ -1,0 +1,3 @@
+As an open source community, all of the community calls that happen at LF Decentralized Trust are open for anyone to join.  If you're interested in something that is happening in the community, please feel free to attend any of the calls that look interesting.  We just ask that you follow our [Code of Conduct](https://lf-decentralized-trust.github.io/governance/governing-documents/code-of-conduct.html) when participating in a call.
+
+You can find the LFDT Community Calendar at: https://zoom-lfx.platform.linuxfoundation.org/meetings/lf-decentralized-trust?view=week

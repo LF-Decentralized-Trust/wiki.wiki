@@ -9,7 +9,7 @@ LF Decentralized Trust Regional Chapters are organized groups of community membe
 
 # Proposed Chapters
 
-* Arabian Chapter
+* [Arabian Chapter](https://docs.google.com/document/d/1wxjTm8510UMNNES6VEc5iQdAXSkxjrOJuwKA1vEf2ZE/edit?tab=t.0#heading=h.jz631hmc3asz)
 * European Chapter
 
 # Starting A Chapter
@@ -31,19 +31,19 @@ See below for more information about types of activities a regional chapter coul
 Possible activities for regional chapters to work on include the following, although it should be noted that this will change over time as community members suggest new ways to contribute:
 
 Support local events and organize regional events
-* In order to scale our meetup efforts which are currently being supported by one Hyperledger staff member, we can delegate authority to Regional Leads to support meetups in an area.  They would be empowered to approve new city leaders, but would send requests to remove city leaders (based on some bad behavior) upwards to Hyperledger staff.  This additional bandwidth to support meetups will be critical in an effort to ensure a positive experience for all meetup attendees and for raising the expectations we set for meetup organizers.
+* In order to scale our meetup efforts which are currently being supported by one LFDT staff member, we can delegate authority to Regional Leads to support meetups in an area.  They would be empowered to approve new city leaders, but would send requests to remove city leaders (based on some bad behavior) upwards to LFDT staff.  This additional bandwidth to support meetups will be critical in an effort to ensure a positive experience for all meetup attendees and for raising the expectations we set for meetup organizers.
 * They would also focus on doing things across cities in their region: for example, if there are special guests in the region they can notify the city leaders there and coordinate a "tour".  Or they could run other types of regional events, including bootcamps, work sprints, localization drives, hackathons, etc.
 
 Address region-specific contribution barriers
 
-* Tools: There are examples where tools that are used in the Hyperledger project aren't accessible or used in a region.  For example, community members in China don't use Google Docs so information that is posted there is not available to them.  Identifying these hurdles and working with Hyperledger staff is a very important function.
-* Time zones: Many aspects of the Hyperledger community are time-specific and are not equally accessible to everyone.  For instance, the TSC call happens in the middle of the night for many contributors.  Regional Leads can help address this issue – some ideas have already been floated, such as nominating a rotating list of local community members to stay up late to attend an important meeting and acting as a bridge to give input in that meeting and to take notes back to the local community.
-* Language: Many regions of the world do not use English and this becomes a contribution barrier.  Regional Leads can work with Hyperledger staff to address this.  For instance, we may decide to translate technical and marketing material into different languages so this information becomes more accessible in a region and can be placed in region-appropriate channels.  Learn more about available [Translation Opportunities](https://lf-hyperledger.atlassian.net/wiki/spaces/~davidwboswell/pages/19171904/Translation+Opportunities).
+* Tools: There are examples where tools that are used in the LFDT project aren't accessible or used in a region.  For example, community members in China don't use Google Docs so information that is posted there is not available to them.  Identifying these hurdles and working with LFDT staff is a very important function.
+* Time zones: Many aspects of the LFDT community are time-specific and are not equally accessible to everyone.  For instance, the TSC call happens in the middle of the night for many contributors.  Regional Leads can help address this issue – some ideas have already been floated, such as nominating a rotating list of local community members to stay up late to attend an important meeting and acting as a bridge to give input in that meeting and to take notes back to the local community.
+* Language: Many regions of the world do not use English and this becomes a contribution barrier.  Regional Leads can work with LFDT staff to address this.  For instance, we may decide to translate technical and marketing material into different languages so this information becomes more accessible in a region and can be placed in region-appropriate channels.  Learn more about available [Translation Opportunities](https://lf-hyperledger.atlassian.net/wiki/spaces/~davidwboswell/pages/19171904/Translation+Opportunities).
 
 Other contribution opportunities
 
-* Collecting local Hyperledger use cases (collected from local press, local presentations, local networks etc) to share with the wider community through blogs posts, the [Blockchain Showcase](https://www.hyperledger.org/resources/blockchain-showcase) and other appropriate channels.
-* Working with local universities to help them learn more about Hyperledger and to help get students and professors connected to the community
+* Collecting local LFDT use cases (collected from local press, local presentations, local networks etc) to share with the wider community through blogs posts, the [Blockchain Showcase](https://www.hyperledger.org/resources/blockchain-showcase) and other appropriate channels.
+* Working with local universities to help them learn more about LFDT and to help get students and professors connected to the community
 * Please add suggestions and ideas for other ways Regional Leads could contribute...
 
 ## What support is available to regional communities?

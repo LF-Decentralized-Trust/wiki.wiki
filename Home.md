@@ -48,9 +48,11 @@ Note: [Hyperledger Avalon](https://wiki.hyperledger.org/display/avalon), [Hyperl
 
 [Trust Over IP](https://trustoverip.org/) provides a robust, common standard and complete architecture for Internet-scale digital trust. 
 
-# Hyperledger Labs
+# Labs
 
-Hyperledger Labs provides a space (i.e., GitHub repos) where work can easily be started without the creation of a project.  Labs are a good place to experiment and to start to build a community around an idea.  Several Hyperledger projects initially started out as a lab.  Anyone is welcome to [start a new lab](https://github.com/hyperledger-labs/hyperledger-labs.github.io#readme) and you're also welcome to [get involved in any of the existing labs](https://github.com/hyperledger-labs/).
+[LFDT Labs](https://github.com/LF-Decentralized-Trust-labs) provides a space (i.e., GitHub repos) where work can easily be started without the creation of a project.  Labs are a good place to experiment and to start to build a community around an idea.  Several projects initially started out as a lab and then later become official community projects.  Anyone is welcome to [start a new lab](https://lf-decentralized-trust-labs.github.io/) and you're also welcome to contribute to an existing lab.
+
+Note that there are also a number of labs that are in the [Hyperledger Labs](https://github.com/hyperledger-labs/) repositories and have not yet migrated to LFDT Labs.
 
 # Special Interest Groups
 

@@ -65,16 +65,6 @@ Special Interest Groups (SIGs) are industry specific groups of community members
 * [Supply Chain and Trade Finance SIG](https://wiki.hyperledger.org/display/STSIG/)
 * [Telecom SIG](https://wiki.hyperledger.org/display/TCSIG/Telecom+SIG)
 
-# Regional Communities 
-
-Hyperledger is a global community and people contribute from all over the world. In some places community members have organized regional activities for those who share a common geography and/or language. Check out the information below to see how to connect with an existing regional community or [learn how to create a new regional chapter.](https://wiki.hyperledger.org/display/CP/Regional+Chapters)
-
-* [Hyperledger Brazil Chapter](https://wiki.hyperledger.org/display/CP/Hyperledger+Brazil+Chapter)
-* [Technical Working Group China](https://wiki.hyperledger.org/display/TWGC/Technical+Working+Group+China)
-* [Hyperledger India Chapter](https://wiki.hyperledger.org/display/HIRC/Hyperledger+India+Regional+Chapter+Home)
-* [Hyperledger Japan Chapter](https://wiki.hyperledger.org/display/CP/Hyperledger+Japan+Chapter)
-* [Hyperledger Latinoamerica Chapter](https://wiki.hyperledger.org/display/CP/Hyperledger+Latinoamerica)
-
 # Task Forces 
 
-Task Forces are short-term groups created by the [Technical Oversight Committee](https://toc.hyperledger.org/) to focus on specific deliverables.  All Task Forces are open to anyone who is interested in getting involved, so feel free to check out the following groups and join the discussions on Discord and in Task Force calls.  [Learn more about Task Forces](https://wiki.hyperledger.org/display/TF/Task+Forces+Home).
+Task Forces are short-term groups created by the [Technical Advisory Council to focus on specific deliverables.  All Task Forces are open to anyone who is interested in getting involved, so feel free to check out the following groups and join the discussions on Discord and in Task Force calls.  [Learn more about Task Forces](https://wiki.hyperledger.org/display/TF/Task+Forces+Home).

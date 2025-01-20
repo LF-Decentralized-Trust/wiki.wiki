@@ -1,34 +1,28 @@
-This is a guide for those who are interested in running a [Hyperledger meetup](https://www.meetup.com/pro/Hyperledger/). We encourage you to start a meetup in your area if there is not one nearby. If you are interested in becoming a meetup organizer, please read this guide and then [contact us](mailto:meetup@hyperledger.org). 
-
-This is also a living document, so feel free to edit the page to add tips or suggestions and please let us know if there is information you’re looking for that isn’t here.
+This is a guide for anyone interested in running a [LF Decentralized Trust meetup](https://www.meetup.com/pro/lfdt/). If you are interested in becoming a meetup organizer, please read this guide and then [contact us](mailto:meetup@lfdecentralized.org). 
 
 # Becoming a meetup organizer
 
-If you like networking, organizing venues and finding interesting speakers, then you would make a good meetup organizer.
+If you like networking with community members, organizing activities and connecting with interesting speakers, then you would make a good meetup organizer.
 
-The process for being approved as an organizer is simple — after [contacting us](mailto:meetup@hyperledger.org), we’ll find time to speak with you. During that call we’ll make sure that you’re serious about taking on the role and we’ll walk you through the support we offer (this guide also describes the support available).
+The process for being approved as an organizer is simple — after [contacting us](mailto:meetup@lfdecentralized.org), we’ll find time to speak with you. During that call we’ll answer any questions you have about the role and we’ll walk you through the support we offer that is described in this document.
 
-We also encourage you to share responsibilities with others and not do it all yourself. From experience, we’ve found that having 2 or 3 co-organizers for a meetup is ideal and allows you to share tasks and to not get blocked if you become too busy with other things for a period of time.
-
-Please do not create a meetup without the intention of leading the group. While we love to see interest in spreading Hyperledger around the world, the most successful meetup groups have consistent local leadership and representation.
+We also encourage you to share responsibilities with others and not do it all yourself. From experience, we’ve found that having 2 or 3 co-organizers for a group is ideal and allows you to share tasks and to not get blocked if you become too busy with other things for a period of time.
 
 # Using Meetup.com
 
-We will set up a new meetup group on the [meetup.com](http://meetup.com/) site for you and will link it to the other [Hyperledger meetups hosted there](https://www.meetup.com/pro/Hyperledger/). We will name your group after the city or region where you live, such as Hyperledger San Francisco or Hyperledger Morocco. The site has a range of tools you can use to help organize your events. If you’re not familiar with that site, please see [meetup.com's article about using their organizer tools](https://www.meetup.com/help/article/2902451/).
+We will set up a new meetup group on the [LFDT Meetup pro account]((https://www.meetup.com/pro/lfdt/)) if there isn't already a group in your area. We will name your group after the city or region where you live, such as LFDT San Francisco or LFDT Morocco. If there is already a group in your area, we can talk about taking that group over or helping out an existing organizer.
 
-New meetup groups will get created using Hyperledger branding, although you can make changes to the design of your group pages. When posting images and captions for your meetup, please consider using images of the Hyperledger official logo, event speakers and attendees, and the local city and event space as well as including captions that are concise and considerate. Productive posts combine engaging photos with captions that are lively and powerful without resorting to sensationalism. If you have any questions please [contact us](mailto:meetup@hyperledger.org).
+Once your group is created and your set as organizer, you'll have access to a range of tools you can use to help organize your events and connect with group members. If you’re not familiar with that site, please see [meetup.com's article about using their organizer tools](https://www.meetup.com/start/organizing/).
 
-Although we recommend that you use [meetup.com](http://meetup.com/), we do recognize that there may be reasons why using that site isn't the best fit for your local community. For example, [meetup.com](http://meetup.com/) isn't accessible in China so that community uses http://www.huodongxing.com/. Please [contact us](mailto:meetup@hyperledger.org) if you want to discuss other event hosting platforms. Note that these guidelines for running meetups will still apply and that we may also create a group on [meetup.com](http://meetup.com/) to point to where you are hosting your event in order to better promote your activities.
+Although we recommend that you use [meetup.com](http://meetup.com/), we do recognize that there may be reasons why using that site isn't the best fit for your local community. For example, [meetup.com](http://meetup.com/) isn't accessible in China so that community uses http://www.huodongxing.com/. Please [contact us](mailto:meetup@lfdecentralized.org) if you want to discuss other event hosting platforms. Note that these guidelines for running meetups will still apply and that we may also create a group on [meetup.com](http://meetup.com/) to point to where you are hosting your event in order to better promote your activities.
 
 # Collaborating with other organizers
 
-There are over 100 Hyperledger meetup groups around the world and you can tap into the expertise and ideas of other organizers by collaborating with them on the following channels. We encourage you to sign up, introduce yourself and ask any questions you have.
+There are over 180 LFDT meetup groups around the world and you can tap into the expertise and ideas of other organizers by collaborating with them on the following channels. We encourage you to sign up, introduce yourself and ask any questions you have.
 
-    [Mailing list](https://lists.hyperledger.org/g/meetups)
+* [Mailing list](https://lists.hyperledger.org/g/meetups)
 
-    [Meetup chat channel link](https://chat.hyperledger.org/channel/meetup)
-
-    [Google Drive Meetup folder](https://drive.google.com/open?id=1WSTWQEL1U8sI5cAURb7v1tqSvg-7Dpak)
+* [Bi-weekly Meetup organizer call](https://lists.hyperledger.org/g/meetups/calendar)
 
 # Scheduling and promoting meetups
 

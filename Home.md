@@ -43,11 +43,11 @@ These Hyperledger projects are in the incubation phase (see the [Project Lifecyc
 
 [Web3j](https://github.com/hyperledger/web3j) is a highly modular, reactive, type safe Java and Android library for working with Smart Contracts and integrating with clients (nodes) on the Ethereum network.
 
-Note: [Hyperledger Avalon](https://wiki.hyperledger.org/display/avalon), [Hyperledger Burrow](https://wiki.hyperledger.org/display/burrow/Hyperledger+Burrow), [Hyperledger Composer](https://wiki.hyperledger.org/display/composer), [Hyperledger Explorer](https://wiki.hyperledger.org/display/explorer/), [Hyperledger Grid](https://wiki.hyperledger.org/display/GRID/Hyperledger+Grid), [Hyperledger Quilt](https://wiki.hyperledger.org/pages/viewpage.action?pageId=2392579), [Hyperledger Sawtooth](https://wiki.hyperledger.org/display/sawtooth), [Hyperledger Transact](https://wiki.hyperledger.org/display/transact/Hyperledger+Transact) and [Hyperledger Ursa](https://wiki.hyperledger.org/display/ursa) have been moved to Archived status.  The code for the projects is still available.
-
 # Joint Development Foundation Projects
 
 [Trust Over IP](https://trustoverip.org/) provides a robust, common standard and complete architecture for Internet-scale digital trust. 
+
+Note: [Hyperledger Aries](https://github.com/hyperledger/aries), [Hyperledger Avalon](https://wiki.hyperledger.org/display/avalon), [Hyperledger Burrow](https://wiki.hyperledger.org/display/burrow/Hyperledger+Burrow), [Hyperledger Composer](https://wiki.hyperledger.org/display/composer), [Hyperledger Explorer](https://wiki.hyperledger.org/display/explorer/), [Hyperledger Grid](https://wiki.hyperledger.org/display/GRID/Hyperledger+Grid), [Hyperledger Quilt](https://wiki.hyperledger.org/pages/viewpage.action?pageId=2392579), [Hyperledger Sawtooth](https://wiki.hyperledger.org/display/sawtooth), [Hyperledger Transact](https://wiki.hyperledger.org/display/transact/Hyperledger+Transact) and [Hyperledger Ursa](https://wiki.hyperledger.org/display/ursa) have been moved to Archived status.  The code for the projects is still available.
 
 # Labs
 

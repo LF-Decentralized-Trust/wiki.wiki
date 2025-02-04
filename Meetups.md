@@ -8,6 +8,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Thursday, February 20 at 6:00 PM in New York City: [Using Decentralized Technologies to Link Traditional and Digital Markets](https://www.meetup.com/lfdt-nyc/events/305653315/)
 
+* Wednesday, February 26 at 7:00 PM in Berlin: [Linux Foundation Decentralized Trust Berlin Live](https://www.meetup.com/lfdt-berlin/events/305398886/)
+
 ## Online events
 
 * Tuesday, February 11 at 17:00 UTC / 9:00 PST: [LFDT Denver hosts “Fabric Operations Console In Action“](https://www.meetup.com/lfdt-denver/events/305510061/)

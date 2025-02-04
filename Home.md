@@ -33,11 +33,11 @@ These Hyperledger projects are in the incubation phase (see the [Project Lifecyc
 
 [Credebl](https://github.com/credebl) is an open-source Decentralized Identity & Verifiable Credentials Management Platform that is used to build the Decentralized National Digital ID for [Royal Government of Bhutan](https://www.bhutanndi.com/) & [Papua New Guinea](https://www.biometricupdate.com/202410/papua-new-guinea-advances-digital-id-wallet-and-govt-platform-to-pilot), and [Sovio.id](https://sovio.id/) Platform by AYANWORKS.
 
-[Hiero](https://github.com/LFDT-Hiero) is the open source DLT codebase used to build the Hedera network.
+[Hiero](https://github.com/hiero-ledger/) is the open source DLT codebase used to build the Hedera network; including the hashgraph consensus algorithm and all core services, tooling and libraries. Hiero supports the development of a wide range of decentralized applications and core platform features tailored for the Hedera network, including wallets, exchanges, explorers, bridges, SDKs, private ledgers, and advanced cryptographic solutions.
 
 [Hyperledger Identus](https://github.com/hyperledger/identus) Identus provides components to develop decentralized identity solutions that adhere to widely recognized self-sovereign identity (SSI) standards. It offers complete DID and verifiable credential functionality and simplifies the complexities of adopting a decentralized identity solution into existing and new workflows.
 
-[Lockness](https://github.com/LFDT-Lockness) is an open source ecosystem focused on key management and digital signature protocols.
+[Lockness](https://github.com/LFDT-Lockness) aims to establish a new open source ecosystem focused on key management and digital signature protocols, including technologies like Multi-Party Computation (MPC), Threshold Signature Schemes (TSS), Hardware Security Modules (HSM) and other state-of-the-art protocols in public key cryptography and cryptographic modules.
 
 [Hyperledger Solang](https://github.com/hyperledger-solang) is a Solidity compiler written in rust which uses llvm as the compiler backend. Solang can compile Solidity for Solana and Substrate.
 

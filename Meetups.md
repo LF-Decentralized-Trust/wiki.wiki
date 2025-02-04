@@ -1,5 +1,33 @@
 This is a guide for anyone interested in running a [LF Decentralized Trust meetup](https://www.meetup.com/pro/lfdt/). If you are interested in becoming a meetup organizer, please read this guide and then [contact us](mailto:meetup@lfdecentralized.org). 
 
+# Upcoming meetups
+
+We have an active community of meetup organizers and you're welcome to attend any of these upcoming events.  Some of the activities are online and some are in different areas around the world.
+
+## In person events
+
+* Thursday, February 20 at 6:00 PM in New York City: [Using Decentralized Technologies to Link Traditional and Digital Markets](https://www.meetup.com/lfdt-nyc/events/305653315/)
+
+## Online events
+
+* Tuesday, February 11 at 17:00 UTC / 9:00 PST: [LFDT Denver hosts “Fabric Operations Console In Action“](https://www.meetup.com/lfdt-denver/events/305510061/)
+
+* Wednesday, February 12 at 17:00 UTC / 9:00 PST: [LFDT Denver hosts “Inside the LFDT Mentorship Experience: A Mentee's Perspective”](https://www.meetup.com/lfdt-denver/events/305149369/)
+
+* Tuesday, February 18 at 16:00 UTC / 8:00 PST: [LFDT San Francisco hosts “Explore the New Hyperledger Fabric Course: Sneak Peek into Content & Insights“](https://www.meetup.com/lfdt-sf/events/305182877/)
+
+* Thursday, February 20 at 17:00 UTC / 9:00 PST: [LFDT Hungary hosts “ZK Learning Group: Hunting for the SNARK”](https://www.meetup.com/lfdt-hungary/events/305634614/)
+
+* Tuesday, February 25 at 16:00 UTC / 8:00 PST: [LFDT San Francisco hosts “Web3j: Enhancing Android Support with Updated Web3j-android Integration”](https://www.meetup.com/lfdt-sf/events/305538282/)
+
+* Thursday, February 27 at 16:00 UTC / 8:00 PST: [LFDT San Francisco hosts “BiniBFT Implementation - The Optimized BFT on Fabric“](https://www.meetup.com/lfdt-sf/events/305834916/)
+
+* Thursday, March, March 6 at 17:00 UTC / 18:00 CET: [LFDT Hungary hosts "Was ist neu in Hyperledger Fabric v3.0"](https://www.meetup.com/lfdt-hungary/events/304636689/)
+
+* Tuesday, March 11 at 20:00 UTC / 13:00 PDT: [LFDT San Francisco hosts “Integrating Fabric Private Chaincode with Hyperledger CC-Tools“](https://www.meetup.com/lfdt-sf/events/305737616/)
+
+* Wednesday, March 12 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts “VS Code Debugger Plugin for Hyperledger Fabric Chaincode“](https://www.meetup.com/lfdt-sf/events/305757786/)
+
 # Becoming a meetup organizer
 
 If you like networking with community members, organizing activities and connecting with interesting speakers, then you would make a good meetup organizer.

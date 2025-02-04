@@ -1,4 +1,4 @@
-# Community Infrastructure plus FAQ about transition from Hyperledger to LFDT tools
+# Community Infrastructure
 
 * Github (used for code development, issue tracking and many projects and community groups also track meetings there too)
 * Discord (where most discussion happens for projects and labs)
@@ -7,7 +7,7 @@
 * Mailing list (mostly for announcements not discussions and not used by all projects)
 * Wiki (less used today than earlier in the project, check project's github repo if you're not finding up to date information on the wiki)
 
-## FAQ about transition from Hyperledger Foundation infrastructure to LF Decentralized Trust Infrastructure
+## FAQ about transition from Hyperledger Foundation to LF Decentralized Trust
 
 There were some changes...
 

@@ -6,7 +6,6 @@ If you have any questions about the wiki or the community, send us an email at c
 
 These projects have successfully exited the incubation phase (see the [Project Lifecycle document](https://tsc.hyperledger.org/project-lifecycle.html) for more details about Graduated Projects).  All of these projects are open, so feel free to get involved with anything that looks interesting.  You can also [add all Project calls to your calendar](https://calendar.google.com/calendar/render?cid=c_qft4tjduepk4lo31h8ildo7ehk@group.calendar.google.com) to find out about upcoming meetings.
 
-[Hyperledger Aries](https://github.com/hyperledger/aries) provides a shared, reusable, interoperable tool kit designed for initiatives and solutions focused on creating, transmitting and storing verifiable digital credentials. It is infrastructure for blockchain-rooted, peer-to-peer interactions. This project consumes the cryptographic support provided by Hyperledger Ursa, to provide secure secret management and decentralized key management functionality.
 
 [Besu](https://github.com/hyperledger/besu) is an Ethereum client designed to be enterprise-friendly for both public and private permissioned network use cases, with an extractable EVM implementation. It can also be run on test networks such as Sepolia and Görli. Hyperledger Besu includes several consensus algorithms including Proof of Stake, Proof of Work, and Proof of Authority (IBFT 2.0, QBFT, and Clique). Its comprehensive permissioning schemes are designed specifically for use in a consortium environment.
 
@@ -32,6 +31,8 @@ These Hyperledger projects are in the incubation phase (see the [Project Lifecyc
 
 [Hyperledger Cello](https://github.com/hyperledger/cello/) aims to serve as the operational dashboard for Blockchain, which reduces the effort required for creating, managing and using blockchains. Besides, it can also be used to facilitate creating Blockchain as a Service. Cello provides an operational console for managing blockchain’s efficiently and running on top of various infrastructures, e.g., baremetal, virtual machine, and various container platforms.
 
+[Credebl](https://github.com/credebl) is an open-source Decentralized Identity & Verifiable Credentials Management Platform that is used to build the Decentralized National Digital ID for [Royal Government of Bhutan](https://www.bhutanndi.com/) & [Papua New Guinea](https://www.biometricupdate.com/202410/papua-new-guinea-advances-digital-id-wallet-and-govt-platform-to-pilot), and [Sovio.id](https://sovio.id/) Platform by AYANWORKS.
+
 [Hiero](https://github.com/LFDT-Hiero) is the open source DLT codebase used to build the Hedera network.
 
 [Hyperledger Identus](https://github.com/hyperledger/identus) Identus provides components to develop decentralized identity solutions that adhere to widely recognized self-sovereign identity (SSI) standards. It offers complete DID and verifiable credential functionality and simplifies the complexities of adopting a decentralized identity solution into existing and new workflows.
@@ -40,7 +41,7 @@ These Hyperledger projects are in the incubation phase (see the [Project Lifecyc
 
 [Hyperledger Solang](https://github.com/hyperledger-solang) is a Solidity compiler written in rust which uses llvm as the compiler backend. Solang can compile Solidity for Solana and Substrate.
 
-[Hyperledger Web3j](https://github.com/hyperledger/web3j) is a highly modular, reactive, type safe Java and Android library for working with Smart Contracts and integrating with clients (nodes) on the Ethereum network.
+[Web3j](https://github.com/hyperledger/web3j) is a highly modular, reactive, type safe Java and Android library for working with Smart Contracts and integrating with clients (nodes) on the Ethereum network.
 
 Note: [Hyperledger Avalon](https://wiki.hyperledger.org/display/avalon), [Hyperledger Burrow](https://wiki.hyperledger.org/display/burrow/Hyperledger+Burrow), [Hyperledger Composer](https://wiki.hyperledger.org/display/composer), [Hyperledger Explorer](https://wiki.hyperledger.org/display/explorer/), [Hyperledger Grid](https://wiki.hyperledger.org/display/GRID/Hyperledger+Grid), [Hyperledger Quilt](https://wiki.hyperledger.org/pages/viewpage.action?pageId=2392579), [Hyperledger Sawtooth](https://wiki.hyperledger.org/display/sawtooth), [Hyperledger Transact](https://wiki.hyperledger.org/display/transact/Hyperledger+Transact) and [Hyperledger Ursa](https://wiki.hyperledger.org/display/ursa) have been moved to Archived status.  The code for the projects is still available.
 

@@ -1,0 +1,1 @@
+Move over and update the relevant questions from: https://lf-hyperledger.atlassian.net/wiki/spaces/HYP/pages/19595483/FAQ

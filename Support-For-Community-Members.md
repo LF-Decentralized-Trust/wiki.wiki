@@ -7,7 +7,6 @@ The LF Decentralized Trust staff provides a range of support to the maintainers,
 
 This section provides details about what resources are available for maintainers of LFDT projects and labs.  If there are any questions about anything on the document or if you'd like to leverage any of these resources for your project or lab, feel free to leave a comment below or reach out to community-architects at lfdecentralized dot org.
 
-
 | Service  | Lab | Incubating Project | Graduated Project
 | ------------- | ------------- | ------------- | ------------- |
 | **Infrastructure**  | 
@@ -34,7 +33,12 @@ This section provides details about what resources are available for maintainers
 
 ## Details about transition from Hyperledger to LFDT infrastructure
 
-There were some changes...
+In 2024 the Hyperledger Foundation transitioned to become LF Decentralized Trust. As part of this change, we made a number of updates to the infrastructure we use to support the community.
+
+* Github: We moved to a Github Enterprise plan that gave us more functionality and we also moved projects into their own Github organizations
+* Community calls: We moved calls off of the groups.io based calendar and to the Linux Foundation's [Project Control Center tool](https://lfx.linuxfoundation.org/tools/pcc/) and this move also meant we changed the Zoom links used by all community calls so please make sure to update your calendar to the invites from the [LFDT calendar](https://zoom-lfx.platform.linuxfoundation.org/meetings/lf-decentralized-trust?view=week)
+* Discord: The invitation link to join the LFDT Discord changed to https://discord.lfdecentralizedtrust.org/
+* Mailing list: We migrated our lists to a groups.io instance hosted on a lfdecentralized.org domain. Old hyperledger.org emails used to post to lists should still work and will forward messages to the appropriate LFDT list.
 
 # Funding Opportunities for Developers
 

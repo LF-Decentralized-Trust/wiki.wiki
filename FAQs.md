@@ -8,7 +8,7 @@ If you have any questions regarding the different projects, you are welcome to [
 
 # Do you offer training or certifications for your projects?
 
-The Linux Foundation does have [training courses and certification exams](https://www.hyperledger.org/resources/training) for some of our projects. Project maintainers also have created [workshops and tutorials](https://www.lfdecentralizedtrust.org/use/tutorials) that you might find helpful.
+The Linux Foundation does have [training courses and certification exams](https://www.lfdecentralizedtrust.org/learn/training) for some of our projects. Project maintainers also have created [workshops and tutorials](https://www.lfdecentralizedtrust.org/use/tutorials) that you might find helpful.
 
 # How can I host code at LF Decentralized Trust?
 

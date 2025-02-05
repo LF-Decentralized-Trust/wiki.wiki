@@ -31,14 +31,14 @@ This section provides details about what resources are available for maintainers
 | Coordinate promotion of major project milestones and releases | No | Yes | Yes |
 | Option to create a social media account | No | Yes | Yes |
 | Priority placement on site and wiki | No | No | Yes |
-| Swag (stickers, shirts and potentially other items with the project logo in the [LFDT store](https://store.lfdecentralizedtrust.org/))
+| Swag (stickers, shirts and potentially other items with the project logo in the [LFDT store](https://store.lfdecentralizedtrust.org/)) | No | At the discretion of LFDT staff | Yes |
 | Engagement Activities |
 | [Able to take part in annual Mentorship program](https://lf-decentralized-trust-mentorships.github.io/mentorship-program/latest/) | Yes | Yes | Yes |
-
-
-| | | | |
-
-
+| [Able to take part in an online or in person meetup](https://www.meetup.com/pro/lfdt/) | Yes | Yes | Yes |
+| [Able to take part in an online or in person workshop](https://github.com/LF-Decentralized-Trust/wiki/wiki/Workshops) | No | Yes | Yes |
+| Other |
+| [Eligible to be part of the Linux Foundation's training courses or certifications | No | No | At the discretion of staff |
+| Security audits | No | Not usually (although this can be done at the discretion of staff) | Yes (at the discretion of Hyperledger staff) |
 
 # Funding Opportunities for Developers
 https://lf-hyperledger.atlassian.net/wiki/spaces/HYP/pages/19603269/Funding+Opportunities+for+Projects

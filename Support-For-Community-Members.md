@@ -1,3 +1,8 @@
+The LF Decentralized Trust staff provides a range of support to the maintainers, developers and other people involved in the community. This page details what is available to the people involved with the different projects and labs that we host.  If you're interested in what is available, you're welcome to host your code with us.
+
+* [Learn how to host your code at LFDT Labs](https://lf-decentralized-trust-labs.github.io/)
+* [Learn how to submit a project proposal](https://lf-decentralized-trust.github.io/project-proposals/)
+
 # Project and Labs Services
 
 This section provides details about what resources are available for maintainers of LFDT projects and labs.  If there are any questions about anything on the document or if you'd like to leverage any of these resources for your project or lab, feel free to leave a comment below or reach out to community-architects at lfdecentralized dot org.
@@ -10,7 +15,7 @@ This section provides details about what resources are available for maintainers
 | [Discord channel(s)](https://discord.lfdecentralizedtrust.org/) | Optional | Yes | Yes |
 | [Calls on the community calendar] | Optional | Yes | Yes |
 | [Mailing list](https://lists.lfdecentralizedtrust.org/) | No | Optional | Optional |
-| Paid Tooling | Yes (with some restrictions at the discretion of LFDT staff) | Yes | Yes |
+| Paid Tooling (see below for more) | Yes (with some restrictions at the discretion of LFDT staff) | Yes | Yes |
 | Marketing |
 | Access to LFDT's channels (social, newsletters, blogs, meetups, etc) | Yes (with some restrictions at the discretion of the Marketing lead) | Yes | Yes |
 | Page on the LFDT website | No | Yes | Yes |
@@ -45,4 +50,5 @@ LFDT does not provide funding for projects, but we do want to help developers id
 * [Stellar Grants and Funding](https://stellar.org/grants-and-funding) – The Stellar Development Foundation offers grants and funding to projects building on and contributing to the growth of both the Stellar network and Soroban, Stellar’s native smart contracts platform.
 
 # Paid Tooling Policy
+
 https://lf-hyperledger.atlassian.net/wiki/spaces/HYP/pages/19603255/Paid+Tooling+Policy

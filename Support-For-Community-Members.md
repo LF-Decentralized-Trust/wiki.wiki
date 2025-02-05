@@ -37,7 +37,7 @@ This section provides details about what resources are available for maintainers
 | [Able to take part in an online or in person meetup](https://www.meetup.com/pro/lfdt/) | Yes | Yes | Yes |
 | [Able to take part in an online or in person workshop](https://github.com/LF-Decentralized-Trust/wiki/wiki/Workshops) | No | Yes | Yes |
 | Other |
-| [Eligible to be part of the Linux Foundation's training courses or certifications | No | No | At the discretion of staff |
+| [Eligible to be part of the Linux Foundation's training courses or certifications](https://www.lfdecentralizedtrust.org/learn/training) | No | No | At the discretion of staff |
 | Security audits | No | Not usually (although this can be done at the discretion of staff) | Yes (at the discretion of Hyperledger staff) |
 
 # Funding Opportunities for Developers

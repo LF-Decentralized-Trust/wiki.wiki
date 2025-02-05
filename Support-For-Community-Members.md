@@ -14,6 +14,32 @@ There were some changes...
 # Project and Labs Services
 https://lf-hyperledger.atlassian.net/wiki/spaces/HYP/pages/19595340/Project+and+Lab+Services
 
+This section provides details about what resources are available for maintainers of LFDT projects and labs.  If there are any questions about anything on the document or if you'd like to leverage any of these resources for your project or lab, feel free to leave a comment below or reach out to community-architects at lfdecentralized dot org.
+
+
+| Service  | Lab | Incubating Project | Graduated Project
+| ------------- | ------------- | ------------- | ------------- |
+| Infrastructure  | 
+| [Github repos](https://github.com/LF-Decentralized-Trust/)  | Yes | Yes | Yes |
+| [Discord channel(s)](https://discord.lfdecentralizedtrust.org/) | Optional | Yes | Yes |
+| [Mailing list](https://lists.lfdecentralizedtrust.org/) | No | Optional | Optional |
+| Paid Tooling | Yes (with some restrictions at the discretion of LFDT staff) | Yes | Yes |
+| Marketing |
+| Access to LFDT's channels (social, newsletters, blogs, meetups, etc) | Yes (with some restrictions at the discretion of the Marketing lead) | Yes | Yes |
+| Page on the LFDT website | No | Yes | Yes |
+| Creation of an official project name and logo | No | Yes | Yes |
+| Coordinate promotion of major project milestones and releases | No | Yes | Yes |
+| Option to create a social media account | No | Yes | Yes |
+| Priority placement on site and wiki | No | No | Yes |
+| Swag (stickers, shirts and potentially other items with the project logo in the [LFDT store](https://store.lfdecentralizedtrust.org/))
+| Engagement Activities |
+| [Able to take part in annual Mentorship program](https://lf-decentralized-trust-mentorships.github.io/mentorship-program/latest/) | Yes | Yes | Yes |
+
+
+| | | | |
+
+
+
 # Funding Opportunities for Developers
 https://lf-hyperledger.atlassian.net/wiki/spaces/HYP/pages/19603269/Funding+Opportunities+for+Projects
 

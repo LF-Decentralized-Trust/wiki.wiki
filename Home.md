@@ -6,6 +6,7 @@ If you have any questions about the wiki or the community, send us an email at c
 
 These projects have successfully exited the incubation phase (see the [Project Lifecycle document](https://tsc.hyperledger.org/project-lifecycle.html) for more details about Graduated Projects).  All of these projects are open, so feel free to get involved with anything that looks interesting.  You can also [add all Project calls to your calendar](https://calendar.google.com/calendar/render?cid=c_qft4tjduepk4lo31h8ildo7ehk@group.calendar.google.com) to find out about upcoming meetings.
 
+[Hyperledger Aries](https://github.com/hyperledger/aries) allows trusted online peer-to-peer interactions based on decentralized identities and verifiable credentials. Aries includes a protocol definition, tools, and reference implementations. The Aries protocol supports identities rooted in a variety of distributed ledgers or blockchains. This approach to identity is often called Self Soverign Identity (SSI).
 
 [Besu](https://github.com/hyperledger/besu) is an Ethereum client designed to be enterprise-friendly for both public and private permissioned network use cases, with an extractable EVM implementation. It can also be run on test networks such as Sepolia and Görli. Hyperledger Besu includes several consensus algorithms including Proof of Stake, Proof of Work, and Proof of Authority (IBFT 2.0, QBFT, and Clique). Its comprehensive permissioning schemes are designed specifically for use in a consortium environment.
 
@@ -49,7 +50,7 @@ These Hyperledger projects are in the incubation phase (see the [Project Lifecyc
 
 # Archived Projects
 
-Note: [Hyperledger Aries](https://github.com/hyperledger/aries), [Hyperledger Avalon](https://wiki.hyperledger.org/display/avalon), [Hyperledger Burrow](https://wiki.hyperledger.org/display/burrow/Hyperledger+Burrow), [Hyperledger Composer](https://wiki.hyperledger.org/display/composer), [Hyperledger Explorer](https://wiki.hyperledger.org/display/explorer/), [Hyperledger Grid](https://wiki.hyperledger.org/display/GRID/Hyperledger+Grid), [Hyperledger Quilt](https://wiki.hyperledger.org/pages/viewpage.action?pageId=2392579), [Hyperledger Sawtooth](https://wiki.hyperledger.org/display/sawtooth), [Hyperledger Transact](https://wiki.hyperledger.org/display/transact/Hyperledger+Transact) and [Hyperledger Ursa](https://wiki.hyperledger.org/display/ursa) have been moved to Archived status.  The code for the projects is still available.
+Note: [Hyperledger Avalon](https://wiki.hyperledger.org/display/avalon), [Hyperledger Burrow](https://wiki.hyperledger.org/display/burrow/Hyperledger+Burrow), [Hyperledger Composer](https://wiki.hyperledger.org/display/composer), [Hyperledger Explorer](https://wiki.hyperledger.org/display/explorer/), [Hyperledger Grid](https://wiki.hyperledger.org/display/GRID/Hyperledger+Grid), [Hyperledger Quilt](https://wiki.hyperledger.org/pages/viewpage.action?pageId=2392579), [Hyperledger Sawtooth](https://wiki.hyperledger.org/display/sawtooth), [Hyperledger Transact](https://wiki.hyperledger.org/display/transact/Hyperledger+Transact) and [Hyperledger Ursa](https://wiki.hyperledger.org/display/ursa) have been moved to Archived status.  The code for the projects is still available.
 
 # Labs
 

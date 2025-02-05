@@ -32,7 +32,7 @@ This section provides details about what resources are available for maintainers
 | [Eligible to be part of the Linux Foundation's training courses or certifications](https://www.lfdecentralizedtrust.org/learn/training) | No | No | At the discretion of staff |
 | Security audits | No | Not usually (although this can be done at the discretion of staff) | Yes (at the discretion of Hyperledger staff) |
 
-## FAQ about transition from Hyperledger Foundation to LF Decentralized Trust
+## Details about transition from Hyperledger to LFDT infrastructure
 
 There were some changes...
 

@@ -38,7 +38,7 @@ In 2024 the Hyperledger Foundation transitioned to become LF Decentralized Trust
 * Github: We moved to a Github Enterprise plan that gave us more functionality and we also moved projects into their own Github organizations
 * Community calls: We moved calls off of the groups.io based calendar and to the Linux Foundation's [Project Control Center tool](https://lfx.linuxfoundation.org/tools/pcc/) and this move also meant we changed the Zoom links used by all community calls so please make sure to update your calendar to the invites from the [LFDT calendar](https://zoom-lfx.platform.linuxfoundation.org/meetings/lf-decentralized-trust?view=week)
 * Discord: The invitation link to join the LFDT Discord changed to https://discord.lfdecentralizedtrust.org/
-* Mailing list: We migrated our lists to a groups.io instance hosted on a lfdecentralized.org domain. Old hyperledger.org emails used to post to lists should still work and will forward messages to the appropriate LFDT list.
+* Mailing list: We migrated our lists to a groups.io instance hosted on a lfdecentralized.org domain. Old hyperledger.org emails used to post to lists should still work and will forward messages to the appropriate LFDT list
 
 # Funding Opportunities for Developers
 

@@ -44,7 +44,7 @@ These Hyperledger projects are in the incubation phase (see the [Project Lifecyc
 
 [Hyperledger Solang](https://github.com/hyperledger-solang) is a Solidity compiler written in rust which uses llvm as the compiler backend. Solang can compile Solidity for Solana and Substrate.
 
-[Hyperledger Web3j](https://github.com/hyperledger/web3j) is a highly modular, reactive, type safe Java and Android library for working with Smart Contracts and integrating with clients (nodes) on the Ethereum network.
+[Web3j](https://github.com/hyperledger/web3j) is a highly modular, reactive, type safe Java and Android library for working with Smart Contracts and integrating with clients (nodes) on the Ethereum network.
 
 # Joint Development Foundation Projects
 

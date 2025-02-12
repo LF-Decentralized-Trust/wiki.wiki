@@ -78,13 +78,15 @@ Once you’ve got your event scheduled, you’ll want to let people in your area
 
 If you let us know about your event, we can also promote it on LFDT's channels, including social media, newsletters and project lists. There is no requirement to share news about your events, although we will be able to provide you with better support if we understand what you are doing with your meetup group.
 
-# Creating An Image For Your Event
+# Creating An Image and Slides For Your Event
 
 We have a design template that you're welcome to use to create a digital image to promote your event on Meetup and on other channels. To use the templates:
 
 * Go to the [Google Doc presentation version of the template](https://docs.google.com/presentation/d/13aIvaVbTj1AzxnRbh1mk4UlbGOTo0EyvMGKMt0oIsIU/edit?usp=sharing)
 * Please make a copy of these slides in this file before modifying them so this template can be saved for other people to use
 * Go to File > Download As to get a version of the image in a format you can use on your meetup page, Twitter or wherever you'd like to share it
+
+We also have a template you can use to create slides for your event that use the LFDT branding.  You can find the slide template at: https://docs.google.com/presentation/d/1AUdBhtrVysDJj-C2W-uhAcGLOnkA_zis1_CRHEBOb-M/edit#slide=id.g2d3297a1121_0_0
 
 # Finding content and speakers
 

@@ -12,10 +12,6 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## Online events
 
-* Tuesday, February 11 at 17:00 UTC / 9:00 PST: [LFDT Denver hosts “Fabric Operations Console In Action“](https://www.meetup.com/lfdt-denver/events/305510061/)
-
-* Wednesday, February 12 at 17:00 UTC / 9:00 PST: [LFDT Denver hosts “Inside the LFDT Mentorship Experience: A Mentee's Perspective”](https://www.meetup.com/lfdt-denver/events/305149369/)
-
 * Tuesday, February 18 at 16:00 UTC / 8:00 PST: [LFDT San Francisco hosts “Explore the New Hyperledger Fabric Course: Sneak Peek into Content & Insights“](https://www.meetup.com/lfdt-sf/events/305182877/)
 
 * Thursday, February 20 at 17:00 UTC / 9:00 PST: [LFDT Hungary hosts “ZK Learning Group: Hunting for the SNARK”](https://www.meetup.com/lfdt-hungary/events/305634614/)

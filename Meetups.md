@@ -20,7 +20,9 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Thursday, February 27 at 16:00 UTC / 8:00 PST: [LFDT San Francisco hosts “BiniBFT Implementation - The Optimized BFT on Fabric“](https://www.meetup.com/lfdt-sf/events/305834916/)
 
-* Thursday, March, March 6 at 17:00 UTC / 18:00 CET: [LFDT Hungary hosts "Was ist neu in Hyperledger Fabric v3.0"](https://www.meetup.com/lfdt-hungary/events/304636689/)
+* Tuesday, March 4 at 16:00 UTC / 8:00 PST: [LFDT Madrid hosts "Deploying Besu With Privacy Enabled On The Cloud Using Hyperledger Bevel"](https://www.meetup.com/lfdt-madrid/events/306175331/)
+
+* Thursday, March 6 at 17:00 UTC / 18:00 CET: [LFDT Hungary hosts "Was ist neu in Hyperledger Fabric v3.0"](https://www.meetup.com/lfdt-hungary/events/304636689/)
 
 * Tuesday, March 11 at 20:00 UTC / 13:00 PDT: [LFDT San Francisco hosts “Integrating Fabric Private Chaincode with Hyperledger CC-Tools“](https://www.meetup.com/lfdt-sf/events/305737616/)
 

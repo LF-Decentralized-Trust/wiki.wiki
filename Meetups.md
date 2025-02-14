@@ -26,6 +26,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Wednesday, March 12 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts “VS Code Debugger Plugin for Hyperledger Fabric Chaincode“](https://www.meetup.com/lfdt-sf/events/305757786/)
 
+* Wednesday, March 19 at 16:00 UTC / 9:00 PDT: [LFDT Portugal hosts "Blockchain Interoperability: Enhancing Organizational Interoperability in Hyperledger Cacti"](https://www.meetup.com/lfdt-portugal/events/306173217/)
+
 * Monday, March 31 at 16:00 UTC / 9:00 PDT: [LFDT San Francisco hosts "Solang X Stellar: Compile and Deploy Solidity Contracts on Soroban"](https://www.meetup.com/lfdt-sf/events/306031969/)
 
 ## Past events

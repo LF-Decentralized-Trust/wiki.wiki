@@ -2,7 +2,6 @@ Workshops are in depth technical events that show you how to get started using a
 
 ### Upcoming Workshops
 
-* [Unleash the Power of Hiero: A Developer’s Guide to Our SDKs](https://zoom.us/meeting/register/2GokuipCQvS9-QgQuCGDNA) on February 13, 2025 at 9 AM Pacific
 * [Configure, Deploy, and Manage a Besu Private Network](https://lf-hyperledger.atlassian.net/wiki/spaces/events/pages/92372993/Configure+Deploy+and+Manage+a+Besu+Private+Network) on March 26th, 2025 at 8 AM Pacific
 * More workshops to be scheduled soon.
 

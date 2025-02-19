@@ -2,7 +2,7 @@ Workshops are in depth technical events that show you how to get started using a
 
 ### Upcoming Workshops
 
-* [Configure, Deploy, and Manage a Besu Private Network](https://lf-hyperledger.atlassian.net/wiki/spaces/events/pages/92372993/Configure+Deploy+and+Manage+a+Besu+Private+Network) on March 26th, 2025 at 8 AM Pacific
+* [Configure, Deploy, and Manage a Besu Private Network](https://zoom.us/webinar/register/7917380747048/WN_NZ8FgWbdThiDp_8TCByjkQ) on March 26th, 2025 at 8 AM Pacific
 * More workshops to be scheduled soon.
 
 ### Completed Workshops

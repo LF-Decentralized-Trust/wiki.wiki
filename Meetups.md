@@ -1,4 +1,4 @@
-This is a guide for anyone interested in running a [LF Decentralized Trust meetup](https://www.meetup.com/pro/lfdt/). If you are interested in becoming a meetup organizer, please read this guide and then [contact us](mailto:meetup@lfdecentralized.org). 
+This is a guide for anyone interested in running a [LF Decentralized Trust meetup](https://www.meetup.com/pro/lfdt/). If you are interested in becoming a meetup organizer, please read this guide and then [contact us](mailto:meetup@lfdecentralizedtrust.org). 
 
 # Upcoming meetups
 
@@ -40,7 +40,7 @@ Recordings of most previous meetups can be found on the [LFDT YouTube channel](h
 
 If you like networking with community members, organizing activities and connecting with interesting speakers, then you would make a good meetup organizer.
 
-The process for being approved as an organizer is simple — after [contacting us](mailto:meetup@lfdecentralized.org), we’ll find time to speak with you. During that call we’ll answer any questions you have about the role and we’ll walk you through the support we offer that is described in this document.
+The process for being approved as an organizer is simple — after [contacting us](mailto:meetup@lfdecentralizedtrust.org), we’ll find time to speak with you. During that call we’ll answer any questions you have about the role and we’ll walk you through the support we offer that is described in this document.
 
 We also encourage you to share responsibilities with others and not do it all yourself. From experience, we’ve found that having 2 or 3 co-organizers for a group is ideal and allows you to share tasks and to not get blocked if you become too busy with other things for a period of time.
 
@@ -50,7 +50,7 @@ We will set up a new meetup group on the [LFDT Meetup pro account]((https://www.
 
 Once your group is created and your set as organizer, you'll have access to a range of tools you can use to help organize your events and connect with group members. If you’re not familiar with that site, please see [meetup.com's article about using their organizer tools](https://www.meetup.com/start/organizing/).
 
-Although we recommend that you use [meetup.com](http://meetup.com/), we do recognize that there may be reasons why using that site isn't the best fit for your local community. For example, [meetup.com](http://meetup.com/) isn't accessible in China so that community uses http://www.huodongxing.com/. Please [contact us](mailto:meetup@lfdecentralized.org) if you want to discuss other event hosting platforms. Note that these guidelines for running meetups will still apply and that we may also create a group on [meetup.com](http://meetup.com/) to point to where you are hosting your event in order to better promote your activities.
+Although we recommend that you use [meetup.com](http://meetup.com/), we do recognize that there may be reasons why using that site isn't the best fit for your local community. For example, [meetup.com](http://meetup.com/) isn't accessible in China so that community uses http://www.huodongxing.com/. Please [contact us](mailto:meetup@lfdecentralizedtrust.org) if you want to discuss other event hosting platforms. Note that these guidelines for running meetups will still apply and that we may also create a group on [meetup.com](http://meetup.com/) to point to where you are hosting your event in order to better promote your activities.
 
 # Collaborating with other organizers
 
@@ -116,7 +116,7 @@ Meetup.com also provides a way for you to [receive feedback from attendees of yo
 
 # Getting sponsorships and funding
 
-The LFDT project can provide funding of $12.50 per person up to $250 max for your first meetup. You can make requests for future funding, but it is not guaranteed. Please [contact us](mailto:meetup@lfdecentralized.org) if you are interested in this support.
+The LFDT project can provide funding of $12.50 per person up to $250 max for your first meetup. You can make requests for future funding, but it is not guaranteed. Please [contact us](mailto:meetup@lfdecentralizedtrust.org) if you are interested in this support.
 
 We don’t have the funding available to support every event that each meetup group organizes though, so organizers are encouraged to seek sponsorship from their local community to cover any costs that come from organizing events. Please carefully review these guidelines before seeking sponsors for your event.
 
@@ -132,9 +132,9 @@ We don’t have the funding available to support every event that each meetup gr
 
 # Running virtual meetups
 
-Meetup organizers are encouraged to consider running virtual meetups online when that makes sense for your local community members. This will help you reach a larger audience and may make it easier to find speakers. If you're planning an online event, [contact us](mailto:meetup@lfdecentralized.org) with the details and we can share it with other meetup groups so people in those locations can dial-in remotely.
+Meetup organizers are encouraged to consider running virtual meetups online when that makes sense for your local community members. This will help you reach a larger audience and may make it easier to find speakers. If you're planning an online event, [contact us](mailto:meetup@lfdecentralizedtrust.org) with the details and we can share it with other meetup groups so people in those locations can dial-in remotely.
 
-LFDT has Zoom accounts that we can make available to organizers to use for running a virtual meetup. To request access to a Zoom account, [contact us](mailto:meetup@lfdecentralized.org) with information about the day and time you are hosting the virtual meetup.  We will then schedule the Zoom account and send you details on how to dial-in and record your events.  We can also talk about possibly livestreaming your online meetup to the LFDT YouTube channel.
+LFDT has Zoom accounts that we can make available to organizers to use for running a virtual meetup. To request access to a Zoom account, [contact us](mailto:meetup@lfdecentralizedtrust.org) with information about the day and time you are hosting the virtual meetup.  We will then schedule the Zoom account and send you details on how to dial-in and record your events.  We can also talk about possibly livestreaming your online meetup to the LFDT YouTube channel.
 
 For tips for running effective meetups, check out these useful resources:
 
@@ -190,7 +190,7 @@ Active meetup groups (defined as a group that has held at least one meetup in th
 
 * 1001+ meetup members: $100 coupon code + free shipping
 
-To receive a coupon code, please [contact us](mailto:meetup@lfdecentralized.org) with a request.
+To receive a coupon code, please [contact us](mailto:meetup@lfdecentralizedtrust.org) with a request.
 
 # Using official LFDT branding and assets
 

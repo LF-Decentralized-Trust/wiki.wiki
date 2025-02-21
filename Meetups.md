@@ -6,17 +6,11 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## In person events
 
-* Thursday, February 20 at 6:00 PM in New York City: [Using Decentralized Technologies to Link Traditional and Digital Markets](https://www.meetup.com/lfdt-nyc/events/305653315/)
-
 * Wednesday, February 26 at 7:00 PM in Berlin: [Linux Foundation Decentralized Trust Berlin Live](https://www.meetup.com/lfdt-berlin/events/305398886/)
 
 * Tuesday, March 4 at 6:00 PM in Tokyo: [3月4日開催 LF Decentralized Trust Tokyo Meetup ご案内](https://www.meetup.com/lfdt-tokyo/events/306253936/)
 
 ## Online events
-
-* Tuesday, February 18 at 16:00 UTC / 8:00 PST: [LFDT San Francisco hosts “Explore the New Hyperledger Fabric Course: Sneak Peek into Content & Insights“](https://www.meetup.com/lfdt-sf/events/305182877/)
-
-* Thursday, February 20 at 17:00 UTC / 9:00 PST: [LFDT Hungary hosts “ZK Learning Group: Hunting for the SNARK”](https://www.meetup.com/lfdt-hungary/events/305634614/)
 
 * Tuesday, February 25 at 16:00 UTC / 8:00 PST: [LFDT San Francisco hosts “Web3j: Enhancing Android Support with Updated Web3j-android Integration”](https://www.meetup.com/lfdt-sf/events/305538282/)
 

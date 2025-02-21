@@ -10,6 +10,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Wednesday, February 26 at 7:00 PM in Berlin: [Linux Foundation Decentralized Trust Berlin Live](https://www.meetup.com/lfdt-berlin/events/305398886/)
 
+* Tuesday, March 4 at 6:00 PM in Tokyo: [3月4日開催 LF Decentralized Trust Tokyo Meetup ご案内](https://www.meetup.com/lfdt-tokyo/events/306253936/)
+
 ## Online events
 
 * Tuesday, February 18 at 16:00 UTC / 8:00 PST: [LFDT San Francisco hosts “Explore the New Hyperledger Fabric Course: Sneak Peek into Content & Insights“](https://www.meetup.com/lfdt-sf/events/305182877/)

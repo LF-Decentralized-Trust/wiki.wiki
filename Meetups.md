@@ -20,6 +20,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Thursday, March 6 at 17:00 UTC / 18:00 CET: [LFDT Hungary hosts "Was ist neu in Hyperledger Fabric v3.0"](https://www.meetup.com/lfdt-hungary/events/304636689/)
 
+* Saturday, March 8 at 4:30 UTC / 10AM IST: [LFDT India Chapter hosts "Women In Blockchain 2025"](https://www.meetup.com/lfdt-pune/events/306270895/)
+
 * Tuesday, March 11 at 20:00 UTC / 13:00 PDT: [LFDT San Francisco hosts “Integrating Fabric Private Chaincode with Hyperledger CC-Tools“](https://www.meetup.com/lfdt-sf/events/305737616/)
 
 * Wednesday, March 12 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts “VS Code Debugger Plugin for Hyperledger Fabric Chaincode“](https://www.meetup.com/lfdt-sf/events/305757786/)

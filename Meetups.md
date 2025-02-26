@@ -34,6 +34,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Monday, March 31 at 16:00 UTC / 9:00 PDT: [LFDT San Francisco hosts "Solang X Stellar: Compile and Deploy Solidity Contracts on Soroban"](https://www.meetup.com/lfdt-sf/events/306031969/)
 
+* Wednesday, April 2 at 16:00 UTC / 9:00 PDT: [LFDT Toronto hosts "Stablecoins as a Payment Rail"](https://www.meetup.com/lfdt-toronto/events/306423261/)
+
 ## Past events
 
 Recordings of most previous meetups can be found on the [LFDT YouTube channel](https://www.youtube.com/playlist?list=PL0MZ85B_96CEmmy0C6NF52ZCMNcY1Wryf).

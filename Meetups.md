@@ -30,6 +30,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Thursday, March 20 at 17:00 UTC / 10:00 PDT: [LFDT Hungary hosts "ZK Learning Group: Polynomial Commitments"](https://www.meetup.com/lfdt-hungary/events/306309519/)
 
+* Tuesday, March 25 at 16:00 UTC / 9:00 PDT: [LFDT San Francisco hosts: Next-Gen Digital Credentials: AnonCreds v2, Powered By BBS Signatures](https://www.meetup.com/lfdt-sf/events/306421109/)
+
 * Monday, March 31 at 16:00 UTC / 9:00 PDT: [LFDT San Francisco hosts "Solang X Stellar: Compile and Deploy Solidity Contracts on Soroban"](https://www.meetup.com/lfdt-sf/events/306031969/)
 
 ## Past events

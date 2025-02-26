@@ -36,6 +36,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Wednesday, April 2 at 16:00 UTC / 9:00 PDT: [LFDT Toronto hosts "Stablecoins as a Payment Rail"](https://www.meetup.com/lfdt-toronto/events/306423261/)
 
+* Thursday, April 10 at 17:00 UTC / 10:00 PDT: [LFDT Latinoamerica Chapter hosts "Cómo Preparar Los Exámenes de Certificación de Hyperledger Fabric y Besu"](https://www.meetup.com/lfdt-madrid/events/306425288/)
+
 ## Past events
 
 Recordings of most previous meetups can be found on the [LFDT YouTube channel](https://www.youtube.com/playlist?list=PL0MZ85B_96CEmmy0C6NF52ZCMNcY1Wryf).

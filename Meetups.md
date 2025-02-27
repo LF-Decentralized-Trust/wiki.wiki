@@ -6,15 +6,11 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## In person events
 
-* Wednesday, February 26 at 7:00 PM in Berlin: [Linux Foundation Decentralized Trust Berlin Live](https://www.meetup.com/lfdt-berlin/events/305398886/)
-
 * Tuesday, March 4 at 6:00 PM in Tokyo: [3月4日開催 LF Decentralized Trust Tokyo Meetup ご案内](https://www.meetup.com/lfdt-tokyo/events/306253936/)
 
+* Wednesday, March 26 at 7:00 PM in Berlin: [Linux Foundation Decentralized Trust Berlin Live](https://www.meetup.com/lfdt-berlin/events/305398888/)
+
 ## Online events
-
-* Tuesday, February 25 at 16:00 UTC / 8:00 PST: [LFDT San Francisco hosts “Web3j: Enhancing Android Support with Updated Web3j-android Integration”](https://www.meetup.com/lfdt-sf/events/305538282/)
-
-* Thursday, February 27 at 16:00 UTC / 8:00 PST: [LFDT San Francisco hosts “BiniBFT Implementation - The Optimized BFT on Fabric“](https://www.meetup.com/lfdt-sf/events/305834916/)
 
 * Tuesday, March 4 at 16:00 UTC / 8:00 PST: [LFDT Madrid hosts "Deploying Besu With Privacy Enabled On The Cloud Using Hyperledger Bevel"](https://www.meetup.com/lfdt-madrid/events/306175331/)
 

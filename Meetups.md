@@ -6,15 +6,9 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## In person events
 
-* Tuesday, March 4 at 6:00 PM in Tokyo: [3月4日開催 LF Decentralized Trust Tokyo Meetup ご案内](https://www.meetup.com/lfdt-tokyo/events/306253936/)
-
 * Wednesday, March 26 at 7:00 PM in Berlin: [Linux Foundation Decentralized Trust Berlin Live](https://www.meetup.com/lfdt-berlin/events/305398888/)
 
 ## Online events
-
-* Tuesday, March 4 at 16:00 UTC / 8:00 PST: [LFDT Madrid hosts "Deploying Besu With Privacy Enabled On The Cloud Using Hyperledger Bevel"](https://www.meetup.com/lfdt-madrid/events/306175331/)
-
-* Thursday, March 6 at 17:00 UTC / 18:00 CET: [LFDT Hungary hosts "Was ist neu in Hyperledger Fabric v3.0"](https://www.meetup.com/lfdt-hungary/events/304636689/)
 
 * Saturday, March 8 at 4:30 UTC / 10AM IST: [LFDT India Chapter hosts "Women In Blockchain 2025"](https://www.meetup.com/lfdt-pune/events/306270895/)
 

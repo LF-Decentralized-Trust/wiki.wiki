@@ -28,7 +28,7 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Wednesday, April 30 at 16:00 UTC / 9:00 PDT: [LFDT Madrid hosts "Bevel Operator Fabric with Hashicorp Vault"](https://www.meetup.com/lfdt-madrid/events/306650595/)
 
-* Wednesday, May 7 at 16:00 UTC / 9:00 PDT: [LFDT Madrid hosts "Deploy Hyperledger Fabric nodes with ChainLaunch"](https://www.meetup.com/lfdt-madrid/events/306650906/)
+* Wednesday, May 7 at 16:00 UTC / 9:00 PDT: [LFDT Madrid hosts "Deploy Hyperledger Fabric Nodes On Bare Metal With ChainLaunch"](https://www.meetup.com/lfdt-madrid/events/306650906/)
 
 ## Past events
 

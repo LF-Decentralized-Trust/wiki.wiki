@@ -26,6 +26,10 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Thursday, April 10 at 17:00 UTC / 10:00 PDT: [LFDT Latinoamerica Chapter hosts "Cómo Preparar Los Exámenes de Certificación de Hyperledger Fabric y Besu"](https://www.meetup.com/lfdt-madrid/events/306425288/)
 
+* Wednesday, April 30 at 16:00 UTC / 9:00 PDT: [LFDT Madrid hosts "Bevel Operator Fabric with Hashicorp Vault"](https://www.meetup.com/lfdt-madrid/events/306650595/)
+
+* Wednesday, May 7 at 16:00 UTC / 9:00 PDT: [LFDT Madrid hosts "Deploy Hyperledger Fabric nodes with ChainLaunch"](https://www.meetup.com/lfdt-madrid/events/306650906/)
+
 ## Past events
 
 Recordings of most previous meetups can be found on the [LFDT YouTube channel](https://www.youtube.com/playlist?list=PL0MZ85B_96CEmmy0C6NF52ZCMNcY1Wryf).

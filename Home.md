@@ -2,7 +2,7 @@ Welcome to the LF Decentralized Trust wiki.  There is information here about all
 
 If you have any questions about the wiki or the community, send us an email at community-architects@lfdecentralizedtrust.org.
 
-Note: If you're looking for historical information about the Hyperledger community, you are welcome to check out the [Hyperledger wiki](https://lf-hyperledger.atlassian.net/wiki/spaces/HYP/overview?mode=global).
+Note: If you're looking for historical information about the Hyperledger community or for information about community activity that hasn't been migrated to the LFDT wiki yet, you are welcome to check out the [Hyperledger wiki](https://lf-hyperledger.atlassian.net/wiki/spaces/HYP/overview?mode=global).
 
 # Graduated Projects
 

@@ -18,11 +18,15 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Thursday, March 20 at 17:00 UTC / 10:00 PDT: [LFDT Hungary hosts "ZK Learning Group: Polynomial Commitments"](https://www.meetup.com/lfdt-hungary/events/306309519/)
 
-* Tuesday, March 25 at 16:00 UTC / 9:00 PDT: [LFDT San Francisco hosts: Next-Gen Digital Credentials: AnonCreds v2, Powered By BBS Signatures](https://www.meetup.com/lfdt-sf/events/306421109/)
+* Tuesday, March 25 at 16:00 UTC / 9:00 PDT: [LFDT San Francisco hosts "Next-Gen Digital Credentials: AnonCreds v2, Powered By BBS Signatures"](https://www.meetup.com/lfdt-sf/events/306421109/)
 
 * Monday, March 31 at 16:00 UTC / 9:00 PDT: [LFDT San Francisco hosts "Solang X Stellar: Compile and Deploy Solidity Contracts on Soroban"](https://www.meetup.com/lfdt-sf/events/306031969/)
 
+* Monday, March 31 at 16:00 UTC / 9:00 PDT: [LFDT Maryland hosts "How Open Source Communities Are Shaping CBDC Innovation"](https://www.meetup.com/lfdt-maryland/events/306685838/)
+
 * Wednesday, April 2 at 16:00 UTC / 9:00 PDT: [LFDT Toronto hosts "Stablecoins as a Payment Rail"](https://www.meetup.com/lfdt-toronto/events/306423261/)
+
+* Monday, April 7 at 16:00 UTC / 9:00 PDT: [LDFT Maryland hosts "The Convergence of Blockchain and AI: A New Era for Entertainment and Digital Ownership"](https://www.meetup.com/lfdt-maryland/events/306687766/)
 
 * Thursday, April 10 at 17:00 UTC / 10:00 PDT: [LFDT Latinoamerica Chapter hosts "Cómo Preparar Los Exámenes de Certificación de Hyperledger Fabric y Besu"](https://www.meetup.com/lfdt-madrid/events/306425288/)
 

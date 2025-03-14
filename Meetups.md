@@ -10,10 +10,6 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## Online events
 
-* Tuesday, March 11 at 20:00 UTC / 13:00 PDT: [LFDT San Francisco hosts “Integrating Fabric Private Chaincode with Hyperledger CC-Tools“](https://www.meetup.com/lfdt-sf/events/305737616/)
-
-* Wednesday, March 12 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts “VS Code Debugger Plugin for Hyperledger Fabric Chaincode“](https://www.meetup.com/lfdt-sf/events/305757786/)
-
 * Wednesday, March 19 at 16:00 UTC / 9:00 PDT: [LFDT Portugal hosts "Blockchain Interoperability: Enhancing Organizational Interoperability in Hyperledger Cacti"](https://www.meetup.com/lfdt-portugal/events/306173217/)
 
 * Thursday, March 20 at 17:00 UTC / 10:00 PDT: [LFDT Hungary hosts "ZK Learning Group: Polynomial Commitments"](https://www.meetup.com/lfdt-hungary/events/306309519/)

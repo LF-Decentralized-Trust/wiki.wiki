@@ -87,15 +87,15 @@ The following criteria are used by the staff to aid in deciding which requests t
 
 Criteria for Considerations
 
-Reason for travel: LF Decentralized Trust umbrella or project, industry event, other open source or developer event
+* Reason for travel: LF Decentralized Trust umbrella or project, industry event, other open source or developer event
 
-Primary reasons for attendance: leading, presenting, panelist, or attending
+* Primary reasons for attendance: leading, presenting, panelist, or attending
 
-What LF Decentralized Trust project(s), lab or group do you contribute to?
+* What LF Decentralized Trust project(s), lab or group do you contribute to?
 
-Role: Community leaders (TAC member, project or lab maintainer, group Chair) are given top priority
+* Role: Community leaders (TAC member, project or lab maintainer, group Chair) are given top priority
 
-Total amount requested 
+* Total amount requested 
 
 ### Getting Reimbursed
 

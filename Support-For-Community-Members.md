@@ -40,6 +40,85 @@ In 2024 the Hyperledger Foundation transitioned to become LF Decentralized Trust
 * Discord: The invitation link to join the LFDT Discord changed to https://discord.lfdecentralizedtrust.org/
 * Mailing lists: We migrated our lists to a groups.io instance hosted on a lfdecentralized.org domain. Old hyperledger.org emails used to post to lists should still work and will forward messages to the appropriate LFDT list
 
+# Community Travel Fund
+
+### About the Community Travel Fund
+
+The LF Decentralized Trust Community Travel Fund supports community members’ travel and attendance at events and activities that are _**directly**_ related to LF Decentralized Trust’s mission, goals, and initiatives. We support travel for individuals who are actively _**leading**_ LF Decentralized Trust projects, labs, groups and other community activities. 
+
+The fund can cover the costs, in whole or in part, of a participant's transportation, accommodation, and event registration. Applicants should explore employer-sponsored funding options as their first source of financial support. Funding decisions are determined by a combination of need and potential impact. 
+
+Note that the budget available for community travel funding is limited and we will not be able to support all travel requests and we may not be able to cover all of the expenses for travel requests we do choose to support. If you are unsure if the event you are interested in is covered by this policy, please feel free to contact [community-fund@lfdecentralizedtrust.org](mailto:community-fund@lfdecentralizedtrust.org) before submitting an application.
+
+### Community Travel Fund Rules
+
+Valid travel expenses are:
+
+*   Airfare, train, or ferry tickets in economy/coach class only
+    
+*   Accommodations (Dates of the event plus one night prior are eligible for reimbursement)
+    
+*   Ground transportation to/from the airport
+    
+
+Additionally:
+
+*   Funds may not be used for miscellaneous travel expenses such as food, visa costs, non-airport transportation, baggage fees, etc.
+    
+*   Funding is not transferable to another person, or any other event. 
+    
+*   The same person cannot be awarded the travel fund more than twice each calendar year.
+    
+
+Reporting:
+
+*   People who receive travel support are asked to document what they achieved at the event they attended. This could include writing a blog post, presenting at a meetup, or sharing at a community call or with the broader community after their travel.
+    
+
+### How To Apply
+
+#### Submit Travel Fund Request
+
+Submit your travel fund request by completing this [application](https://docs.google.com/forms/d/e/1FAIpQLScHp1Lt7cDqTA0h7AXGJR1MlKWIE1X6_GCHryfR0VhJwenpTQ/viewform?usp=sharing).
+
+The LF Decentralized Trust staff will review requests. Please allow a 2-week turnaround time in general. The awarding and use of the funds will be reported to the LF Decentralized Trust Governing Board on a periodic basis.
+
+The following criteria are used by the staff to aid in deciding which requests to approve. These criteria are subject to change. 
+
+Criteria for Considerations
+
+Reason for travel: LF Decentralized Trust umbrella or project, industry event, other open source or developer event
+
+Primary reasons for attendance: leading, presenting, panelist, or attending
+
+What LF Decentralized Trust project(s), lab or group do you contribute to?
+
+Role: Community leaders (TAC member, project or lab maintainer, group Chair) are given top priority
+
+Total amount requested 
+
+### Getting Reimbursed
+
+After the event, please submit your expenses within 30 days.
+
+*   Fill out these two [forms](https://drive.google.com/drive/folders/1Z7Ckxvyu8uPpJ3_K3g7JLiH-twDV2fZw?usp=sharing)
+    
+*   Submit the completed forms along with itemized receipts to [community-fund@lfdecentralizedtrust.org](mailto:community-fund@lfdecentralizedtrust.org)
+    
+
+Please note 
+
+*   Expenses without receipts can not be reimbursed.
+    
+*   Reimbursements will generally be processed within 30 days.
+    
+*   The total reimbursable amount is based on the actuals from submitted itemized receipts and does not exceed $1,500 per domestic trip and $2,000 per international trip. 
+    
+
+### Getting Help
+
+Please direct any questions to [community-fund@lfdecentralizedtrust.org](mailto:community-fund@lfdecentralizedtrust.org)
+
 # Funding Opportunities for Developers
 
 LFDT does not provide funding for projects, but we do want to help developers identify funding opportunities that may support their efforts. This section contains links to potential funding opportunities that may be relevant to projects and labs in the community.  The Linux Foundation is not directly involved in or responsible for any of these programs.

@@ -30,7 +30,11 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Wednesday, April 30 at 16:00 UTC / 9:00 PDT: [LFDT Madrid hosts "Bevel Operator Fabric with Hashicorp Vault"](https://www.meetup.com/lfdt-madrid/events/306650595/)
 
+* Thursday, May 1 at 16:00 UTC / 9:00 PDT: [LFDT Denver hosts "Career Fair: Preparing For A Career In Blockchain and Web3"](https://www.meetup.com/lfdt-denver/events/306795403/)
+
 * Wednesday, May 7 at 16:00 UTC / 9:00 PDT: [LFDT Madrid hosts "Deploy Hyperledger Fabric Nodes On Bare Metal With ChainLaunch"](https://www.meetup.com/lfdt-madrid/events/306650906/)
+
+* Thursday, May 15 at 16:00 UTC / 9:00 PDT: [LFDT Denver hosts "Career Fair: Blockchain and Web3 Job Opportunities and Interactive Break-out Sessions"](https://www.meetup.com/lfdt-denver/events/306795610/)
 
 ## Past events
 

@@ -14,6 +14,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Tuesday, March 25 at 16:00 UTC / 9:00 PDT: [LFDT San Francisco hosts "Next-Gen Digital Credentials: AnonCreds v2, Powered By BBS Signatures"](https://www.meetup.com/lfdt-sf/events/306421109/)
 
+* Tuesday, March 25 at 16:00 UTC / 9:00 PDT: [LFDT Maryland hosts "How Open Source Communities Are Shaping CBDC Innovation"](https://www.meetup.com/lfdt-maryland/events/306685838/)
+
 * Wednesday, March 26 at 16:00 UTC / 9:00 PDT: [LFDT Portugal hosts "Blockchain Interoperability: Enhancing Organizational Interoperability in Hyperledger Cacti"](https://www.meetup.com/lfdt-portugal/events/306173217/)
 
 * Monday, March 31 at 16:00 UTC / 9:00 PDT: [LFDT San Francisco hosts "Solang X Stellar: Compile and Deploy Solidity Contracts on Soroban"](https://www.meetup.com/lfdt-sf/events/306031969/)

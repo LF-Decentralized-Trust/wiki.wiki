@@ -22,6 +22,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Monday, April 7 at 16:00 UTC / 9:00 PDT: [LDFT Maryland hosts "The Convergence of Blockchain and AI: A New Era for Entertainment and Digital Ownership"](https://www.meetup.com/lfdt-maryland/events/306687766/)
 
+* Tuesday, April 8 at 22:00 UTC / 19:00 BRT: [LFDT Brazil Chapter hosts "Criando redes Blockchain sem Complexidade: Plataforma GoChain"](https://www.meetup.com/lfdt-sao-paulo/events/306888286/)
+
 * Thursday, April 10 at 17:00 UTC / 10:00 PDT: [LFDT Latinoamerica Chapter hosts "Cómo Preparar Los Exámenes de Certificación de Hyperledger Fabric y Besu"](https://www.meetup.com/lfdt-madrid/events/306425288/)
 
 * Thursday, April 17 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts "ZK Learning Group: Interactive Oracle Proofs (IOPs)"](https://www.meetup.com/lfdt-hungary/events/306831819/)

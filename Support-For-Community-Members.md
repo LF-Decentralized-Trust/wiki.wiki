@@ -60,7 +60,6 @@ Valid travel expenses are:
     
 *   Ground transportation to/from the airport
     
-
 Additionally:
 
 *   Funds may not be used for miscellaneous travel expenses such as food, visa costs, non-airport transportation, baggage fees, etc.
@@ -69,15 +68,13 @@ Additionally:
     
 *   The same person cannot be awarded the travel fund more than twice each calendar year.
     
-
 Reporting:
 
 *   People who receive travel support are asked to document what they achieved at the event they attended. This could include writing a blog post, presenting at a meetup, or sharing at a community call or with the broader community after their travel.
     
+**How To Apply**
 
-### How To Apply
-
-#### Submit Travel Fund Request
+Submit Travel Fund Request
 
 Submit your travel fund request by completing this [application](https://docs.google.com/forms/d/e/1FAIpQLScHp1Lt7cDqTA0h7AXGJR1MlKWIE1X6_GCHryfR0VhJwenpTQ/viewform?usp=sharing).
 
@@ -85,7 +82,7 @@ The LF Decentralized Trust staff will review requests. Please allow a 2-week tur
 
 The following criteria are used by the staff to aid in deciding which requests to approve. These criteria are subject to change. 
 
-Criteria for Considerations
+**Criteria for Considerations**
 
 * Reason for travel: LF Decentralized Trust umbrella or project, industry event, other open source or developer event
 
@@ -97,7 +94,7 @@ Criteria for Considerations
 
 * Total amount requested 
 
-### Getting Reimbursed
+**Getting Reimbursed**
 
 After the event, please submit your expenses within 30 days.
 
@@ -105,17 +102,15 @@ After the event, please submit your expenses within 30 days.
     
 *   Submit the completed forms along with itemized receipts to [community-fund@lfdecentralizedtrust.org](mailto:community-fund@lfdecentralizedtrust.org)
     
-
 Please note 
 
 *   Expenses without receipts can not be reimbursed.
     
 *   Reimbursements will generally be processed within 30 days.
     
-*   The total reimbursable amount is based on the actuals from submitted itemized receipts and does not exceed $1,500 per domestic trip and $2,000 per international trip. 
-    
+*   The total reimbursable amount is based on the actuals from submitted itemized receipts and does not exceed $1,500 per domestic trip and $2,000 per international trip.
 
-### Getting Help
+**Getting Help**
 
 Please direct any questions to [community-fund@lfdecentralizedtrust.org](mailto:community-fund@lfdecentralizedtrust.org)
 

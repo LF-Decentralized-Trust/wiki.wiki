@@ -42,7 +42,7 @@ In 2024 the Hyperledger Foundation transitioned to become LF Decentralized Trust
 
 # Community Travel Fund
 
-### About the Community Travel Fund
+**About the Community Travel Fund**
 
 The LF Decentralized Trust Community Travel Fund supports community members’ travel and attendance at events and activities that are _**directly**_ related to LF Decentralized Trust’s mission, goals, and initiatives. We support travel for individuals who are actively _**leading**_ LF Decentralized Trust projects, labs, groups and other community activities. 
 
@@ -50,7 +50,7 @@ The fund can cover the costs, in whole or in part, of a participant's transporta
 
 Note that the budget available for community travel funding is limited and we will not be able to support all travel requests and we may not be able to cover all of the expenses for travel requests we do choose to support. If you are unsure if the event you are interested in is covered by this policy, please feel free to contact [community-fund@lfdecentralizedtrust.org](mailto:community-fund@lfdecentralizedtrust.org) before submitting an application.
 
-### Community Travel Fund Rules
+**Community Travel Fund Rules**
 
 Valid travel expenses are:
 

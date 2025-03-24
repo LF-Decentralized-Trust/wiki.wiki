@@ -16,7 +16,7 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Monday, March 31 at 16:00 UTC / 9:00 PDT: [LFDT San Francisco hosts "Solang X Stellar: Compile and Deploy Solidity Contracts on Soroban"](https://www.meetup.com/lfdt-sf/events/306031969/)
 
-* Monday, March 31 at 16:00 UTC / 9:00 PDT: [LFDT Maryland hosts "How Open Source Communities Are Shaping CBDC Innovation"](https://www.meetup.com/lfdt-maryland/events/306685838/)
+* Monday, March 31 at 16:00 UTC / 9:00 PDT: [LFDT Maryland hosts "How Open-Source Communities Are Shaping Digital Currency Innovation"](https://www.meetup.com/lfdt-maryland/events/306685838/)
 
 * Wednesday, April 2 at 16:00 UTC / 9:00 PDT: [LFDT Toronto hosts "Stablecoins as a Payment Rail"](https://www.meetup.com/lfdt-toronto/events/306423261/)
 

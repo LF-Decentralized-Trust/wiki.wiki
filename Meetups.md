@@ -22,7 +22,7 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Wednesday, April 30 at 16:00 UTC / 9:00 PDT: [LFDT Madrid hosts "Bevel Operator Fabric with Hashicorp Vault"](https://www.meetup.com/lfdt-madrid/events/306650595/)
 
-* Monday, April 30 at 16:00 UTC / 9:00 PDT: [LDFT Maryland hosts "The Convergence of Blockchain and AI: A New Era for Entertainment and Digital Ownership"](https://www.meetup.com/lfdt-maryland/events/306687766/)
+* Wednesday, April 30 at 16:00 UTC / 9:00 PDT: [LDFT Maryland hosts "The Convergence of Blockchain and AI: A New Era for Entertainment and Digital Ownership"](https://www.meetup.com/lfdt-maryland/events/306687766/)
 
 * Thursday, May 1 at 16:00 UTC / 9:00 PDT: [LFDT Denver hosts "Career Fair: Preparing For A Career In Blockchain and Web3"](https://www.meetup.com/lfdt-denver/events/306795403/)
 

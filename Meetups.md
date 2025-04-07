@@ -12,8 +12,6 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## Online events
 
-* Monday, April 7 at 16:00 UTC / 9:00 PDT: [LDFT Maryland hosts "The Convergence of Blockchain and AI: A New Era for Entertainment and Digital Ownership"](https://www.meetup.com/lfdt-maryland/events/306687766/)
-
 * Tuesday, April 8 at 22:00 UTC / 19:00 BRT: [LFDT Brazil Chapter hosts "Criando redes Blockchain sem Complexidade: Plataforma GoChain"](https://www.meetup.com/lfdt-sao-paulo/events/306888286/)
 
 * Thursday, April 10 at 17:00 UTC / 10:00 PDT: [LFDT Latinoamerica Chapter hosts "Cómo Preparar Los Exámenes de Certificación de Hyperledger Fabric y Besu"](https://www.meetup.com/lfdt-madrid/events/306425288/)
@@ -23,6 +21,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 * Friday, April 25 at 14:00 UTC / 7:00 PDT: [LFDT Rio de Janeiro hosts "From Techno Feudalism to Crypto Enlightenment"](https://www.meetup.com/lfdt-sao-paulo/events/306790190/)
 
 * Wednesday, April 30 at 16:00 UTC / 9:00 PDT: [LFDT Madrid hosts "Bevel Operator Fabric with Hashicorp Vault"](https://www.meetup.com/lfdt-madrid/events/306650595/)
+
+* Monday, April 30 at 16:00 UTC / 9:00 PDT: [LDFT Maryland hosts "The Convergence of Blockchain and AI: A New Era for Entertainment and Digital Ownership"](https://www.meetup.com/lfdt-maryland/events/306687766/)
 
 * Thursday, May 1 at 16:00 UTC / 9:00 PDT: [LFDT Denver hosts "Career Fair: Preparing For A Career In Blockchain and Web3"](https://www.meetup.com/lfdt-denver/events/306795403/)
 

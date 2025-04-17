@@ -12,12 +12,6 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## Online events
 
-* Tuesday, April 8 at 22:00 UTC / 19:00 BRT: [LFDT Brazil Chapter hosts "Criando redes Blockchain sem Complexidade: Plataforma GoChain"](https://www.meetup.com/lfdt-sao-paulo/events/306888286/)
-
-* Thursday, April 10 at 17:00 UTC / 10:00 PDT: [LFDT Latinoamerica Chapter hosts "Cómo Preparar Los Exámenes de Certificación de Hyperledger Fabric y Besu"](https://www.meetup.com/lfdt-madrid/events/306425288/)
-
-* Thursday, April 17 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts "ZK Learning Group: Interactive Oracle Proofs (IOPs)"](https://www.meetup.com/lfdt-hungary/events/306831819/)
-
 * Friday, April 25 at 14:00 UTC / 7:00 PDT: [LFDT Rio de Janeiro hosts "From Techno Feudalism to Crypto Enlightenment"](https://www.meetup.com/lfdt-sao-paulo/events/306790190/)
 
 * Tuesday, April 29 at 22:00 UTC / 19:00 BRT: [LFDT Brazil Chapter hosts "Evoluindo para um Futuro Descentralizado: A Jornada da Hyperledger Foundation para a LF Decentralized Trust"](https://www.meetup.com/lfdt-sao-paulo/events/307185732/)
@@ -31,6 +25,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 * Wednesday, May 7 at 16:00 UTC / 9:00 PDT: [LFDT Madrid hosts "Deploy Hyperledger Fabric Nodes On Bare Metal With ChainLaunch"](https://www.meetup.com/lfdt-madrid/events/306650906/)
 
 * Thursday, May 15 at 16:00 UTC / 9:00 PDT: [LFDT Denver hosts "Career Fair: Blockchain and Web3 Job Opportunities and Interactive Break-out Sessions"](https://www.meetup.com/lfdt-denver/events/306795610/)
+
+* Thursday, May 22 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts "ZK Learning Group: Basics of circom programming"](https://www.meetup.com/lfdt-hungary/events/307268483/)
 
 ## Past events
 

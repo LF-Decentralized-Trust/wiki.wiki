@@ -12,8 +12,6 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## Online events
 
-* Friday, April 25 at 14:00 UTC / 7:00 PDT: [LFDT Rio de Janeiro hosts "From Techno Feudalism to Crypto Enlightenment"](https://www.meetup.com/lfdt-sao-paulo/events/306790190/)
-
 * Tuesday, April 29 at 22:00 UTC / 19:00 BRT: [LFDT Brazil Chapter hosts "Evoluindo para um Futuro Descentralizado: A Jornada da Hyperledger Foundation para a LF Decentralized Trust"](https://www.meetup.com/lfdt-sao-paulo/events/307185732/)
 
 * Wednesday, April 30 at 16:00 UTC / 9:00 PDT: [LFDT Madrid hosts "Bevel Operator Fabric with Hashicorp Vault"](https://www.meetup.com/lfdt-madrid/events/306650595/)

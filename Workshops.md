@@ -2,13 +2,14 @@ Workshops are in depth technical events that show you how to get started using a
 
 ### Upcoming Workshops
 
-* [Configure, Deploy, and Manage a Besu Private Network](https://zoom.us/webinar/register/7917380747048/WN_NZ8FgWbdThiDp_8TCByjkQ) on March 26th, 2025 at 8 AM Pacific
 * More workshops to be scheduled soon.
 
 ### Completed Workshops
 
 We've run previous workshops for a number of projects including Besu, Hyperledger Cacti, Hyperledger FireFly, Hyperledger Identus, Web3j and more. [Recordings of all of the past workshops](https://www.youtube.com/playlist?list=PL0MZ85B_96CEe44MIz7C89OXGkrm4zPok) are on the LF Decentralized Trust YouTube channel. Note that information about projects in older workshops may no longer be current with the latest development of those projects, so we recommend that you check out the projects' Github repos for the most up to date information.
 
+* [Configure, Deploy, and Manage a Besu Private Network](https://www.youtube.com/watch?v=WXDCtFdjywg) on Wed, March 26, 2025
+* [Unleash the Power of Hiero: A Developer’s Guide to Our SDKs](https://www.youtube.com/watch?v=eNDNY3hLksg) on Thursday, February 13, 2025
 * Details about workshops held prior to 2025 are also on the [Hyperledger wiki Workshop page](https://lf-hyperledger.atlassian.net/wiki/spaces/events/pages/21790888/Workshops).
 
 ### Other Learning Resources

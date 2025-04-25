@@ -6,9 +6,9 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## In person events
 
-* Tuesday, April 22 at 7:00 PM in Berlin: [Linux Foundation Decentralized Trust Berlin Live](https://www.meetup.com/lfdt-berlin/events/306912588/)
-
 * Wednesday, April 30 at 6:30 PM in Bruges: [Next-Generation Privacy for Enterprise DLT](https://www.meetup.com/lfdt-belgium/events/306915138/)
+
+* Tuesday, May 27 at 7:00 PM in Berlin: [Linux Foundation Decentralized Trust Berlin Live](https://www.meetup.com/lfdt-berlin/events/306934225/)
 
 ## Online events
 
@@ -23,8 +23,6 @@ We have an active community of meetup organizers and you're welcome to attend an
 * Thursday, May 1 at 16:00 UTC / 9:00 PDT: [LFDT Denver hosts "Career Fair: Preparing For A Career In Blockchain and Web3"](https://www.meetup.com/lfdt-denver/events/306795403/)
 
 * Wednesday, May 7 at 16:00 UTC / 9:00 PDT: [LFDT Madrid hosts "Deploy Hyperledger Fabric Nodes On Bare Metal With ChainLaunch"](https://www.meetup.com/lfdt-madrid/events/306650906/)
-
-* Thursday, May 15 at 16:00 UTC / 9:00 PDT: [LFDT Denver hosts "Career Fair: Blockchain and Web3 Job Opportunities and Interactive Break-out Sessions"](https://www.meetup.com/lfdt-denver/events/306795610/)
 
 * Thursday, May 22 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts "ZK Learning Group: Basics of circom programming"](https://www.meetup.com/lfdt-hungary/events/307268483/)
 

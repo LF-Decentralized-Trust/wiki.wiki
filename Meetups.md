@@ -6,8 +6,6 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## In person events
 
-* Wednesday, April 30 at 6:30 PM in Bruges: [Next-Generation Privacy for Enterprise DLT](https://www.meetup.com/lfdt-belgium/events/306915138/)
-
 * Tuesday, May 27 at 7:00 PM in Berlin: [Linux Foundation Decentralized Trust Berlin Live](https://www.meetup.com/lfdt-berlin/events/306934225/)
 
 ## Online events
@@ -17,6 +15,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 * Wednesday, April 30 at 16:00 UTC / 9:00 PDT: [LFDT Madrid hosts "Bevel Operator Fabric with Hashicorp Vault"](https://www.meetup.com/lfdt-madrid/events/306650595/)
 
 * Wednesday, April 30 at 16:00 UTC / 9:00 PDT: [LDFT Maryland hosts "The Convergence of Blockchain and AI: A New Era for Entertainment and Digital Ownership"](https://www.meetup.com/lfdt-maryland/events/306687766/)
+
+* Wednesday, April 30 at 16:30 UTC / 9:30 PDT: [LFDT Belgium hosts "Next-Generation Privacy for Enterprise DLT"](https://www.meetup.com/lfdt-belgium/events/306915138/)
 
 * Thursday, May 1 at 16:00 UTC / 9:00 PDT: [LFDT Denver hosts "Career Fair: Preparing For A Career In Blockchain and Web3"](https://www.meetup.com/lfdt-denver/events/306795403/)
 

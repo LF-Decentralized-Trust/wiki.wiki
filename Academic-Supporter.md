@@ -18,6 +18,6 @@ We're compiling a global list of higher education institutions that teach curric
 
 All information, including descriptions and links, is self-reported. Please contact the institutions directly to verify details—we’re happy to help with introductions if needed.
 
-To add your institution as an Academic Supporter, complete [this form], and we’ll review and include you in the list.
+To add your institution as an Academic Supporter, [complete this form](https://forms.gle/m6fonCHFnCgrPLf28), and we’ll review and include you in the list.
 
-For questions about the Academic Supporter program, please contact academic-supporter@lfdecentraliedtrust.org 
+For questions about the Academic Supporter program, please contact [academic-supporter@lfdecentraliedtrust.org](academic-supporter@lfdecentraliedtrust.org) 

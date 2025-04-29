@@ -20,4 +20,4 @@ All information, including descriptions and links, is self-reported. Please cont
 
 To add your institution as an Academic Supporter, [complete this form](https://forms.gle/m6fonCHFnCgrPLf28), and we’ll review and include you in the list.
 
-For questions about the Academic Supporter program, please contact [academic-supporter@lfdecentraliedtrust.org](academic-supporter@lfdecentraliedtrust.org) 
+For questions about the Academic Supporter program, please contact 

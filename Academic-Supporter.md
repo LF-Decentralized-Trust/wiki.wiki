@@ -1,12 +1,14 @@
-We're compiling a global list of higher education institutions that teach curriculum, conduct research, or contribute open source code related to blockchain, distributed ledgers, decentralized identity, tokenized assets, and other emerging decentralized technologies. These institutions—our Academic Supporters of LF Decentralized Trust—will help highlight academia’s vital role in advancing decentralized systems through education, research, and open collaboration. 
+We're compiling a global list of higher education institutions that are involved with the LF Decentralized Trust community in some way. This could involve teaching curriculum, conducting research, or contributing open source code related to blockchain, distributed ledgers, decentralized identity, tokenized assets, and other emerging decentralized technologies. These institutions are Academic Supporters of LF Decentralized Trust and play a vital role in advancing decentralized systems through education, research, and open collaboration. 
 
-* Arizona State University
-* Auburn University RFID Lab
+To add your institution as an Academic Supporter, [complete this form](https://forms.gle/m6fonCHFnCgrPLf28), and we’ll review for inclusion.
+
+* Arizona State University 
+* Auburn University RFID Lab: They used Hyperledger Fabric in their [CHain Integration Pilot](https://harbert.auburn.edu/news/RFIDblockchain.html) with the goal of integrating item-level data streams from various stakeholders into a blockchain solution
 * Blockchain at Berkeley
 * Business School of Hunan University
 * Cambridge Centre for Alternative Finance
 * Directorate of IT, Maharashtra
-* Portland State University
+* Portland State University: They created a [Business Blockchain Certificate](https://www.pdx.edu/sba/blockchain) course for graduate and upper division undergraduate students and non-degree seeking community members
 * UCLA Blockchain Lab
 * Universidad Tecnológica Nacional - Facultad Regional Córdoba
 * University College London
@@ -14,10 +16,8 @@ We're compiling a global list of higher education institutions that teach curric
 * University of Rome Tor Vergata
 * University of Southern California
 * Vilnius Gediminas Technical University
-* Yale University
+* Yale University: They helped launch and run the [Climate Action and Accounting Special Interest Group](https://lf-hyperledger.atlassian.net/wiki/spaces/CASIG/overview)
 
-All information, including descriptions and links, is self-reported. Please contact the institutions directly to verify details—we’re happy to help with introductions if needed.
-
-To add your institution as an Academic Supporter, [complete this form](https://forms.gle/m6fonCHFnCgrPLf28), and we’ll review for inclusion.
+All information, including descriptions and links, is self-reported. Please contact the institutions directly to verify details.
 
 For questions about the Academic Supporter program, please contact <academic-supporter@lfdecentraliedtrust.org>  

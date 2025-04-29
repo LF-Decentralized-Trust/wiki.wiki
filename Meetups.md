@@ -20,7 +20,7 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Thursday, May 1 at 16:00 UTC / 9:00 PDT: [LFDT Denver hosts "Career Fair: Preparing For A Career In Blockchain and Web3"](https://www.meetup.com/lfdt-denver/events/306795403/)
 
-* Wednesday, May 7 at 16:00 UTC / 9:00 PDT: [LFDT Madrid hosts "Deploy Hyperledger Fabric Nodes On Bare Metal With ChainLaunch"](https://www.meetup.com/lfdt-madrid/events/306650906/)
+* Wednesday, May 7 at 16:00 UTC / 9:00 PDT: [LFDT Madrid hosts "Deploy Hyperledger Fabric and Besu Nodes On Bare Metal With ChainLaunch"](https://www.meetup.com/lfdt-madrid/events/306650906/)
 
 * Thursday, May 22 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts "ZK Learning Group: Basics of circom programming"](https://www.meetup.com/lfdt-hungary/events/307268483/)
 

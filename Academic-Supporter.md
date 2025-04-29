@@ -1,5 +1,4 @@
-| Arizona State University                                     |
-| ------------------------------------------------------------ |
+| Arizona State University                                     | |
 | Auburn University RFID Lab                                   |
 | Blockchain at Berkeley                                       |
 | Business School of Hunan University                          |

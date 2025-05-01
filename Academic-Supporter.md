@@ -9,7 +9,7 @@ To add your institution as an Academic Supporter, [complete this form](https://f
 * Cambridge Centre for Alternative Finance: [Conceptualising DLT Systems](https://www.youtube.com/watch?v=37TetvHdC_8) presentation at Hyperledger Global Forum
 * Directorate of IT, Maharashtra
 * Portland State University: They created a [Business Blockchain Certificate](https://www.pdx.edu/sba/blockchain) course for graduate and upper division undergraduate students and non-degree seeking community members
-* UCLA Blockchain Lab
+* UCLA Blockchain Lab: UCLA hosted a [Hyperledger Hackfest](https://newsroom.ucla.edu/stories/hacking-the-humanities) in February 2018. A professor from UCLA also helped launch [Media & Entertainment Special Interest Group](https://lf-hyperledger.atlassian.net/wiki/spaces/MESIG/overview).
 * Universidad Tecnológica Nacional - Facultad Regional Córdoba
 * University College London
 * University of Nicosia

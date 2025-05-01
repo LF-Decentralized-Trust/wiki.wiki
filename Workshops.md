@@ -2,7 +2,7 @@ Workshops are in depth technical events that show you how to get started using a
 
 ### Upcoming Workshops
 
-* Bridging from Fabric to the EVM with the new Hyperledger Cacti CCIP Connector on June 18 at 12Noon ET / 9AM Pacific / 6pm CET
+* [Bridging from Fabric to the EVM with the new Hyperledger Cacti CCIP Connector](https://github.com/LF-Decentralized-Trust/wiki/wiki/Bridging-from-Fabric-to-the-EVM-with-the-new-Hyperledger-Cacti-CCIP-Connector) on June 18 at 12Noon ET / 9AM Pacific / 6pm CET
 * More workshops to be scheduled soon.
 
 ### Completed Workshops

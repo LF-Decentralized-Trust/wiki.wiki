@@ -15,7 +15,7 @@ To add your institution as an Academic Supporter, [complete this form](https://f
 * University of Nicosia: UNIC integrated Hyperledger Fabric into its MSc curriculum and online courses. They have been involved in developing EU-funded projects like [EUNOMIA](https://www.unic.ac.cy/iff/research/funded-research/eunomia/), a decentralized social media platform using Fabric for data integrity.
 * University of Rome Tor Vergata: Published a [research paper](https://www.mdpi.com/1999-5903/12/2/40) where they proposed a PKI validation system using Hyperledger Fabric to enhance security and detect misbehavior in certificate authorities.
 * University of Southern California: USC supported community engagement by hosting Meetup sessions [Integrating Blockchain & Big Data](https://www.meetup.com/lfdt-los-angeles/events/264393286/) and [The State of Blockchain: Talks by Brian Behlendorf & Industry Panel](https://www.meetup.com/lfdt-los-angeles/events/253795098/) organized with the Los Angeles Hyperledger group. 
-* Vilnius Gediminas Technical University
+* Vilnius Gediminas Technical University: Vilnius Tech published a [study](https://journals.vilniustech.lt/index.php/JCEM/article/view/18646) on using Hyperledger Fabric and IPFS to manage construction project data securely and efficiently in a decentralized system.
 * Yale University: They helped launch and run the [Climate Action and Accounting Special Interest Group](https://lf-hyperledger.atlassian.net/wiki/spaces/CASIG/overview)
 
 All information, including descriptions and links, is self-reported. Please contact the institutions directly to verify details.

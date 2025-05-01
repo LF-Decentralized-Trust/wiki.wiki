@@ -1,4 +1,5 @@
 Title: Bridging from Fabric to the EVM with the new Hyperledger Cacti CCIP Connector
+![image](https://github.com/user-attachments/assets/303b9751-65a4-47ec-8f1a-f7b1c3d15cff)
 
 Date/Time: Weds June 18 at 9AM PT / 12Noon ET / 6pm CET
 

@@ -2,10 +2,10 @@ We're compiling a global list of higher education institutions that are involved
 
 To add your institution as an Academic Supporter, [complete this form](https://forms.gle/m6fonCHFnCgrPLf28), and we’ll review for inclusion.
 
-* Arizona State University : SU explored blockchain applications including a carbon credit trading PoC with LightWorks, IoT data-sharing protocols, and blockchain coursework, using Hyperledger Fabric and Composer [Developer Showcase](https://www.lfdecentralizedtrust.org/blog/2019/02/06/developer-showcase-series-raj-sadaye)
+* Arizona State University : ASU explored blockchain applications including a carbon credit trading PoC with LightWorks, IoT data-sharing protocols, and blockchain coursework, using Hyperledger Fabric and Composer [Developer Showcase](https://www.lfdecentralizedtrust.org/blog/2019/02/06/developer-showcase-series-raj-sadaye)
 * Auburn University RFID Lab: They used Hyperledger Fabric in their [CHain Integration Pilot](https://harbert.auburn.edu/news/RFIDblockchain.html) with the goal of integrating item-level data streams from various stakeholders into a blockchain solution
 * Blockchain at Berkeley: Student-led organization. They hosted a [Developing on Hyperledger Technologies](https://www.eventbrite.com/e/developing-on-hyperledger-technologies-tickets-60513402215) workshop focused on Hyperledger Fabric and Ursa in 2019, featuring developers from IBM and Fujitsu.
-* Business School of Hunan University
+* Business School of Hunan University: HNU translated and submitted four chapters of the Hyperledger Fabric 1.2 manual and conducted research on Fabric [The privacy protection mechanism of Hyperledger Fabric and its application in supply chain finance](https://cybersecurity.springeropen.com/articles/10.1186/s42400-019-0022-2)
 * Cambridge Centre for Alternative Finance
 * Directorate of IT, Maharashtra
 * Portland State University: They created a [Business Blockchain Certificate](https://www.pdx.edu/sba/blockchain) course for graduate and upper division undergraduate students and non-degree seeking community members

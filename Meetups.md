@@ -22,7 +22,9 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Wednesday, May 7 at 16:00 UTC / 9:00 PDT: [LFDT Madrid hosts "Deploy Hyperledger Fabric and Besu Nodes On Bare Metal With ChainLaunch"](https://www.meetup.com/lfdt-madrid/events/306650906/)
 
-* Thursday, May 22 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts "ZK Learning Group: Basics of circom programming"](https://www.meetup.com/lfdt-hungary/events/307268483/)
+* Thursday, May 22 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts "ZK Learning Group: Basics of circom programming"](https://www.meetup.com/lfdt-hungary/events/307268483/)
+
+* Tuesday, May 27 at 18:00 PDT: [LFDT San Francisco hosts "How Socious Builds Digital Identity Solutions Using Hyperledger Identus"](https://www.meetup.com/lfdt-sf/events/307584910/)
 
 ## Past events
 

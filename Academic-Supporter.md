@@ -10,7 +10,7 @@ To add your institution as an Academic Supporter, [complete this form](https://f
 * Directorate of IT, Maharashtra
 * Portland State University: They created a [Business Blockchain Certificate](https://www.pdx.edu/sba/blockchain) course for graduate and upper division undergraduate students and non-degree seeking community members
 * UCLA Blockchain Lab: UCLA hosted a [Hyperledger Hackfest](https://newsroom.ucla.edu/stories/hacking-the-humanities) in February 2018. A professor from UCLA also helped launch [Media & Entertainment Special Interest Group](https://lf-hyperledger.atlassian.net/wiki/spaces/MESIG/overview).
-* Universidad Tecnológica Nacional - Facultad Regional Córdoba
+* Universidad Tecnológica Nacional - Facultad Regional Córdoba: UTN-FRC ran [hands-on blockchain development courses using Hyperledger Fabric](https://es.cointelegraph.com/news/the-2nd-edition-of-the-course-blockchain-development-with-hyperledger-fabric-is-coming) in 2020 and 2021. They participated in regional community building through events like [Mujeres que Abren Caminos](https://lists.lfdecentralizedtrust.org/g/community-latinoamerica-chapter/message/200?p=%2C%2C%2C20%2C0%2C0%2C0%3A%3Arecentpostdate%2Fsticky%2C%2CC%C3%B3rdoba%2C20%2C1%2C0%2C90762033) co-organized with Hyperledger Latinoamérica and Córdoba Blockchain Hub.
 * University College London
 * University of Nicosia
 * University of Rome Tor Vergata

@@ -17,3 +17,17 @@ This workshop is designed for developers, blockchain enthusiasts, and enterprise
 Workshop Leaders:
 
 [Peter Somogyvari](https://www.linkedin.com/in/peter-somogyvari/), Software Product Architect at Accenture
+
+Learning Resources
+If you'd like to get involved with the Hyperledger Cacti community, you are welcome to do so. Everything the Cacti project does is open to anyone who is interested.  More details about connecting with the Cacti community members are below:
+
+[Cactus Wiki](https://lf-hyperledger.atlassian.net/wiki/display/CACTUS/)
+[Cactus Mailing List](https://lists.hyperledger.org/g/cactus)
+[#Cactus Channel on Discord](https://lf-hyperledger.atlassian.net/wiki/display/HYP/Our+chat+service)
+[Cactus Working Group Calls](https://lf-hyperledger.atlassian.net/wiki/display/CACTUS/)
+[Standardizing DLT Interoperation: Implementing IETF Secure Asset Transfer Protocol in Hyperledger Cacti](https://lf-hyperledger.atlassian.net/wiki/spaces/events/pages/21794363/Standardizing+DLT+Interoperation+Implementing+IETF+Secure+Asset+Transfer+Protocol+in+Hyperledger+Cacti)
+[2023 Cacti for Interoperability Workshop](https://www.youtube.com/watch?v=TM-dnP2yzRM&list=PL0MZ85B_96CEe44MIz7C89OXGkrm4zPok&index=15&t=20s) Video
+[2023 Cacti for Interoperability Workshop Resources](https://lf-hyperledger.atlassian.net/wiki/display/events/Blockchain+Interoperability+with+Hyperledger+Cacti)
+[Hyperledger Discord](https://discord.com/invite/hyperledger)
+[Hyperledger GitHub](https://github.com/hyperledger)
+[Hyperledger Website](https://www.hyperledger.org/)

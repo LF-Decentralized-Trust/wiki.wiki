@@ -6,7 +6,7 @@ To add your institution as an Academic Supporter, [complete this form](https://f
 * Auburn University RFID Lab: They used Hyperledger Fabric in their [CHain Integration Pilot](https://harbert.auburn.edu/news/RFIDblockchain.html) with the goal of integrating item-level data streams from various stakeholders into a blockchain solution
 * Blockchain at Berkeley: Student-led organization. They hosted a [Developing on Hyperledger Technologies](https://www.eventbrite.com/e/developing-on-hyperledger-technologies-tickets-60513402215) workshop focused on Hyperledger Fabric and Ursa in 2019, featuring developers from IBM and Fujitsu.
 * Business School of Hunan University: HNU translated and submitted four chapters of the Hyperledger Fabric 1.2 manual and conducted research on Fabric [The privacy protection mechanism of Hyperledger Fabric and its application in supply chain finance](https://cybersecurity.springeropen.com/articles/10.1186/s42400-019-0022-2)
-* Cambridge Centre for Alternative Finance
+* Cambridge Centre for Alternative Finance: [Conceptualising DLT Systems](https://www.youtube.com/watch?v=37TetvHdC_8) presentation at Hyperledger Global Forum
 * Directorate of IT, Maharashtra
 * Portland State University: They created a [Business Blockchain Certificate](https://www.pdx.edu/sba/blockchain) course for graduate and upper division undergraduate students and non-degree seeking community members
 * UCLA Blockchain Lab

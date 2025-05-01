@@ -4,7 +4,7 @@ To add your institution as an Academic Supporter, [complete this form](https://f
 
 * Arizona State University : SU explored blockchain applications including a carbon credit trading PoC with LightWorks, IoT data-sharing protocols, and blockchain coursework, using Hyperledger Fabric and Composer [Developer Showcase](https://www.lfdecentralizedtrust.org/blog/2019/02/06/developer-showcase-series-raj-sadaye)
 * Auburn University RFID Lab: They used Hyperledger Fabric in their [CHain Integration Pilot](https://harbert.auburn.edu/news/RFIDblockchain.html) with the goal of integrating item-level data streams from various stakeholders into a blockchain solution
-* Blockchain at Berkeley
+* Blockchain at Berkeley: Student-led organization. They hosted a [Developing on Hyperledger Technologies](https://www.eventbrite.com/e/developing-on-hyperledger-technologies-tickets-60513402215)workshop focused on Hyperledger Fabric and Ursa in 2019, featuring developers from IBM and Fujitsu.
 * Business School of Hunan University
 * Cambridge Centre for Alternative Finance
 * Directorate of IT, Maharashtra

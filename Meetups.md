@@ -16,7 +16,7 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Tuesday, May 27 at 18:00 PDT: [LFDT San Francisco hosts "How Socious Builds Digital Identity Solutions Using Hyperledger Identus"](https://www.meetup.com/lfdt-sf/events/307584910/)
 
-* Wednesday, June 3 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Software supply chain attacks and defenses for Web3"](https://www.meetup.com/lfdt-sf/events/307677308/)
+* Tuesday, June 3 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Software supply chain attacks and defenses for Web3"](https://www.meetup.com/lfdt-sf/events/307677308/)
 
 ## Past events
 

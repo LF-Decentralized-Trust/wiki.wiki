@@ -18,6 +18,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Thursday, June 5 at 16:00 UTC / 9:00 PDT: [LFDT Denver hosts "Introduction to OpenOrigins & HOPrS - A New Framework for Trust in Digital Media"](https://www.meetup.com/lfdt-denver/events/307682445/)
 
+* Wednesday, June 11 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Introduction to Smoot - A New Blockchain Interoperability Project"](https://www.meetup.com/lfdt-sf/events/307803646/)
+
 ## Past events
 
 Recordings of most previous meetups can be found on the [LFDT YouTube channel](https://www.youtube.com/playlist?list=PL0MZ85B_96CEmmy0C6NF52ZCMNcY1Wryf).

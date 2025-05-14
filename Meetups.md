@@ -8,6 +8,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Tuesday, May 27 at 7:00 PM in Berlin: [Linux Foundation Decentralized Trust Berlin Live](https://www.meetup.com/lfdt-berlin/events/306934225/)
 
+* Monday, June 9 at 2:00 PM in São Paulo: [LFDT: Construindo Juntos a Infraestrutura Global para Ativos Digitais](https://www.meetup.com/lfdt-sao-paulo/events/307820956/)
+
 ## Online events
 
 * Thursday, May 22 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts "ZK Learning Group: Basics of circom programming"](https://www.meetup.com/lfdt-hungary/events/307268483/)

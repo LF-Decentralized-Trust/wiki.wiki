@@ -12,9 +12,9 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## Online events
 
-* Thursday, May 22 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts "ZK Learning Group: Basics of circom programming"](https://www.meetup.com/lfdt-hungary/events/307268483/)
-
 * Tuesday, May 27 at 18:00 PDT: [LFDT San Francisco hosts "How Socious Builds Digital Identity Solutions Using Hyperledger Identus"](https://www.meetup.com/lfdt-sf/events/307584910/)
+
+* Thursday, May 29 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts "ZK Learning Group: Basics of circom programming"](https://www.meetup.com/lfdt-hungary/events/307268483/)
 
 * Monday, June 2 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Software supply chain attacks and defenses for Web3"](https://www.meetup.com/lfdt-sf/events/307677308/)
 

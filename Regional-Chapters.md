@@ -3,6 +3,7 @@ LF Decentralized Trust Regional Chapters are organized groups of community membe
 # Active Chapters
 
 * Brazil Chapter
+* European Chapter
 * India Chapter
 * Japan Chapter
 * Latinoamerica Chapter
@@ -10,7 +11,6 @@ LF Decentralized Trust Regional Chapters are organized groups of community membe
 # Proposed Chapters
 
 * [Arabian Chapter](https://docs.google.com/document/d/1wxjTm8510UMNNES6VEc5iQdAXSkxjrOJuwKA1vEf2ZE/edit?tab=t.0#heading=h.jz631hmc3asz)
-* [European Chapter](https://docs.google.com/document/d/1tsctL0bDOvCWPa703QHEGP3Nx_dWAJsa4pzWYxpvyEg/edit?tab=t.0#heading=h.jz631hmc3asz)
 
 # Starting A Chapter
 

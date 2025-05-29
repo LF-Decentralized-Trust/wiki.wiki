@@ -12,15 +12,13 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## Online events
 
-* Tuesday, May 27 at 18:00 PDT: [LFDT San Francisco hosts "How Socious Builds Digital Identity Solutions Using Hyperledger Identus"](https://www.meetup.com/lfdt-sf/events/307584910/)
-
-* Thursday, May 29 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts "ZK Learning Group: Basics of circom programming"](https://www.meetup.com/lfdt-hungary/events/307268483/)
-
 * Monday, June 2 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Software supply chain attacks and defenses for Web3"](https://www.meetup.com/lfdt-sf/events/307677308/)
 
 * Thursday, June 5 at 16:00 UTC / 9:00 PDT: [LFDT Denver hosts "Introduction to OpenOrigins & HOPrS - A New Framework for Trust in Digital Media"](https://www.meetup.com/lfdt-denver/events/307682445/)
 
 * Wednesday, June 11 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Introduction to Smoot - A New Blockchain Interoperability Project"](https://www.meetup.com/lfdt-sf/events/307803646/)
+
+* Thursday, June 19 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts "ZK Learning Group: Advanced circom programming"](https://www.meetup.com/lfdt-hungary/events/308137216/)
 
 * Wednesday, June 25 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Free IP in the Age of Blockchain: Why Tokenized Ownership Is the New Standard"](https://www.meetup.com/lfdt-sf/events/308065112/)
 

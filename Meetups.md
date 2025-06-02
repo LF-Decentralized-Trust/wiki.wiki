@@ -6,7 +6,7 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## In person events
 
-* Monday, June 9 at 2:00 PM in São Paulo: [LFDT: Construindo Juntos a Infraestrutura Global para Ativos Digitais](https://www.meetup.com/lfdt-sao-paulo/events/307820956/)
+* Monday, June 9 at 2:00 PM in São Paulo: [LFDT: Construindo Juntos a Infraestrutura Global para Ativos Digitais](https://www.meetup.com/lfdt-sao-paulo/events/307845468/)
 
 * Wednesday, June 25 at 4:30 PM in London: [LF Decentralized Trust - London in person Meetup](https://www.meetup.com/lfdt-london/events/307824267/)
 

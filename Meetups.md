@@ -22,6 +22,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Wednesday, June 25 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Free IP in the Age of Blockchain: Why Tokenized Ownership Is the New Standard"](https://www.meetup.com/lfdt-sf/events/308065112/)
 
+* Wednesday, July 2 at 20:00 UTC / 13:00 PDT: [LFDT Sydney hosts "Verii Lab: Technology Stack for Decentralized Verifiable Credential Ecosystems"](https://www.meetup.com/lfdt-sydney/events/308280171/)
+
 ## Past events
 
 Recordings of most previous meetups can be found on the [LFDT YouTube channel](https://www.youtube.com/playlist?list=PL0MZ85B_96CEmmy0C6NF52ZCMNcY1Wryf).

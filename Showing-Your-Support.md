@@ -2,7 +2,7 @@ Many of our community members wish to show their support for LF Decentralized Tr
 
 ## Everybody!!
 
-First of all, everybody involved in LF Decentralized Trust (LFDT)  is a supporter of the community and should proudly identify themselves as a LFDT Supporter or LFDT Community Member. We really mean everybody. Even if you're only just a fan of what we are doing at LFDT, you are a LFDT Supporter. Showing your support that way is an easy way for all of us to build up LFDT and help ensure its future.
+First of all, everybody involved in LF Decentralized Trust (LFDT)  is a supporter of the community and should proudly identify themselves as a **LFDT Supporter or LFDT Community Member**. We really mean everybody. Even if you're only just a fan of what we are doing at LFDT, you are a LFDT Supporter. Showing your support that way is an easy way for all of us to build up LFDT and help ensure its future.
 
 We encourage supporters to get involved in any of the activities in the community that are of interest. Are you someone who attends meetups and other community events and gives presentations on LFDT technology? Are you someone who helps others get going with the tech? Do you write blog posts or create videos about LFDT projects? Are you helping people in your region learn about LFDT by taking part in a Chapter or by translating material into other languages? If you’re doing any of these things now, thank you for your contribution. If you’d like to start doing any of these things, [learn how to get involved](https://www.lfdecentralizedtrust.org/how-to-contribute).
 

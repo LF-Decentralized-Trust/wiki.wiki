@@ -50,26 +50,24 @@ These Hyperledger projects are in the incubation phase (see the [Project Lifecyc
 
 # Archived Projects
 
-Note: [Hyperledger Avalon](https://wiki.hyperledger.org/display/avalon), [Hyperledger Burrow](https://wiki.hyperledger.org/display/burrow/Hyperledger+Burrow), [Hyperledger Composer](https://wiki.hyperledger.org/display/composer), [Hyperledger Explorer](https://wiki.hyperledger.org/display/explorer/), [Hyperledger Grid](https://wiki.hyperledger.org/display/GRID/Hyperledger+Grid), [Hyperledger Quilt](https://wiki.hyperledger.org/pages/viewpage.action?pageId=2392579), [Hyperledger Sawtooth](https://wiki.hyperledger.org/display/sawtooth), [Hyperledger Transact](https://wiki.hyperledger.org/display/transact/Hyperledger+Transact) and [Hyperledger Ursa](https://wiki.hyperledger.org/display/ursa) have been moved to Archived status.  The code for the projects is still available.
+Note: 
+[Hyperledger Aries](https://github.com/hyperledger/aries),
+[Hyperledger Avalon](https://www.lfdecentralizedtrust.org/blog/blockchain-pioneers-hyperledger-avalon), 
+[Hyperledger Burrow](https://www.lfdecentralizedtrust.org/blog/blockchain-pioneers-hyperledger-burrow), 
+[Hyperledger Composer](https://www.lfdecentralizedtrust.org/blog/blockchain-pioneers-hyperledger-composer), 
+[Hyperledger Explorer](https://www.lfdecentralizedtrust.org/blog/blockchain-pioneers-hyperledger-explorer), 
+[Hyperledger Grid](https://www.lfdecentralizedtrust.org/blog/blockchain-pioneers-hyperledger-sawtooth-grid-and-transact), 
+[Hyperledger Quilt](https://wiki.hyperledger.org/pages/viewpage.action?pageId=2392579), 
+[Hyperledger Sawtooth](https://www.lfdecentralizedtrust.org/blog/blockchain-pioneers-hyperledger-sawtooth-grid-and-transact), 
+[Hyperledger Transact](https://www.lfdecentralizedtrust.org/blog/blockchain-pioneers-hyperledger-sawtooth-grid-and-transact) and 
+[Hyperledger Ursa](https://www.lfdecentralizedtrust.org/blog/blockchain-pioneers-hyperledger-ursa) 
+have been moved to Archived status.  The code for the projects is still available.
 
 # Labs
 
 [LFDT Labs](https://github.com/LF-Decentralized-Trust-labs) provides a space (i.e., GitHub repos) where work can easily be started without the creation of a project.  Labs are a good place to experiment and to start to build a community around an idea.  Several projects initially started out as a lab and then later become official community projects.  Anyone is welcome to [start a new lab](https://lf-decentralized-trust-labs.github.io/) and you're also welcome to contribute to an existing lab.
 
 Note that there are also a number of labs that are in the [Hyperledger Labs](https://github.com/hyperledger-labs/) repositories and have not yet migrated to LFDT Labs.
-
-# Special Interest Groups
-
-Special Interest Groups (SIGs) are industry specific groups of community members working together to help drive adoption of Hyperledger.  All of these groups are open, so feel free to get involved with anything that looks interesting.  You can also [add all Special Interest Group calls to your calendar](https://calendar.google.com/calendar/render?cid=c_443ttatp50lu812u8d1rlokbfs@group.calendar.google.com) to find out about upcoming meetings. [Learn more about Special Interest Groups.](https://wiki.hyperledger.org/display/HYP/Special+Interest+Groups)
-
-* [Climate Action and Accounting SIG](https://wiki.hyperledger.org/display/CASIG/Climate+Action+and+Accounting+SIG+Home)
-* [Financial Markets SIG](https://wiki.hyperledger.org/display/CMSIG/Financial+Markets+SIG)
-* [Healthcare SIG](https://wiki.hyperledger.org/display/HCSIG/Healthcare+SIG)
-* [Identity SIG](https://wiki.hyperledger.org/display/IWG/)
-* [Media and Entertainment SIG](https://wiki.hyperledger.org/display/MESIG/Media+and+Entertainment+SIG)
-* [Public Sector SIG](https://wiki.hyperledger.org/display/PSSIG/Public+Sector+SIG)
-* [Supply Chain and Trade Finance SIG](https://wiki.hyperledger.org/display/STSIG/)
-* [Telecom SIG](https://wiki.hyperledger.org/display/TCSIG/Telecom+SIG)
 
 # Task Forces 
 

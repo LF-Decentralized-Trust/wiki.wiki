@@ -8,8 +8,6 @@ Note: If you're looking for historical information about the Hyperledger communi
 
 These projects have successfully exited the incubation phase (see the [Project Lifecycle document](https://tsc.hyperledger.org/project-lifecycle.html) for more details about Graduated Projects).  All of these projects are open, so feel free to get involved with anything that looks interesting.  You can also [add all Project calls to your calendar](https://calendar.google.com/calendar/render?cid=c_qft4tjduepk4lo31h8ildo7ehk@group.calendar.google.com) to find out about upcoming meetings.
 
-[Hyperledger Aries](https://github.com/hyperledger/aries) allows trusted online peer-to-peer interactions based on decentralized identities and verifiable credentials. Aries includes a protocol definition, tools, and reference implementations. The Aries protocol supports identities rooted in a variety of distributed ledgers or blockchains. This approach to identity is often called Self Soverign Identity (SSI).
-
 [Besu](https://github.com/hyperledger/besu) is an Ethereum client designed to be enterprise-friendly for both public and private permissioned network use cases, with an extractable EVM implementation. It can also be run on test networks such as Sepolia and Görli. Hyperledger Besu includes several consensus algorithms including Proof of Stake, Proof of Work, and Proof of Authority (IBFT 2.0, QBFT, and Clique). Its comprehensive permissioning schemes are designed specifically for use in a consortium environment.
 
 [Hyperledger Cacti](https://github.com/hyperledger/cacti) is a blockchain integration tool designed to allow users to securely integrate different blockchains.
@@ -32,9 +30,7 @@ These Hyperledger projects are in the incubation phase (see the [Project Lifecyc
 
 [Hyperledger Caliper](https://github.com/hyperledger/caliper/) is a blockchain benchmark tool, it allows users to measure the performance of a blockchain implementation with a set of predefined use cases. Hyperledger Caliper will produce reports containing a number of performance indicators to serve as a reference when using the following blockchain solutions: Hyperledger Besu, Hyperledger Burrow, Ethereum, Hyperledger Fabric, FISCO BCOS, Hyperledger Iroha, and Hyperledger Sawtooth.
 
-[Hyperledger Cello](https://github.com/hyperledger/cello/) aims to serve as the operational dashboard for Blockchain, which reduces the effort required for creating, managing and using blockchains. Besides, it can also be used to facilitate creating Blockchain as a Service. Cello provides an operational console for managing blockchain’s efficiently and running on top of various infrastructures, e.g., baremetal, virtual machine, and various container platforms.
-
-[Credebl](https://github.com/credebl) is an open-source Decentralized Identity & Verifiable Credentials Management Platform that is used to build the Decentralized National Digital ID for [Royal Government of Bhutan](https://www.bhutanndi.com/) & [Papua New Guinea](https://www.biometricupdate.com/202410/papua-new-guinea-advances-digital-id-wallet-and-govt-platform-to-pilot), and [Sovio.id](https://sovio.id/) Platform by AYANWORKS.
+[CREDEBL](https://github.com/credebl) is an open-source Decentralized Identity & Verifiable Credentials Management Platform that is used to build the Decentralized National Digital ID for [Royal Government of Bhutan](https://www.bhutanndi.com/) & [Papua New Guinea](https://www.biometricupdate.com/202410/papua-new-guinea-advances-digital-id-wallet-and-govt-platform-to-pilot), and [Sovio.id](https://sovio.id/) Platform by AYANWORKS.
 
 [Hiero](https://github.com/hiero-ledger/) is the open source DLT codebase used to build the Hedera network; including the hashgraph consensus algorithm and all core services, tooling and libraries. Hiero supports the development of a wide range of decentralized applications and core platform features tailored for the Hedera network, including wallets, exchanges, explorers, bridges, SDKs, private ledgers, and advanced cryptographic solutions.
 
@@ -43,6 +39,8 @@ These Hyperledger projects are in the incubation phase (see the [Project Lifecyc
 [Lockness](https://github.com/LFDT-Lockness) aims to establish a new open source ecosystem focused on key management and digital signature protocols, including technologies like Multi-Party Computation (MPC), Threshold Signature Schemes (TSS), Hardware Security Modules (HSM) and other state-of-the-art protocols in public key cryptography and cryptographic modules.
 
 [Hyperledger Solang](https://github.com/hyperledger-solang) is a Solidity compiler written in rust which uses llvm as the compiler backend. Solang can compile Solidity for Solana and Substrate.
+
+[Smoot](https://github.com/LFDT-Smoot) is a modular, vendor-agnostic interoperability framework designed to enable seamless communication and execution across diverse blockchain networks.
 
 [Web3j](https://github.com/hyperledger/web3j) is a highly modular, reactive, type safe Java and Android library for working with Smart Contracts and integrating with clients (nodes) on the Ethereum network.
 

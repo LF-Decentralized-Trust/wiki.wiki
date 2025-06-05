@@ -57,7 +57,7 @@ Note:
 [Hyperledger Composer](https://www.lfdecentralizedtrust.org/blog/blockchain-pioneers-hyperledger-composer), 
 [Hyperledger Explorer](https://www.lfdecentralizedtrust.org/blog/blockchain-pioneers-hyperledger-explorer), 
 [Hyperledger Grid](https://www.lfdecentralizedtrust.org/blog/blockchain-pioneers-hyperledger-sawtooth-grid-and-transact), 
-[Hyperledger Quilt](https://wiki.hyperledger.org/pages/viewpage.action?pageId=2392579), 
+[Hyperledger Quilt](https://www.lfdecentralizedtrust.org/blog/blockchain-pioneers-hyperledger-quilt), 
 [Hyperledger Sawtooth](https://www.lfdecentralizedtrust.org/blog/blockchain-pioneers-hyperledger-sawtooth-grid-and-transact), 
 [Hyperledger Transact](https://www.lfdecentralizedtrust.org/blog/blockchain-pioneers-hyperledger-sawtooth-grid-and-transact) and 
 [Hyperledger Ursa](https://www.lfdecentralizedtrust.org/blog/blockchain-pioneers-hyperledger-ursa) 

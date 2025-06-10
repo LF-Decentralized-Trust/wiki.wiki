@@ -6,11 +6,17 @@ LF Decentralized Trust Regional Chapters are organized groups of community membe
 * European Chapter
 * India Chapter
 * Japan Chapter
-* Latinoamerica Chapter
 
 # Proposed Chapters
 
 * [Arabian Chapter](https://docs.google.com/document/d/1wxjTm8510UMNNES6VEc5iQdAXSkxjrOJuwKA1vEf2ZE/edit?tab=t.0#heading=h.jz631hmc3asz)
+
+# Inactive Chapters
+
+* [Africa Chapter](https://lf-hyperledger.atlassian.net/wiki/spaces/CP/pages/17432648)
+* [Australasia Chapter](https://lf-hyperledger.atlassian.net/wiki/spaces/CP/pages/17434815/Hyperledger+Australasia+Chapter)
+* [Italian Chapter](https://lf-hyperledger.atlassian.net/wiki/spaces/CP/pages/17433909)
+* [Latinoamerica Chapter](https://lf-hyperledger.atlassian.net/wiki/spaces/CP/pages/17432756)
 
 # Starting A Chapter
 

@@ -6,13 +6,9 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## In person events
 
-* Monday, June 9 at 2:00 PM in São Paulo: [LFDT: Construindo Juntos a Infraestrutura Global para Ativos Digitais](https://www.meetup.com/lfdt-sao-paulo/events/307845468/)
-
 * Wednesday, June 25 at 4:30 PM in London: [LF Decentralized Trust - London in person Meetup](https://www.meetup.com/lfdt-london/events/307824267/)
 
 ## Online events
-
-* Wednesday, June 11 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Introduction to Smoot - A New Blockchain Interoperability Project"](https://www.meetup.com/lfdt-sf/events/307803646/)
 
 * Thursday, June 19 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts "ZK Learning Group: Advanced circom programming"](https://www.meetup.com/lfdt-hungary/events/308137216/)
 

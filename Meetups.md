@@ -18,6 +18,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Monday, July 14 at 15:00 UTC / 8:00 PDT [LFDT San Francisco hosts "Learning Tokens. Connections with Online Learning Platforms. LMS & API Landscape."](https://www.meetup.com/lfdt-sf/events/308539893/)
 
+* Thursday, July 17 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts "ZK Learning Group: Basics of Noir programming"](https://www.meetup.com/lfdt-hungary/events/308562816/)
+
 ## Past events
 
 Recordings of most previous meetups can be found on the [LFDT YouTube channel](https://www.youtube.com/playlist?list=PL0MZ85B_96CEmmy0C6NF52ZCMNcY1Wryf).

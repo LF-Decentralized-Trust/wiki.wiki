@@ -10,8 +10,6 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## Online events
 
-* Thursday, June 19 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts "ZK Learning Group: Advanced circom programming"](https://www.meetup.com/lfdt-hungary/events/308137216/)
-
 * Wednesday, June 25 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Free IP in the Age of Blockchain: Why Tokenized Ownership Is the New Standard"](https://www.meetup.com/lfdt-sf/events/308065112/)
 
 * Wednesday, July 9 at 20:00 UTC / 13:00 PDT: [LFDT Sydney hosts "Verii Lab: Technology Stack for Decentralized Verifiable Credential Ecosystems"](https://www.meetup.com/lfdt-sydney/events/308280171/)

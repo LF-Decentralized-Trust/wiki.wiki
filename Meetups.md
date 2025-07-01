@@ -6,13 +6,13 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## In person events
 
-* Wednesday, June 25 at 4:30 PM in London: [LF Decentralized Trust - London in person Meetup](https://www.meetup.com/lfdt-london/events/307824267/)
+* No in person meetups currently scheduled.
 
 ## Online events
 
-* Wednesday, June 25 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Free IP in the Age of Blockchain: Why Tokenized Ownership Is the New Standard"](https://www.meetup.com/lfdt-sf/events/308065112/)
-
 * Wednesday, July 9 at 20:00 UTC / 13:00 PDT: [LFDT Sydney hosts "Verii Lab: Technology Stack for Decentralized Verifiable Credential Ecosystems"](https://www.meetup.com/lfdt-sydney/events/308280171/)
+
+* Wednesday, July 9 at 22:00 UTC / 19:00 BRT: [LFDT Brazil Chapter hosts "Melhorando a proteção de dados sensíveis em blockchains permissionadas"](https://www.meetup.com/lfdt-sao-paulo/events/308786140/)
 
 * Monday, July 14 at 15:00 UTC / 8:00 PDT [LFDT San Francisco hosts "Learning Tokens. Connections with Online Learning Platforms. LMS & API Landscape."](https://www.meetup.com/lfdt-sf/events/308539893/)
 

@@ -18,6 +18,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Thursday, July 17 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts "ZK Learning Group: Basics of Noir programming"](https://www.meetup.com/lfdt-hungary/events/308562816/)
 
+* Friday, July 25 at 14:00 UTC / 17:00 KSA: [LFDT Arabian Chapter hosts "Building a Unified Vision for Blockchain & Decentralized Trust in the Arab World"](https://www.meetup.com/lfdt-riyadh/events/309033711/)
+
 ## Past events
 
 Recordings of most previous meetups can be found on the [LFDT YouTube channel](https://www.youtube.com/playlist?list=PL0MZ85B_96CEmmy0C6NF52ZCMNcY1Wryf).

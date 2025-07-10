@@ -10,10 +10,6 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## Online events
 
-* Wednesday, July 9 at 20:00 UTC / 13:00 PDT: [LFDT Sydney hosts "Verii Lab: Technology Stack for Decentralized Verifiable Credential Ecosystems"](https://www.meetup.com/lfdt-sydney/events/308280171/)
-
-* Wednesday, July 9 at 22:00 UTC / 19:00 BRT: [LFDT Brazil Chapter hosts "Melhorando a proteção de dados sensíveis em blockchains permissionadas"](https://www.meetup.com/lfdt-sao-paulo/events/308786140/)
-
 * Monday, July 14 at 15:00 UTC / 8:00 PDT [LFDT San Francisco hosts "Learning Tokens. Connections with Online Learning Platforms. LMS & API Landscape."](https://www.meetup.com/lfdt-sf/events/308539893/)
 
 * Thursday, July 17 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts "ZK Learning Group: Basics of Noir programming"](https://www.meetup.com/lfdt-hungary/events/308562816/)

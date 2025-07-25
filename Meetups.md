@@ -10,8 +10,6 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## Online events
 
-* Friday, July 25 at 14:00 UTC / 17:00 KSA: [LFDT Arabian Chapter hosts "Building a Unified Vision for Blockchain & Decentralized Trust in the Arab World"](https://www.meetup.com/lfdt-riyadh/events/309033711/)
-
 * Friday, August 15 at 17:00 UTC / 20:00 EAT: [LFDT African Chapter hosts "Resumption of Activities for the African Charter under LF Decentralized Trust"](https://www.meetup.com/lfdt-kenya/events/309739596/)
 
 * Thursday, August 21 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts "ZK Learning Group: Advanced Noir programming"](https://www.meetup.com/lfdt-hungary/events/310089223/)

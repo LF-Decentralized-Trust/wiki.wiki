@@ -6,7 +6,7 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## In person events
 
-* No in person meetups currently scheduled.
+* Tuesday, September 16 at 4:00 PM: [LFDT Hungary hosts "Deeptech Day"](https://www.meetup.com/lfdt-hungary/events/310193501/)
 
 ## Online events
 

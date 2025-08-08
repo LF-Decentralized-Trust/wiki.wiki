@@ -1,3 +1,5 @@
+[Video](https://youtu.be/vlBsXzNqvDc)
+
 **Quick Recap**  
 The workshop introduced participants to Hyperledger Identus concepts and protocols, including digital identity, verifiable credentials, and DIDComm v2, with demonstrations of the end-to-end flow for issuing, verifying, and holding credentials on the Cardano blockchain. The team discussed their ongoing development work, including SDKs for multiple platforms, cloud agent platforms, and mediator systems for secure communication, while emphasizing the importance of decentralized approaches and chain-agnostic implementations. The session concluded with discussions about verifiable credentials in various use cases, including educational authentication and age verification, along with an overview of the platform's architecture and open-source contributions.
 

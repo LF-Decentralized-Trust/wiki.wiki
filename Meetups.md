@@ -20,11 +20,14 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Monday, September 22 at 15:00 UTC / 8:00 PDT: [LFDT Denver hosts "Using Rust to Interact with a Hyperledger Fabric Network"](https://www.meetup.com/lfdt-denver/events/310126710/)
 
-* Monday, October 6 at 15:00 UTC / 8:00 PDT [LFDT San Francisco hosts "Learning Tokens. Connections with Online Learning Platforms. First SDK."](https://www.meetup.com/lfdt-sf/events/309610117/)
+* Monday, October 6 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Learning Tokens. Connections with Online Learning Platforms. First SDK."](https://www.meetup.com/lfdt-sf/events/309610117/)
 
-* Tuesday, October 21 at 15:00 UTC / 8:00 PDT [LFDT San Francisco hosts "Fabric-X – Programming Model and Application Development Deep Dive"](https://www.meetup.com/lfdt-sf/events/310510064/)
+* Tuesday, October 21 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Fabric-X – Programming Model and Application Development Deep Dive"](https://www.meetup.com/lfdt-sf/events/310510064/)
 
-* Wednesday, November 19 at 16:00 UTC / 8:00 PST [LFDT San Francisco hosts "Fabric-X-Orderer Overview: A Scalable BFT Ordering Service for Fabric-X"](https://www.meetup.com/lfdt-sf/events/310510263/)
+* Wednesday, November 19 at 16:00 UTC / 8:00 PST: [LFDT San Francisco hosts "Fabric-X-Orderer Overview: A Scalable BFT Ordering Service for Fabric-X"](https://www.meetup.com/lfdt-sf/events/310510263/)
+
+* Tuesday, December 9 at 16:00 UTC / 8:00 PST: [LFDT San Francisco hosts "Fabric-X-Committer: A Microservices-Based Architecture for Ultra-High Throughput"](https://www.meetup.com/lfdt-sf/events/310510523/)
+
 ## Past events
 
 Recordings of most previous meetups can be found on the [LFDT YouTube channel](https://www.youtube.com/playlist?list=PL0MZ85B_96CEmmy0C6NF52ZCMNcY1Wryf).

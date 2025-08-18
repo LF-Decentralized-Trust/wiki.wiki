@@ -10,8 +10,6 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## Online events
 
-* Friday, August 15 at 17:00 UTC / 20:00 EAT: [LFDT African Chapter hosts "Resumption of Activities for the African Chapter under LF Decentralized Trust"](https://www.meetup.com/lfdt-kenya/events/309739596/)
-
 * Thursday, August 21 at 13:30 UTC / 6:30 PDT: [LFDT India Chapter hosts "Build A Digital Credentialing Solution With CREDEBL"](https://www.meetup.com/lfdt-pune/events/310470646/)
 
 * Thursday, August 21 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts "ZK Learning Group: Advanced Noir programming"](https://www.meetup.com/lfdt-hungary/events/310089223/)

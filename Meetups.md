@@ -12,6 +12,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Thursday, September 4 at 17:00 UTC / 10:00 PDT: [LFDT Belgium hosts "Trusted AI Agents: Architecting Identity and Granular Access for the Agentic Web"](https://www.meetup.com/lfdt-belgium/events/310597156/)
 
+* Tuesday, September 16 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts "ZK Learning Group: Proof of reserve, proof of solvency"](https://www.meetup.com/lfdt-hungary/events/310634471/)
+
 * Thursday, September 18 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Enterprise-Grade Performance with Couchbase Database Integration for Fabric"](https://www.meetup.com/lfdt-sf/events/310173811/)
 
 * Monday, September 22 at 15:00 UTC / 8:00 PDT: [LFDT Denver hosts "Using Rust to Interact with a Hyperledger Fabric Network"](https://www.meetup.com/lfdt-denver/events/310126710/)

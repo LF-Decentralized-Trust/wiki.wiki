@@ -10,10 +10,6 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## Online events
 
-* Thursday, August 21 at 13:30 UTC / 6:30 PDT: [LFDT India Chapter hosts "Build A Digital Credentialing Solution With CREDEBL"](https://www.meetup.com/lfdt-pune/events/310470646/)
-
-* Thursday, August 21 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts "ZK Learning Group: Advanced Noir programming"](https://www.meetup.com/lfdt-hungary/events/310089223/)
-
 * Thursday, September 4 at 17:00 UTC / 10:00 PDT: [LFDT Belgium hosts "Trusted AI Agents: Architecting Identity and Granular Access for the Agentic Web"](https://www.meetup.com/lfdt-belgium/events/310597156/)
 
 * Thursday, September 18 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Enterprise-Grade Performance with Couchbase Database Integration for Fabric"](https://www.meetup.com/lfdt-sf/events/310173811/)

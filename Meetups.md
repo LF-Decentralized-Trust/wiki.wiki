@@ -10,6 +10,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## Online events
 
+* Tuesday, September 2 at 22:00 UTC / 19:00 BRT: [LFDT Brazil Chapter hosts "Ptah: Framework Para Privacidade e Interoperabilidade em Ecossistemas Financeiros"](https://www.meetup.com/lfdt-sao-paulo/events/310729917/)
+
 * Thursday, September 4 at 17:00 UTC / 10:00 PDT: [LFDT Belgium hosts "Trusted AI Agents: Architecting Identity and Granular Access for the Agentic Web"](https://www.meetup.com/lfdt-belgium/events/310597156/)
 
 * Tuesday, September 9 at 15:00 UTC / 8:00 PDT: [LFDT Chicago hosts "Digital Twins For Simulation, Optimization And Modeling For Supply Chains"](https://www.meetup.com/lfdt-chicago/events/310655005/)

@@ -46,7 +46,7 @@ We also encourage you to share responsibilities with others and not do it all yo
 
 We will set up a new meetup group on the [LFDT Meetup pro account]((https://www.meetup.com/pro/lfdt/)) if there isn't already a group in your area. We will name your group after the city or region where you live, such as LFDT San Francisco or LFDT Morocco. If there is already a group in your area, we can talk about taking that group over or helping out an existing organizer.
 
-Once your group is created and your set as organizer, you'll have access to a range of tools you can use to help organize your events and connect with group members. If you’re not familiar with that site, please see [meetup.com's article about using their organizer tools](https://www.meetup.com/start/organizing/).
+Once your group is created and you're set as organizer, you'll have access to a range of tools on Meetup.com that you can use to help organize your events and connect with group members. If you’re not familiar with that site, please see [meetup.com's article about using their organizer tools](https://www.meetup.com/start/organizing/).
 
 Although we recommend that you use [meetup.com](http://meetup.com/), we do recognize that there may be reasons why using that site isn't the best fit for your local community. For example, [meetup.com](http://meetup.com/) isn't accessible in China so that community uses http://www.huodongxing.com/. Please [contact us](mailto:meetup@lfdecentralizedtrust.org) if you want to discuss other event hosting platforms. Note that these guidelines for running meetups will still apply and that we may also create a group on [meetup.com](http://meetup.com/) to point to where you are hosting your event in order to better promote your activities.
 
@@ -54,9 +54,9 @@ Although we recommend that you use [meetup.com](http://meetup.com/), we do recog
 
 There are over 180 LFDT meetup groups around the world and you can tap into the expertise and ideas of other organizers by collaborating with them on the following channels. We encourage you to sign up, introduce yourself and ask any questions you have.
 
-* [Mailing list](https://lists.hyperledger.org/g/meetups)
+* [Mailing list](https://lists.lfdecentralizedtrust.org/g/meetups)
 
-* [Bi-weekly Meetup organizer call](https://lists.hyperledger.org/g/meetups/calendar)
+* [Bi-weekly Meetup organizer call](https://lists.lfdecentralizedtrust.org/g/meetups/calendar)
 
 # Scheduling and promoting meetups
 
@@ -84,23 +84,23 @@ We have a design template that you're welcome to use to create a digital image t
 * Please make a copy of these slides in this file before modifying them so this template can be saved for other people to use
 * Go to File > Download As to get a version of the image in a format you can use on your meetup page, Twitter or wherever you'd like to share it
 
-We also have a template you can use to create slides for your event that use the LFDT branding.  You can find the slide template at: https://docs.google.com/presentation/d/1AUdBhtrVysDJj-C2W-uhAcGLOnkA_zis1_CRHEBOb-M/edit#slide=id.g2d3297a1121_0_0
+We also have a [slide template](https://docs.google.com/presentation/d/1AUdBhtrVysDJj-C2W-uhAcGLOnkA_zis1_CRHEBOb-M/edit#slide=id.g2d3297a1121_0_0) you can use to create slides for your event that use the LFDT branding.
 
 # Finding content and speakers
 
 We strive to create an environment where people who are interested in LFDT — developers, beginners and advanced users alike — can gather and talk about the technologies we’re creating and learn what is new in the space. Please do not use the Meetup platform to promote events unrelated to LFDT to your local community.
 
-Topics you cover should be tied in some way to the LFDT ecosystem, such as introductions to the community and the projects, demos of applications, explanations about how to get a development environment set up, or presentations of use cases that a person or organization is working on. They key is choosing topics that are right for your audience. Talks about code contribution and demos are great for technical audiences, but if your community would prefer talks on business use cases or would benefit from networking go for it!
+Topics you cover should be tied in some way to the LFDT ecosystem, such as introductions to the community and the projects, demos of applications, explanations about how to get a development environment set up, or presentations of use cases that a person or organization is working on. The key is choosing topics that are right for your audience. Talks about code contribution and demos are great for technical audiences, but if your community would prefer talks on business use cases or would benefit from networking, go for it!
 
-Note that there is no language requirement for a meetup. If you think that it will make more sense to make it in your native language, please do. And if you’d like to translate any English language materials that you've seen into your preferred language, you would be welcome to do that.
+Note that there is no language requirement for a meetup. If you think that it will make more sense to host it in your native language, please do. And if you’d like to translate any English language materials that you've seen into your preferred language, you are welcome to do that.
 
-If your looking to bring in speakers for an event, you can find speakers by meeting other community members in your area and finding out the interesting things they’re working on. We recommend that you use the Meetup tools to reach out to the members of your group and see if anyone there would like to speak at an event. You can also reach out beyond your local area and invite other people from the community to speak during an online event. You can also reach out to LFDT staff members who can help you find speakers on specific topics.
+If you're looking to bring in speakers for an event, you can find speakers by meeting other community members in your area and finding out the interesting things they’re working on. We recommend that you use the Meetup tools to reach out to the members of your group and see if anyone there would like to speak at an event. You can also reach out beyond your local area and invite other people from the community to speak during an online event. You can also reach out to LFDT staff members who can help you find speakers on specific topics.
 
 # Selecting a venue
 
 Different meetup groups will have different needs for venues — some groups will have big communities and will need a larger venue and some groups will be smaller and can use smaller spaces.
 
-If you’re just getting started and have a small number of members, you can meet informally in a coffee shop or other public space. Once you start getting a larger number of people though you’ll need to find a more formal meeting space that will allow for you to project slides, use a microphone, etc.
+If you’re just getting started and have a small number of members, you can meet informally in a coffee shop or other public space. However, once you start getting a larger number of people, you’ll need to find a more formal meeting space that will allow for you to project slides, use a microphone, etc.
 
 If you are working at an organization or are at a university, you may have easy access to space. If you don’t have access, many organizers have been able to find hosts in their local community who are happy to provide space for events. And considering that most meetups happen after working hours, it is often not a conflict for an organization or school to provide space in the evenings or on weekends.
 
@@ -114,27 +114,27 @@ Meetup.com also provides a way for you to [receive feedback from attendees of yo
 
 # Getting sponsorships and funding
 
-The LFDT project can provide funding of $12.50 per person up to $250 max for your first meetup. You can make requests for future funding, but it is not guaranteed. Please [contact us](mailto:meetup@lfdecentralizedtrust.org) if you are interested in this support.
+The LFDT project can provide funding up to $250 max for your first meetup. You can make requests for future funding, but it is not guaranteed. Please [contact us](mailto:meetup@lfdecentralizedtrust.org) if you are interested in this support.
 
-We don’t have the funding available to support every event that each meetup group organizes though, so organizers are encouraged to seek sponsorship from their local community to cover any costs that come from organizing events. Please carefully review these guidelines before seeking sponsors for your event.
+We don’t have the funding available to support every event that each meetup group organizes though, so organizers are encouraged to seek sponsorship from their local community to cover any costs that come from organizing events. Please carefully review these guidelines before seeking sponsors for your event:
 
-* Sponsorship is limited to venue sponsorship (existing office space can be donated for an event or a third party space could be funded) and food and beverage sponsorship
+* Sponsorship is limited to venue sponsorship (existing office space can be donated for an event, or a third party space could be funded) and food and beverage sponsorship.
 
 * Sponsorship dollars should not exceed the cost of either the venue or the food and beverages. Since the LFDT project is part of a non-profit with a mission to build and promote open source technologies, there should be no profit involved in running meetups.
 
 * Events must remain vendor agnostic. Sponsors can be recognized by adding their name/logo on the Meetup event page and thanked at the beginning of the meetup, but it should be clear that all events are run by the LFDT community and not by any specific organization.
 
-* Sponsors may speak at a meetup just like any other person or organization is welcome to speak at a meetup. Any talk a sponsor gives needs to relate to what they are doing with LFDT though and product pitches in return for sponsorship dollars are strictly forbidden.
+* Sponsors may speak at a meetup just like any other person or organization is welcome to speak at a meetup. Any talk a sponsor gives needs to relate to what they are doing with LFDT though, and product pitches in return for sponsorship dollars are strictly forbidden.
 
 * Sharing of any attendee data with sponsors is also strictly forbidden.
 
 # Running virtual meetups
 
-Meetup organizers are encouraged to consider running virtual meetups online when that makes sense for your local community members. This will help you reach a larger audience and may make it easier to find speakers. If you're planning an online event, [contact us](mailto:meetup@lfdecentralizedtrust.org) with the details and we can share it with other meetup groups so people in those locations can dial-in remotely.
+Meetup organizers are encouraged to consider running virtual meetups online when that it sense for your local community members. This will help you reach a larger audience and may make it easier to find speakers. If you're planning an online event, [contact us](mailto:meetup@lfdecentralizedtrust.org) with the details and we can share it with other meetup groups so people in those locations can dial-in remotely.
 
-LFDT has Zoom accounts that we can make available to organizers to use for running a virtual meetup. To request access to a Zoom account, [contact us](mailto:meetup@lfdecentralizedtrust.org) with information about the day and time you are hosting the virtual meetup.  We will then schedule the Zoom account and send you details on how to dial-in and record your events.  We can also talk about possibly livestreaming your online meetup to the LFDT YouTube channel.
+LFDT has Zoom accounts that we can make available to organizers to use for running a virtual meetup. To request access to a Zoom account, [contact us](mailto:meetup@lfdecentralizedtrust.org) with information about the day and time you are hosting the virtual meetup.  We will then schedule the Zoom meeting and send you details on how to dial-in and record your meetups.  We can also talk about possibly livestreaming your online meetup to the LFDT YouTube channel.
 
-For tips for running effective meetups, check out these useful resources:
+For tips for running effective virtual meetups, check out these useful resources:
 
 * [Meetup Webinar: Bringing Events Online](https://www.meetup.com/blog/webinar-recording-bringing-events-online/)
     
@@ -146,9 +146,9 @@ For tips for running effective meetups, check out these useful resources:
 
 # Streaming and recording live events
 
-If you are considering streaming and recording your events, please note that what you can legally record may vary across jurisdictions and you cannot record and stream copyrighted material, like music or other content, without a release.
+If you are considering streaming and recording your events, please note that what you can legally record may vary across jurisdictions, and you cannot record and stream copyrighted material, like music or other content, without a release.
 
-[Many meetup events are recorded or streamed](https://www.youtube.com/watch?v=ZS_P5LYSsqc&list=PL0MZ85B_96CEmmy0C6NF52ZCMNcY1Wryf) and those videos get hundreds of views on the LFDT YouTube channel.  Note that most of these were held as online meetups and those are simple to stream and record.  Streaming and recording an in person event is possible, but it is more challenging.
+[Many LFDT meetup events are recorded or streamed](https://www.youtube.com/playlist?list=PL0MZ85B_96CEmmy0C6NF52ZCMNcY1Wryf) and those videos get hundreds of views on the LFDT YouTube channel.  Note that most of these were held as online meetups and those are simple to stream and record.  Streaming and recording an in person event is possible, but it is more challenging.
 
 If you're thinking of streaming and recording an in person event, Mark Morris, the organizer for the [LFDT Austin](https://www.meetup.com/LFDT-Austin/) group, has shared some tips about how he streams and records his events at Capital Factory where they hold their meetups:
 

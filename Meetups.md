@@ -20,6 +20,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Thursday, September 18 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Enterprise-Grade Performance with Couchbase Database Integration for Fabric"](https://www.meetup.com/lfdt-sf/events/310173811/)
 
+* Friday, September 19 at 4:30 UTC / 10:00 IST: [LFDT India Chapter hosts "LFDT India Innovate 2025"](https://www.meetup.com/lfdt-pune/events/310707877/)
+
 * Monday, September 22 at 15:00 UTC / 8:00 PDT: [LFDT Denver hosts "Using Rust to Interact with a Hyperledger Fabric Network"](https://www.meetup.com/lfdt-denver/events/310126710/)
 
 * Monday, October 6 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Learning Tokens. Connections with Online Learning Platforms. First SDK."](https://www.meetup.com/lfdt-sf/events/309610117/)

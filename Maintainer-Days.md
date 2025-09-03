@@ -1,4 +1,4 @@
-# Maintainers Days on January 26-27 in New York City
+# Maintainer Days on January 26-27 in New York City
 
 ## When and Where
 

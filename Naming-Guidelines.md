@@ -99,10 +99,8 @@ LFDT staff will assist with:
 # Additional Considerations
 
 Existing names: If you already have a name and a trademark, you may propose it.
-
-You’ll need to **transfer the trademark** to the Linux Foundation for open governance.
-
-Projects cannot share the same name as a commercial product or service derived from the code.  Example: Hedera contributed code to LFDT, but the project was named Hiero (not Hedera).
+* You’ll need to **transfer the trademark** to the Linux Foundation for open governance.
+* Projects cannot share the same name as a commercial product or service derived from the code.  Example: Hedera contributed code to LFDT, but the project was named Hiero (not Hedera).
 
 Neutrality: Names should not reference one company, jurisdiction, or product.
 

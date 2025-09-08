@@ -20,6 +20,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Monday, September 22 at 15:00 UTC / 8:00 PDT: [LFDT Denver hosts "Using Rust to Interact with a Hyperledger Fabric Network"](https://www.meetup.com/lfdt-denver/events/310126710/)
 
+* Tuesday, September 23 at 16:00 UTC / 9:00 PDT [LFDT San Francisco hosts "Blockchain Foundations with Hedera: Certification & Hackathon Opportunities"](https://www.meetup.com/lfdt-sf/events/310943989/)
+
 * Wednesday, October 1 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "How FLEXBLOK.io And Besu Are Making Enterprise Blockchain A Reality"](https://www.meetup.com/lfdt-sf/events/310816039/)
 
 * Monday, October 6 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Learning Tokens. Connections with Online Learning Platforms. First SDK."](https://www.meetup.com/lfdt-sf/events/309610117/)

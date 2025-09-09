@@ -10,8 +10,6 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## Online events
 
-* Tuesday, September 9 at 15:00 UTC / 8:00 PDT: [LFDT Chicago hosts "Digital Twins For Simulation, Optimization And Modeling For Supply Chains"](https://www.meetup.com/lfdt-chicago/events/310655005/)
-
 * Tuesday, September 16 at 16:45 UTC / 9:45 PDT: [LFDT Hungary hosts "ZK Learning Group: Proof of reserve, proof of solvency"](https://www.meetup.com/lfdt-hungary/events/310634471/)
 
 * Thursday, September 18 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Enterprise-Grade Performance with Couchbase Database Integration for Fabric"](https://www.meetup.com/lfdt-sf/events/310173811/)

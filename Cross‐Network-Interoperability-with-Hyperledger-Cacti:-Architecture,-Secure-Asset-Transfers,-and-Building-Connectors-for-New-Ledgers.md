@@ -19,6 +19,6 @@ Demonstration of Asset Transfer Implementations in Cacti: Practical demonstratio
 The workshop is meant for developers, blockchain enthusiasts, and enterprise stakeholders who want to enhance their knowledge of DLT interoperability and standardized asset transfer protocols. While prior experience with blockchain fundamentals and some familiarity with Hyperledger Cacti can be helpful, it is not a strict requirement.
 
 ## Workshop Leaders
-Carlos Amaro 
-Venkatraman Ramakrishna 
-Andre Augusto
+* Carlos Amaro 
+* Venkatraman Ramakrishna 
+* Andre Augusto

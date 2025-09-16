@@ -2,7 +2,7 @@ Workshops are in depth technical events that show you how to get started using a
 
 ### Upcoming Workshops
 
-* More workshops to be scheduled soon.
+* Cross-Network Interoperability with Hyperledger Cacti: Architecture, Secure Asset Transfers, and Building Connectors for New Ledgers on Wednesday November 12, 2025 8amPT / 11amET / 6pmCET
 
 ### Completed Workshops
 

@@ -2,7 +2,7 @@ Workshops are in depth technical events that show you how to get started using a
 
 ### Upcoming Workshops
 
-* [Cross‐Network Interoperability with Hyperledger Cacti: Architecture, Secure Asset Transfers, and Building Connectors for New Ledgers](https://github.com/LF-Decentralized-Trust/wiki/wiki/Cross%E2%80%90Network-Interoperability-with-Hyperledger-Cacti:-Architecture,-Secure-Asset-Transfers,-and-Building-Connectors-for-New-Ledgers) on Wednesday November 12, 2025 8amPT / 11amET / 6pmCET
+* [Cross‐Network Interoperability with Hyperledger Cacti: Architecture, Secure Asset Transfers, and Building Connectors for New Ledgers](https://zoom.us/meeting/register/5rg6xeFuQp2hJqMWgL5E8g) on Wednesday November 12, 2025 8amPT / 11amET / 6pmCET
 
 ### Completed Workshops
 

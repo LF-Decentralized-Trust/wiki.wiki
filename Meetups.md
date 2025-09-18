@@ -10,10 +10,6 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## Online events
 
-* Tuesday, September 16 at 16:45 UTC / 9:45 PDT: [LFDT Hungary hosts "ZK Learning Group: Proof of reserve, proof of solvency"](https://www.meetup.com/lfdt-hungary/events/310634471/)
-
-* Thursday, September 18 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Enterprise-Grade Performance with Couchbase Database Integration for Fabric"](https://www.meetup.com/lfdt-sf/events/310173811/)
-
 * Thursday, September 18 at 22:00 UTC / 19:00 BRT: [LFDT Brazil Chapter hosts "Harpo-ZK: protocolo de privacidade para redes e apps EVM"](https://www.meetup.com/lfdt-sao-paulo/events/310963796/)
 
 * Friday, September 19 at 4:30 UTC / 10:00 IST: [LFDT India Chapter hosts "LFDT India Innovate 2025"](https://www.meetup.com/lfdt-pune/events/310707877/)
@@ -25,6 +21,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 * Wednesday, October 1 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "How FLEXBLOK.io And Besu Are Making Enterprise Blockchain A Reality"](https://www.meetup.com/lfdt-sf/events/310816039/)
 
 * Monday, October 6 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Learning Tokens. Connections with Online Learning Platforms. First SDK."](https://www.meetup.com/lfdt-sf/events/309610117/)
+
+* Tuesday, October 7 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "How Decentralization Will Shape The Future of Money, Governance & the Law"](https://www.meetup.com/lfdt-sf/events/311109001)
 
 * Tuesday, October 14 at 14:00 UTC / 7:00 PDT: [LFDT San Francisco hosts "From Documents to Decisions: Building an Enterprise AI Assistant with Multi-Agent RAG (AIFAQ Lab)"](https://www.meetup.com/lfdt-sf/events/311057820)
 

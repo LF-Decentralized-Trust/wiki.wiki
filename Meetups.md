@@ -6,13 +6,9 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## In person events
 
-* Tuesday, September 16 at 4:00 PM: [LFDT Hungary hosts "Deeptech Day"](https://www.meetup.com/lfdt-hungary/events/310193501/)
+
 
 ## Online events
-
-* Monday, September 22 at 15:00 UTC / 8:00 PDT: [LFDT Denver hosts "Using Rust to Interact with a Hyperledger Fabric Network"](https://www.meetup.com/lfdt-denver/events/310126710/)
-
-* Tuesday, September 23 at 16:00 UTC / 9:00 PDT [LFDT San Francisco hosts "Blockchain Foundations with Hedera: Certification & Hackathon Opportunities"](https://www.meetup.com/lfdt-sf/events/310943989/)
 
 * Wednesday, October 1 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "How FLEXBLOK.io And Besu Are Making Enterprise Blockchain A Reality"](https://www.meetup.com/lfdt-sf/events/310816039/)
 
@@ -23,6 +19,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 * Tuesday, October 14 at 14:00 UTC / 7:00 PDT: [LFDT San Francisco hosts "From Documents to Decisions: Building an Enterprise AI Assistant with Multi-Agent RAG (AIFAQ Lab)"](https://www.meetup.com/lfdt-sf/events/311057820)
 
 * Tuesday, October 21 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Fabric-X – Programming Model and Application Development Deep Dive"](https://www.meetup.com/lfdt-sf/events/310510064/)
+
+* Wednesday, October 22 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Making Zero-Knowledge Smart Contract Development Accessible, Secure and Practical"](https://www.meetup.com/lfdt-sf/events/311189782)
 
 * Thursday, October 23 at 16:00 UTC / 9:00 PDT [LFDT Hungary hosts "ZK Learning Group: Decentralized AI with ZK machine learning"](https://www.meetup.com/lfdt-hungary/events/311119947/)
 

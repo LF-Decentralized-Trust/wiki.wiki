@@ -18,6 +18,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Tuesday, October 14 at 14:00 UTC / 7:00 PDT: [LFDT San Francisco hosts "From Documents to Decisions: Building an Enterprise AI Assistant with Multi-Agent RAG (AIFAQ Lab)"](https://www.meetup.com/lfdt-sf/events/311057820)
 
+* Thursday, October 16 at 17:00 UTC / 10:00 PDT: [LFDT San Francisco hosts "CBWeb3: Building a Regional Digital Public Good for Inclusive Finance in Latin America & the Caribbean"](https://www.meetup.com/lfdt-sf/events/311205920)
+
 * Tuesday, October 21 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Fabric-X – Programming Model and Application Development Deep Dive"](https://www.meetup.com/lfdt-sf/events/310510064/)
 
 * Wednesday, October 22 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Making Zero-Knowledge Smart Contract Development Accessible, Secure and Practical"](https://www.meetup.com/lfdt-sf/events/311189782)

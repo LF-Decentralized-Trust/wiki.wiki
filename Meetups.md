@@ -10,8 +10,6 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## Online events
 
-* Monday, October 6 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Learning Tokens. Connections with Online Learning Platforms. First SDK."](https://www.meetup.com/lfdt-sf/events/309610117/)
-
 * Tuesday, October 7 at 15:00 UTC / 8:00 PDT: [LFDT Washington DC hosts "How Decentralization Will Shape The Future of Money, Governance & the Law"](https://www.meetup.com/lfdt-sf/events/311109001)
 
 * Tuesday, October 14 at 14:00 UTC / 7:00 PDT: [LFDT San Francisco hosts "From Documents to Decisions: Building an Enterprise AI Assistant with Multi-Agent RAG (AIFAQ Lab)"](https://www.meetup.com/lfdt-sf/events/311057820)
@@ -25,6 +23,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 * Wednesday, October 22 at 16:00 UTC / 9:00 PDT: [LFDT San Francisco hosts "How FLEXBLOK.io And Besu Are Making Enterprise Blockchain A Reality"](https://www.meetup.com/lfdt-sf/events/310816039/)
 
 * Thursday, October 23 at 16:00 UTC / 9:00 PDT [LFDT Hungary hosts "ZK Learning Group: Decentralized AI with ZK machine learning"](https://www.meetup.com/lfdt-hungary/events/311119947/)
+
+* Monday, October 27 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Learning Tokens. Connections with Online Learning Platforms. First SDK."](https://www.meetup.com/lfdt-sf/events/309610117/)
 
 * Tuesday, October 28 at 15:00 UTC / 8:00 PDT: [LFDT Madrid hosts "Configuración, Despliegue y Gestión de una Red Privada Besu"](https://www.meetup.com/lfdt-madrid/events/310892198/)
 

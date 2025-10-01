@@ -12,6 +12,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Tuesday, October 7 at 15:00 UTC / 8:00 PDT: [LFDT Washington DC hosts "How Decentralization Will Shape The Future of Money, Governance & the Law"](https://www.meetup.com/lfdt-sf/events/311109001)
 
+* Wednesday, October 8 at 22:00 UTC / 19:00 BRT: [LFDT Brazil Chapter hosts "Observatório Nacional de Blockchain e Projeto Ilíada da RNP"](https://www.meetup.com/lfdt-sao-paulo/events/311314801/)
+
 * Tuesday, October 14 at 14:00 UTC / 7:00 PDT: [LFDT San Francisco hosts "From Documents to Decisions: Building an Enterprise AI Assistant with Multi-Agent RAG (AIFAQ Lab)"](https://www.meetup.com/lfdt-sf/events/311057820)
 
 * Thursday, October 16 at 17:00 UTC / 10:00 PDT: [LFDT San Francisco hosts "CBWeb3: Building a Regional Digital Public Good for Inclusive Finance in Latin America & the Caribbean"](https://www.meetup.com/lfdt-sf/events/311205920)

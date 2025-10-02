@@ -32,6 +32,10 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Wednesday, October 29 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Naryo: A Lightweight Framework For Capturing And Broadcasting DLT Events"](https://www.meetup.com/lfdt-sf/events/310874042/)
 
+* Thursday, October 30 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "GitMesh – AI-Powered Git Collaboration Network for Open Source"](https://www.meetup.com/lfdt-sf/events/311344444)
+
+* Monday, November 10 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Empowering AI Agent protocols with TSP and First Person Credentials"](https://www.meetup.com/lfdt-sf/events/311344613/)
+
 * Wednesday, November 19 at 16:00 UTC / 8:00 PST: [LFDT San Francisco hosts "Fabric-X-Orderer Overview: A Scalable BFT Ordering Service for Fabric-X"](https://www.meetup.com/lfdt-sf/events/310510263/)
 
 * Tuesday, December 9 at 16:00 UTC / 8:00 PST: [LFDT San Francisco hosts "Fabric-X-Committer: A Microservices-Based Architecture for Ultra-High Throughput"](https://www.meetup.com/lfdt-sf/events/310510523/)

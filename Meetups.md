@@ -10,8 +10,6 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## Online events
 
-* Tuesday, October 7 at 15:00 UTC / 8:00 PDT: [LFDT Washington DC hosts "How Decentralization Will Shape The Future of Money, Governance & the Law"](https://www.meetup.com/lfdt-sf/events/311109001)
-
 * Wednesday, October 8 at 22:00 UTC / 19:00 BRT: [LFDT Brazil Chapter hosts "Observatório Nacional de Blockchain e Projeto Ilíada da RNP"](https://www.meetup.com/lfdt-sao-paulo/events/311314801/)
 
 * Tuesday, October 14 at 14:00 UTC / 7:00 PDT: [LFDT San Francisco hosts "From Documents to Decisions: Building an Enterprise AI Assistant with Multi-Agent RAG (AIFAQ Lab)"](https://www.meetup.com/lfdt-sf/events/311057820)
@@ -39,6 +37,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 * Monday, November 10 at 16:00 UTC / 8:00 PST: [LFDT Seattle hosts "Empowering AI Agent protocols with TSP and First Person Credentials"](https://www.meetup.com/lfdt-seattle-chapter/events/311344618/)
 
 * Wednesday, November 19 at 16:00 UTC / 8:00 PST: [LFDT San Francisco hosts "Fabric-X-Orderer Overview: A Scalable BFT Ordering Service for Fabric-X"](https://www.meetup.com/lfdt-sf/events/310510263/)
+
+* Monday, December 1 at 16:00 UTC / 8:00 PST: [LFDT San Francisco hosts "Learning Tokens. Connections with online learning platforms. Final SDK."](https://www.meetup.com/lfdt-sf/events/311440536/)
 
 * Tuesday, December 9 at 16:00 UTC / 8:00 PST: [LFDT San Francisco hosts "Fabric-X-Committer: A Microservices-Based Architecture for Ultra-High Throughput"](https://www.meetup.com/lfdt-sf/events/310510523/)
 

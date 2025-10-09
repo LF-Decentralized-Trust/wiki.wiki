@@ -6,7 +6,7 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## In person events
 
-
+* Monday, October 20 at 5:30 BST: [LFDT London hosts "The Digital Asset Landscape and the Road Ahead - London in-person Meetup"](https://www.meetup.com/lfdt-london/events/311452483/)
 
 ## Online events
 

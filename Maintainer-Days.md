@@ -10,7 +10,9 @@ Anyone can attend as long as you are a maintainer of a LF Decentralized Trust pr
 
 ## How To Register
 
-Details will be made available soon
+[Register for the event](https://register.linuxfoundation.org/event/lfdt-member-summit-2026/register)
+
+Note: That the event is free for all attendees and the registration will also include a registration for the LFDT Member Summit happening on January 28-29. All maintainers attending Maintainer Days are welcome to attend Member Summit even if you are not from a LFDT member company.
 
 ## Schedule and Agenda
 

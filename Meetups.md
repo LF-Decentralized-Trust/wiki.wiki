@@ -10,8 +10,6 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## Online events
 
-* Tuesday, October 14 at 14:00 UTC / 7:00 PDT: [LFDT San Francisco hosts "From Documents to Decisions: Building an Enterprise AI Assistant with Multi-Agent RAG (AIFAQ Lab)"](https://www.meetup.com/lfdt-sf/events/311057820)
-
 * Thursday, October 16 at 17:00 UTC / 10:00 PDT: [LFDT San Francisco hosts "CBWeb3: Building a Regional Digital Public Good for Inclusive Finance in Latin America & the Caribbean"](https://www.meetup.com/lfdt-sf/events/311205920)
 
 * Tuesday, October 21 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Fabric-X – Programming Model and Application Development Deep Dive"](https://www.meetup.com/lfdt-sf/events/310510064/)
@@ -33,6 +31,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 * Wednesday, November 5 at 17:00 UTC / 9:00 PST: [LFDT Charleston hosts "Simplifying Fabric Dev: New Features in Fablo"](https://www.meetup.com/lfdt-charleston/events/311411573/)
 
 * Monday, November 10 at 16:00 UTC / 8:00 PST: [LFDT Seattle hosts "Empowering AI Agent protocols with TSP and First Person Credentials"](https://www.meetup.com/lfdt-seattle-chapter/events/311344618/)
+
+* Tuesday, November 18 at 16:00 UTC / 8:00 PST: [LFDT San Francisco hosts "Deep Dive: Decentralized Directory (DeDi) — Infrastructure, Use Cases & Architecture"](https://www.meetup.com/lfdt-sf/events/311538281)
 
 * Wednesday, November 19 at 16:00 UTC / 8:00 PST: [LFDT San Francisco hosts "Fabric-X-Orderer Overview: A Scalable BFT Ordering Service for Fabric-X"](https://www.meetup.com/lfdt-sf/events/310510263/)
 

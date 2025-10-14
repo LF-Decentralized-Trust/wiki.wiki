@@ -6,11 +6,13 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## In person events
 
-* Monday, October 20 at 5:30 BST: [LFDT London hosts "The Digital Asset Landscape and the Road Ahead - London in-person Meetup"](https://www.meetup.com/lfdt-london/events/311452483/)
+* Monday, October 20 at 17:30 BST: [LFDT London hosts "The Digital Asset Landscape and the Road Ahead - London in-person Meetup"](https://www.meetup.com/lfdt-london/events/311452483/)
 
 ## Online events
 
 * Thursday, October 16 at 17:00 UTC / 10:00 PDT: [LFDT San Francisco hosts "CBWeb3: Building a Regional Digital Public Good for Inclusive Finance in Latin America & the Caribbean"](https://www.meetup.com/lfdt-sf/events/311205920)
+
+* Monday, October 20 at 18:00 BST / 10:00 PDT: [LFDT San Francisco hosts "The Digital Asset Landscape and the Road Ahead - Live-streamed from London"](https://www.meetup.com/lfdt-sf/events/311540338)
 
 * Tuesday, October 21 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Fabric-X – Programming Model and Application Development Deep Dive"](https://www.meetup.com/lfdt-sf/events/310510064/)
 

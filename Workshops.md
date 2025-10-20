@@ -8,10 +8,10 @@ Workshops are in depth technical events that show you how to get started using a
 
 We've run previous workshops for a number of projects including Besu, Hyperledger Cacti, Hyperledger FireFly, Hyperledger Identus, Web3j and more. [Recordings of all of the past workshops](https://www.youtube.com/playlist?list=PL0MZ85B_96CEe44MIz7C89OXGkrm4zPok) are on the LF Decentralized Trust YouTube channel. Note that information about projects in older workshops may no longer be current with the latest development of those projects, so we recommend that you check out the projects' Github repos for the most up to date information.
 
-* [Identus at Rare Evo](identus-workshop-rare-evo)
-* [Hiero at Rare Evo](hiero-workshop-rare-evo)
-* [Firefly at Rare Evo](firefly-workshop-rare-evo)
-* [Paladin at Rare Evo](paladin-workshop-rare-evo)
+* [Introduction to Hiero](https://www.youtube.com/watch?v=Bw_Jr7o021o) on Saturday, August 9, 2025
+* [Launch Your Own Multi-Chain Stablecoin with Hyperledger Firefly](https://www.youtube.com/watch?v=Sj1wwAmGUGI) on Saturday, August 9, 2025
+* [Composable Finance for DeFi Builders: Introducing Paladin](https://www.youtube.com/watch?v=B_-_t0aDgLs) on Saturday, August 9, 2025
+* [Introduction to the Identus Platform](https://www.youtube.com/watch?v=vlBsXzNqvDc) on Thursday, August 7, 2025
 * [Configure, Deploy, and Manage a Besu Private Network](https://www.youtube.com/watch?v=WXDCtFdjywg) on Wednesday, March 26, 2025
 * [Unleash the Power of Hiero: A Developer’s Guide to Our SDKs](https://www.youtube.com/watch?v=eNDNY3hLksg) on Thursday, February 13, 2025
 * Details about workshops held prior to 2025 are also on the [Hyperledger wiki Workshop page](https://lf-hyperledger.atlassian.net/wiki/spaces/events/pages/21790888/Workshops).

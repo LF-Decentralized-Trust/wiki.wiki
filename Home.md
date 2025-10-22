@@ -38,6 +38,8 @@ These Hyperledger projects are in the incubation phase (see the [Project Lifecyc
 
 [Lockness](https://github.com/LFDT-Lockness) aims to establish a new open source ecosystem focused on key management and digital signature protocols, including technologies like Multi-Party Computation (MPC), Threshold Signature Schemes (TSS), Hardware Security Modules (HSM) and other state-of-the-art protocols in public key cryptography and cryptographic modules.
 
+[Minokawa](https://github.com/LFDT-Minokawa) is a domain-specific language purpose-built for zero-knowledge execution that is focused on making smart contract development accessible, secure and practical.
+
 [Hyperledger Solang](https://github.com/hyperledger-solang) is a Solidity compiler written in rust which uses llvm as the compiler backend. Solang can compile Solidity for Solana and Substrate.
 
 [Smoot](https://github.com/LFDT-Smoot) is a modular, vendor-agnostic interoperability framework designed to enable seamless communication and execution across diverse blockchain networks.

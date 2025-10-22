@@ -6,17 +6,9 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## In person events
 
-* Monday, October 20 at 17:30 BST: [LFDT London hosts "The Digital Asset Landscape and the Road Ahead - London in-person Meetup"](https://www.meetup.com/lfdt-london/events/311452483/)
+* No in person meetups currently scheduled
 
 ## Online events
-
-* Monday, October 20 at 18:00 BST / 10:00 PDT: [LFDT San Francisco hosts "The Digital Asset Landscape and the Road Ahead - Live-streamed from London"](https://www.meetup.com/lfdt-sf/events/311540338)
-
-* Tuesday, October 21 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Fabric-X – Programming Model and Application Development Deep Dive"](https://www.meetup.com/lfdt-sf/events/310510064/)
-
-* Wednesday, October 22 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Making Zero-Knowledge Smart Contract Development Accessible, Secure and Practical"](https://www.meetup.com/lfdt-sf/events/311189782)
-
-* Wednesday, October 22 at 16:00 UTC / 9:00 PDT: [LFDT San Francisco hosts "How FLEXBLOK.io And Besu Are Making Enterprise Blockchain A Reality"](https://www.meetup.com/lfdt-sf/events/310816039/)
 
 * Thursday, October 23 at 16:00 UTC / 9:00 PDT [LFDT Hungary hosts "ZK Learning Group: Decentralized AI with ZK machine learning"](https://www.meetup.com/lfdt-hungary/events/311119947/)
 

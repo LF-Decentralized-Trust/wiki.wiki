@@ -30,6 +30,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Wednesday, November 19 at 17:00 UTC / 9:00 PST: [LFDT San Francisco hosts "What’s New With Web3j 5, The Ethereum Integration Library"](https://www.meetup.com/lfdt-sf/events/311587684)
 
+* Thursday, November 20 at 17:00 UTC / 9:00 PST: [LFDT Kyiv hosts "National and Ecosystem Approaches To Digital Identity and Wallets"](https://www.meetup.com/lfdt-kyiv/events/311673437/)
+
 * Monday, December 1 at 16:00 UTC / 8:00 PST: [LFDT San Francisco hosts "Learning Tokens. Connections with online learning platforms. Final SDK."](https://www.meetup.com/lfdt-sf/events/311440536/)
 
 * Tuesday, December 9 at 16:00 UTC / 8:00 PST: [LFDT San Francisco hosts "Fabric-X-Committer: A Microservices-Based Architecture for Ultra-High Throughput"](https://www.meetup.com/lfdt-sf/events/310510523/)

@@ -22,6 +22,9 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Monday, November 10 at 16:00 UTC / 8:00 PST: [LFDT Seattle hosts "Empowering AI Agent protocols with TSP and First Person Credentials"](https://www.meetup.com/lfdt-seattle-chapter/events/311344618/)
 
+* Thursday, November 13 at 16:00 UTC / 8:00 PST: [LFDT Hungary hosts "ZK Learning Group: Rollups
+"](https://www.meetup.com/lfdt-hungary/events/311685669/)
+
 * Tuesday, November 18 at 16:00 UTC / 8:00 PST: [LFDT San Francisco hosts "Deep Dive: Decentralized Directory (DeDi) — Infrastructure, Use Cases & Architecture"](https://www.meetup.com/lfdt-sf/events/311538281)
 
 * Wednesday, November 19 at 16:00 UTC / 8:00 PST: [LFDT San Francisco hosts "Fabric-X-Orderer Overview: A Scalable BFT Ordering Service for Fabric-X"](https://www.meetup.com/lfdt-sf/events/310510263/)

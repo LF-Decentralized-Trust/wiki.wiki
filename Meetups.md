@@ -10,12 +10,6 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## Online events
 
-* Monday, October 27 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Learning Tokens. Connections with Online Learning Platforms. First SDK."](https://www.meetup.com/lfdt-sf/events/309610117/)
-
-* Tuesday, October 28 at 15:00 UTC / 8:00 PDT: [LFDT Madrid hosts "Configuración, Despliegue y Gestión de una Red Privada Besu"](https://www.meetup.com/lfdt-madrid/events/310892198/)
-
-* Wednesday, October 29 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Naryo: A Lightweight Framework For Capturing And Broadcasting DLT Events"](https://www.meetup.com/lfdt-sf/events/310874042/)
-
 * Thursday, October 30 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "GitMesh – AI-Powered Git Collaboration Network for Open Source"](https://www.meetup.com/lfdt-sf/events/311344444)
 
 * Wednesday, November 5 at 17:00 UTC / 9:00 PST: [LFDT Charleston hosts "Simplifying Fabric Dev: New Features in Fablo"](https://www.meetup.com/lfdt-charleston/events/311411573/)

@@ -10,8 +10,6 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## Online events
 
-* Thursday, October 30 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "GitMesh – AI-Powered Git Collaboration Network for Open Source"](https://www.meetup.com/lfdt-sf/events/311344444)
-
 * Wednesday, November 5 at 17:00 UTC / 9:00 PST: [LFDT Charleston hosts "Simplifying Fabric Dev: New Features in Fablo"](https://www.meetup.com/lfdt-charleston/events/311411573/)
 
 * Monday, November 10 at 16:00 UTC / 8:00 PST: [LFDT Seattle hosts "Empowering AI Agent protocols with TSP and First Person Credentials"](https://www.meetup.com/lfdt-seattle-chapter/events/311344618/)
@@ -28,6 +26,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 * Thursday, November 20 at 17:00 UTC / 9:00 PST: [LFDT Kyiv hosts "National and Ecosystem Approaches To Digital Identity and Wallets"](https://www.meetup.com/lfdt-kyiv/events/311673437/)
 
 * Monday, December 1 at 16:00 UTC / 8:00 PST: [LFDT San Francisco hosts "Learning Tokens. Connections with online learning platforms. Final SDK."](https://www.meetup.com/lfdt-sf/events/311440536/)
+
+* Thursday, December 4 at 17:00 UTC / 9:00 PST: [LFDT San Francisco hosts "Web3 Virtual Machine for Agentic Development and Testing"](https://www.meetup.com/lfdt-sf/events/311779849/)
 
 * Tuesday, December 9 at 16:00 UTC / 8:00 PST: [LFDT San Francisco hosts "Fabric-X-Committer: A Microservices-Based Architecture for Ultra-High Throughput"](https://www.meetup.com/lfdt-sf/events/310510523/)
 

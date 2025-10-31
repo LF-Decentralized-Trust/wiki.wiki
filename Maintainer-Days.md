@@ -2,7 +2,14 @@
 
 ## When and Where
 
-Monday, January 26 and Tuesday, January 27 in New York City. Exact location to be announced soon.
+Monday, January 26 and Tuesday, January 27 in New York City at 300 Kent Avenue, Suite 707, Brooklyn, NY. Thank you to [LayerZero](https://layerzero.network/) for hosting this event.
+
+Here is information about few hotels close to the event: 
+* [Moxy Williamsburg](https://www.guestreservations.com/moxy-brooklyn-williamsburg/booking?utm_source=google&utm_medium=cpc&utm_campaign=20343017970&gad_source=1&gad_campaignid=20343017970&gbraid=0AAAAADiMQMat2ceqwh4VxlZHQ9LFP91Op&gclid=CjwKCAjwisnGBhAXEiwA0zEORzwvzfgu4r7da9L1VI4MGVlKHXuN-bicE2jUH3g_wIZe4KqOSaeOVxoCaigQAvD_BwE&ctTriggered=true) (closest)
+* [Arlo Williamsburg](https://arlohotels.com/williamsburg/)
+* [Wythe Hotel](https://www.wythehotel.com/)
+* [The Hoxton Williamsburg](https://thehoxton.com/williamsburg/?utm_source=google&utm_medium=local&utm_campaign=hotel-thehoxtonwilliamsburg)
+* [The William Vale](https://www.thewilliamvale.com/?gad_source=1&gad_campaignid=22062062310&gbraid=0AAAAAq0Hhm51n8fNPJwYBX1suC27w9xKD&gclid=Cj0KCQjwmYzIBhC6ARIsAHA3IkSXKsioAzCabLdAOM0pYiA4_UKZDnCvgGZlAAXLBGnXhHdNyv_rM-UaAqPNEALw_wcB)
 
 ## Who Can Attend
 

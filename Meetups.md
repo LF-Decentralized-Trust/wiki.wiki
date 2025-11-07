@@ -29,6 +29,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Tuesday, December 9 at 16:00 UTC / 8:00 PST: [LFDT San Francisco hosts "Fabric-X-Committer: A Microservices-Based Architecture for Ultra-High Throughput"](https://www.meetup.com/lfdt-sf/events/310510523/)
 
+* Wednesday, December 10 at 17:00 UTC / 9:00 PST: [LFDT San Francisco hosts "Introducing Hypernate: Data Mapper Framework for Hyperledger Fabric Chaincode"](https://www.meetup.com/lfdt-sf/events/311903802/)
+
 * Tuesday, December 16 at 5:30 PM PST: [LFDT San Francisco hosts "10 Years of Open Collaboration: Blockchain and Decentralized Tech at the Linux Foundation"](https://www.meetup.com/lfdt-sf/events/311891894/)
 
 ## Past events

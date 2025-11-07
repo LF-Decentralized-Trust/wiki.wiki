@@ -10,8 +10,6 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## Online events
 
-* Wednesday, November 5 at 17:00 UTC / 9:00 PST: [LFDT Charleston hosts "Simplifying Fabric Dev: New Features in Fablo"](https://www.meetup.com/lfdt-charleston/events/311411573/)
-
 * Monday, November 10 at 16:00 UTC / 8:00 PST: [LFDT Seattle hosts "Empowering AI Agent protocols with TSP and First Person Credentials"](https://www.meetup.com/lfdt-seattle-chapter/events/311344618/)
 
 * Thursday, November 13 at 16:00 UTC / 8:00 PST: [LFDT Hungary hosts "ZK Learning Group: Rollups

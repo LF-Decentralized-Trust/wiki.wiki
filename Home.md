@@ -38,6 +38,8 @@ These Hyperledger projects are in the incubation phase (see the [Project Lifecyc
 
 [Minokawa](https://github.com/LFDT-Minokawa) is a domain-specific language purpose-built for zero-knowledge execution that is focused on making smart contract development accessible, secure and practical.
 
+[Paladin](https://github.com/LFDT-Paladin) is a platform for building programmable privacy preserving tokens on EVM, with integrated client and wallet. Support for several privacy frameworks including ZKP tokens, issuer-backed tokens, and private smart contracts. 
+
 [Hyperledger Solang](https://github.com/hyperledger-solang) is a Solidity compiler written in rust which uses llvm as the compiler backend. Solang can compile Solidity for Solana and Substrate.
 
 [Smoot](https://github.com/LFDT-Smoot) is a modular, vendor-agnostic interoperability framework designed to enable seamless communication and execution across diverse blockchain networks.

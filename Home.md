@@ -56,8 +56,7 @@ Note:
 [Hyperledger Aries](https://github.com/hyperledger/aries),
 [Hyperledger Avalon](https://www.lfdecentralizedtrust.org/blog/blockchain-pioneers-hyperledger-avalon), 
 [Hyperledger Burrow](https://www.lfdecentralizedtrust.org/blog/blockchain-pioneers-hyperledger-burrow), 
-[Hyperledger Composer](https://www.lfdecentralizedtrust.org/blog/blockchain-pioneers-hyperledger-composer), 
-[Hyperledger Explorer](https://www.lfdecentralizedtrust.org/blog/blockchain-pioneers-hyperledger-explorer), 
+[Hyperledger Composer](https://www.lfdecentralizedtrust.org/blog/blockchain-pioneers-hyperledger-composer),  
 [Hyperledger Grid](https://www.lfdecentralizedtrust.org/blog/blockchain-pioneers-hyperledger-sawtooth-grid-and-transact), 
 [Hyperledger Quilt](https://www.lfdecentralizedtrust.org/blog/blockchain-pioneers-hyperledger-quilt), 
 [Hyperledger Sawtooth](https://www.lfdecentralizedtrust.org/blog/blockchain-pioneers-hyperledger-sawtooth-grid-and-transact), 
@@ -69,7 +68,7 @@ have been moved to Archived status.  The code for the projects is still availabl
 
 [LFDT Labs](https://github.com/LF-Decentralized-Trust-labs) provides a space (i.e., GitHub repos) where work can easily be started without the creation of a project.  Labs are a good place to experiment and to start to build a community around an idea.  Several projects initially started out as a lab and then later become official community projects.  Anyone is welcome to [start a new lab](https://lf-decentralized-trust-labs.github.io/) and you're also welcome to contribute to an existing lab.
 
-Note that there are also a number of labs that are in the [Hyperledger Labs](https://github.com/hyperledger-labs/) repositories and have not yet migrated to LFDT Labs.
+Note that there are also a number of labs that are in the [Hyperledger Labs](https://github.com/hyperledger-labs/) repositories and have not yet migrated to LFDT Labs. There are also some former projects that have been moved to labs: [Hyperledger Bevel](https://github.com/hyperledger-bevel/), [Hyperledger Cello](https://github.com/hyperledger-cello/), [Hyperledger Explorer](https://github.com/hyperledger-labs/blockchain-explorer).
 
 # Task Forces 
 

@@ -6,14 +6,9 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## In person events
 
-* No in person meetups currently scheduled
+* HYBRID EVENT: Tuesday, December 16 at 5:30 PM PST: [LFDT San Francisco hosts "10 Years of Open Collaboration: Blockchain and Decentralized Tech at the Linux Foundation"](https://www.meetup.com/lfdt-sf/events/311891894/)
 
 ## Online events
-
-* Monday, November 10 at 16:00 UTC / 8:00 PST: [LFDT Seattle hosts "Empowering AI Agent protocols with TSP and First Person Credentials"](https://www.meetup.com/lfdt-seattle-chapter/events/311344618/)
-
-* Thursday, November 13 at 17:00 UTC / 9:00 PST: [LFDT Hungary hosts "ZK Learning Group: Rollups
-"](https://www.meetup.com/lfdt-hungary/events/311685669/)
 
 * Tuesday, November 18 at 16:00 UTC / 8:00 PST: [LFDT San Francisco hosts "Deep Dive: Decentralized Directory (DeDi) — Infrastructure, Use Cases & Architecture"](https://www.meetup.com/lfdt-sf/events/311538281)
 
@@ -30,6 +25,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 * Tuesday, December 9 at 16:00 UTC / 8:00 PST: [LFDT San Francisco hosts "Fabric-X-Committer: A Microservices-Based Architecture for Ultra-High Throughput"](https://www.meetup.com/lfdt-sf/events/310510523/)
 
 * Wednesday, December 10 at 17:00 UTC / 9:00 PST: [LFDT San Francisco hosts "Introducing Hypernate: Data Mapper Framework for Hyperledger Fabric Chaincode"](https://www.meetup.com/lfdt-sf/events/311903802/)
+
+* Monday, December 15 at 17:00 UTC / 9:00 PST: [LFDT Hungary hosts "ZK Learning Group: Wrap-up, ZK login"](https://www.meetup.com/lfdt-hungary/events/312003662/)
 
 * Tuesday, December 16 at 5:30 PM PST: [LFDT San Francisco hosts "10 Years of Open Collaboration: Blockchain and Decentralized Tech at the Linux Foundation"](https://www.meetup.com/lfdt-sf/events/311891894/)
 

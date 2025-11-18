@@ -28,7 +28,7 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Monday, December 15 at 17:00 UTC / 9:00 PST: [LFDT Hungary hosts "ZK Learning Group: Wrap-up, ZK login"](https://www.meetup.com/lfdt-hungary/events/312003662/)
 
-* Tuesday, December 16 at 5:30 PM PST: [LFDT San Francisco hosts "10 Years of Open Collaboration: Blockchain and Decentralized Tech at the Linux Foundation"](https://www.meetup.com/lfdt-sf/events/311891894/)
+* Tuesday, December 16 at 6:00 PM PST: [LFDT San Francisco hosts "10 Years of Open Collaboration: Blockchain and Decentralized Tech at the Linux Foundation"](https://www.meetup.com/lfdt-sf/events/311891894/)
 
 ## Past events
 

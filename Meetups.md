@@ -10,8 +10,6 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## Online events
 
-* Tuesday, November 18 at 16:00 UTC / 8:00 PST: [LFDT San Francisco hosts "Deep Dive: Decentralized Directory (DeDi) — Infrastructure, Use Cases & Architecture"](https://www.meetup.com/lfdt-sf/events/311538281)
-
 * Wednesday, November 19 at 16:00 UTC / 8:00 PST: [LFDT San Francisco hosts "Fabric-X-Orderer Overview: A Scalable BFT Ordering Service for Fabric-X"](https://www.meetup.com/lfdt-sf/events/310510263/)
 
 * Wednesday, November 19 at 17:00 UTC / 9:00 PST: [LFDT San Francisco hosts "What’s New With Web3j 5, The Ethereum Integration Library"](https://www.meetup.com/lfdt-sf/events/311587684)

@@ -26,11 +26,27 @@ Note: That the event is free for all attendees and the registration will also in
 ### Monday, January 26
 
 | Time | Topic | Speakers |
-|||
-|||
-|||
-|||
-|||
+| --- | :-- | --: |
+| 8:30 - 9:00 AM | Registration and Breakfast |
+| 9:00 - 9:30 AM | Welcome and Introductions |
+| 9:30 - 9:45 AM | Resources to support your project or lab |
+| 9:45 - 10:30 AM | Best Practice break-outs |
+| 10:30 - 11:00 AM | Break |
+| 11:00 - 11:30 AM | Designing for Contribution: How Good First Issues Accelerate Community Growth and Maintainer Scalability - Insights from Hiero |
+| 11:30 - 12:00 PM | How Your Project or Lab Can Leverage the LFDT Mentorship Program |
+| 12:00 - 1:30 PM | Lunch |
+| 1:30 - 2:00 PM | State of the Ledgers Lighting Talks (Fabric, Hiero, Besu) |
+| 2:00 - 3:00 PM | State of interoperability Lightning Talks and Panel Discussions (Cacti, Smoot, LayerZero) |
+| 3:00 - 3:30 PM | Break |
+| 3:30 - 4:30 PM | State of Decentralized Identity Lightning Talks and Ecosystem Map Discussion |
+| 4:30 - 5:00 PM | Wrap-up and review of agenda for tomorrow |
+
+### Tuesday, January 27
+| | |
+| | |
+| | |
+
+
 
 
 We want your help putting an agenda together to make sure we're covering the topics that you're interested in. [If you'd like to suggest topics, reach out and we're happy to help](mailto:community-architects@lfdecentralizedtrust.org).

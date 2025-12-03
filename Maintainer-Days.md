@@ -23,6 +23,16 @@ Note: That the event is free for all attendees and the registration will also in
 
 ## Schedule and Agenda
 
+### Monday, January 26
+
+| Time | Topic | Speakers |
+|||
+|||
+|||
+|||
+|||
+
+
 We want your help putting an agenda together to make sure we're covering the topics that you're interested in. [If you'd like to suggest topics, reach out and we're happy to help](mailto:community-architects@lfdecentralizedtrust.org).
 
 # Past Events

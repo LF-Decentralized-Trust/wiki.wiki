@@ -50,7 +50,7 @@ We want your help putting an agenda together to make sure we're covering the top
 | 9:00 - 9:30 AM | Vendor Neutral by Design: Building Healthy Open Source Ecosystems with Diverse Stakeholders |
 | 9:30 - 10:00 AM | Project and Lab lightning talks (Minokawa, Paladin, FireFly, others not covered yesterday) |
 | 10:30 - 11:00 AM | Break |
-| 11:00 - 12:00 PM | Break-outs: Interoperability deep dive, Identity deep dive, others |
+| 11:00 - 12:00 PM | Break-outs: Interoperability deep dive, Identity deep dive, Contributor Site improvements, others |
 | 12:00 - 1:30 PM | Lunch |
 | 1:30 - 4:00 PM | Open time for collaboration |
 | 4:00 - 4:30 PM | Wrap up |

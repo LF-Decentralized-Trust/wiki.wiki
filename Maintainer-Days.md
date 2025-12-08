@@ -35,7 +35,7 @@ We want your help putting an agenda together to make sure we're covering the top
 | 9:45 - 10:30 AM | Best Practice break-outs |
 | 10:30 - 11:00 AM | Break |
 | 11:00 - 11:30 AM | Designing for Contribution: How Good First Issues Accelerate Community Growth and Maintainer Scalability - Insights from Hiero |
-| 11:30 - 12:00 PM | How Your Project or Lab Can Leverage the LFDT Mentorship Program |
+| 11:30 - 12:00 PM | How Your Project or Lab Can Leverage the LFDT Mentorship Program | Maria Munaro, Marcus Brandenburger, Samuel Venzi
 | 12:00 - 1:30 PM | Lunch |
 | 1:30 - 2:00 PM | State of the Ledgers Lighting Talks (Fabric, Hiero, Besu) |
 | 2:00 - 3:00 PM | State of interoperability Lightning Talks and Panel Discussions (Cacti, Smoot, LayerZero) |

@@ -6,7 +6,7 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## In person events
 
-* HYBRID EVENT: Tuesday, December 17 at 5:30 PM PST: [LFDT San Francisco hosts "10 Years of Open Collaboration: Blockchain and Decentralized Tech at the Linux Foundation"](https://www.meetup.com/lfdt-sf/events/311891894/)
+* HYBRID EVENT: Wednesday, December 17 at 5:30 PM PST: [LFDT San Francisco hosts "10 Years of Open Collaboration: Blockchain and Decentralized Tech at the Linux Foundation"](https://www.meetup.com/lfdt-sf/events/311891894/)
 
 ## Online events
 

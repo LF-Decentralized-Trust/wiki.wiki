@@ -40,7 +40,7 @@ We want your help putting an agenda together to make sure we're covering the top
 | 1:30 - 2:00 PM | State of the Ledgers Lighting Talks (Fabric, Hiero, Besu) |
 | 2:00 - 3:00 PM | State of interoperability Lightning Talks and Panel Discussions (Cacti, Smoot, LayerZero) |
 | 3:00 - 3:30 PM | Break |
-| 3:30 - 4:30 PM | State of Decentralized Identity Lightning Talks and Ecosystem Map Discussion |
+| 3:30 - 4:30 PM | State of Decentralized Identity Lightning Talks and Ecosystem Map Discussion | Wenjing Chu
 | 4:30 - 5:00 PM | Wrap-up and review of agenda for tomorrow |
 
 ### Tuesday, January 27

@@ -48,7 +48,7 @@ We want your help putting an agenda together to make sure we're covering the top
 | --- | :-- | --: |
 | 8:30 - 9:00 AM | Registration and Breakfast |
 | 9:00 - 9:30 AM | Vendor Neutral by Design: Building Healthy Open Source Ecosystems with Diverse Stakeholders |
-| 9:30 - 10:00 AM | Project and Lab lightning talks (Minokawa, Fablo, others not covered yesterday) | Kevin Millikin, Umegbewe Nwebedu
+| 9:30 - 10:00 AM | Project and Lab lightning talks (Minokawa, Fablo, Bevel, others not covered yesterday) | Kevin Millikin, Umegbewe Nwebedu, Aditya Joshi
 | 10:30 - 11:00 AM | Break |
 | 11:00 - 12:00 PM | Break-outs: Interoperability deep dive, Identity deep dive, Contributor Site improvements, others |
 | 12:00 - 1:30 PM | Lunch |

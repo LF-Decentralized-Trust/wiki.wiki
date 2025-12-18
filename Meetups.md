@@ -6,11 +6,9 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## In person events
 
-* HYBRID EVENT: Wednesday, December 17 at 5:30 PM PST: [LFDT San Francisco hosts "10 Years of Open Collaboration: Blockchain and Decentralized Tech at the Linux Foundation"](https://www.meetup.com/lfdt-sf/events/311891894/)
+* none scheduled at this time.
 
 ## Online events
-
-* Wednesday, December 17 at 6:00 PM PST: [LFDT San Francisco hosts "10 Years of Open Collaboration: Blockchain and Decentralized Tech at the Linux Foundation"](https://www.meetup.com/lfdt-sf/events/311891894/)
 
 * Wednesday, January 14 at 20:00 UTC / 3:00 PM EST: [LFDT San Francisco hosts "Exploring A Modular Approach Towards Standardizing Generic zk-SNARKs"](https://www.meetup.com/lfdt-sf/events/312256529/)
 

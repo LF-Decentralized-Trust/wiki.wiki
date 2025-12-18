@@ -10,13 +10,15 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## Online events
 
-* Wednesday, December 17 at 19:00 BRT / 2:00 PM PST: [LFDT Sao Paulo hosts "Ativos Digitais no Brasil: Estratégias para Infraestrutura Empresarial"](https://www.meetup.com/lfdt-sao-paulo/events/312357977)
-
 * Wednesday, December 17 at 6:00 PM PST: [LFDT San Francisco hosts "10 Years of Open Collaboration: Blockchain and Decentralized Tech at the Linux Foundation"](https://www.meetup.com/lfdt-sf/events/311891894/)
 
 * Wednesday, January 14 at 20:00 UTC / 3:00 PM EST: [LFDT San Francisco hosts "Exploring A Modular Approach Towards Standardizing Generic zk-SNARKs"](https://www.meetup.com/lfdt-sf/events/312256529/)
 
 * Thursday, January 15 at 15:00 UTC / 7:00 AM PST: [LFDT San Francisco hosts "How To Build A Cross-Chain Application Using The Smoot Framework"](https://www.meetup.com/lfdt-sf/events/312450018/)
+
+* Thursday, January 29 at 17:00 UTC / 9:00 AM PST: [LFDT Hungary hosts "ZK Learning Group: STARK"](https://www.meetup.com/lfdt-hungary/events/312454081)
+
+* Tuesday, February 3 at 16:00 UTC / 8:00 PST: [LFDT San Francisco hosts "Programming Chaincode in Rust for Hyperledger Fabric"](https://www.meetup.com/lfdt-sf/events/312480258)
 
 * Thursday, February 5 at 16:00 UTC / 8:00 PST: [LFDT San Francisco hosts "Intro to Identity Agents: Solving the World's Largest Problem"](https://www.meetup.com/lfdt-sf/events/312357795)
 

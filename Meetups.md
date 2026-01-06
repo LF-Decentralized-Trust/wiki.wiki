@@ -22,7 +22,7 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Thursday, February 26 at 17:00 UTC / 9:00 PST: [LFDT Hungary hosts "ZK Learning Group: FRI (Fast Reed-Solomon IOP of Proximity)"](https://www.meetup.com/lfdt-hungary/events/312600068/)
 
-* Thursday, March 26 at 17:00 UTC / 9:00 PST: [LFDT Hungary hosts "ZK Learning Group: Null-Wissen-Beweis (Auf Deutsch)"](https://www.meetup.com/lfdt-hungary/events/312606404/)
+* Thursday, March 26 at 17:00 UTC / 10:00 PDT: [LFDT Hungary hosts "ZK Learning Group: Null-Wissen-Beweis (Auf Deutsch)"](https://www.meetup.com/lfdt-hungary/events/312606404/)
 
 ## Past events
 

@@ -20,6 +20,10 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Thursday, February 5 at 16:00 UTC / 8:00 PST: [LFDT San Francisco hosts "Intro to Identity Agents: Solving the World's Largest Problem"](https://www.meetup.com/lfdt-sf/events/312357795)
 
+* Thursday, February 26 at 17:00 UTC / 9:00 PST: [LFDT Hungary hosts "ZK Learning Group: FRI (Fast Reed-Solomon IOP of Proximity)"](https://www.meetup.com/lfdt-hungary/events/312600068/)
+
+* Thursday, March 26 at 17:00 UTC / 9:00 PST: [LFDT Hungary hosts "ZK Learning Group: Null-Wissen-Beweis (Auf Deutsch)"](https://www.meetup.com/lfdt-hungary/events/312606404/)
+
 ## Past events
 
 Recordings of most previous meetups can be found on the [LFDT YouTube channel](https://www.youtube.com/playlist?list=PL0MZ85B_96CEmmy0C6NF52ZCMNcY1Wryf).

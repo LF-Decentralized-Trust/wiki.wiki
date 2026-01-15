@@ -37,7 +37,7 @@ We want your help putting an agenda together to make sure we're covering the top
 | 11:00 - 11:30 AM | Designing for Contribution: How Good First Issues Accelerate Community Growth and Maintainer Scalability - Insights from Hiero | Sophie Bulloch
 | 11:30 - 12:00 PM | How Your Project or Lab Can Leverage the LFDT Mentorship Program | Maria Munaro, Marcus Brandenburger, Samuel Venzi
 | 12:00 - 1:30 PM | Lunch |
-| 1:30 - 2:00 PM | State of the Ledgers Lighting Talks (Fabric-X, Hiero, Besu) |
+| 1:30 - 2:00 PM | State of the Ledgers Lighting Talks (Fabric-X, Hiero, Besu) | Yoav Tock, Alejandro Dovale Padrón
 | 2:00 - 3:00 PM | State of interoperability Lightning Talks and Panel Discussion (Cacti, Smoot, LayerZero) | Jack Charlesworth, Cameron Nili, André Augusto, Carlos Amaro, Weijia Zhang
 | 3:00 - 3:30 PM | Break |
 | 3:30 - 4:30 PM | State of Decentralized Identity Lightning Talks and Ecosystem Map Discussion | Wenjing Chu, Sean Bohan

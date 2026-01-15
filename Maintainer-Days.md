@@ -31,7 +31,7 @@ We want your help putting an agenda together to make sure we're covering the top
 | --- | :-- | --: |
 | 8:30 - 9:00 AM | Registration and Breakfast |
 | 9:00 - 9:30 AM | Welcome and Introductions |
-| 9:30 - 9:45 AM | Resources to support your project or lab |
+| 9:30 - 9:45 AM | Resources to support your project or lab | David Boswell
 | 9:45 - 10:30 AM | Best Practice break-outs | Andrew Brandt
 | 10:30 - 11:00 AM | Break |
 | 11:00 - 11:30 AM | Designing for Contribution: How Good First Issues Accelerate Community Growth and Maintainer Scalability - Insights from Hiero | Sophie Bulloch

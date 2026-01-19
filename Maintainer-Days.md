@@ -30,7 +30,7 @@ We want your help putting an agenda together to make sure we're covering the top
 | Time | Topic | Speakers |
 | --- | :-- | --: |
 | 8:30 - 9:00 AM | Registration and Breakfast |
-| 9:00 - 9:30 AM | Welcome and Introductions |
+| 9:00 - 9:30 AM | Welcome and Introductions | Arun S M, Hendrik Ebbers
 | 9:30 - 9:45 AM | Resources to support your project or lab | David Boswell
 | 9:45 - 10:30 AM | Best Practice break-outs | Andrew Brandt
 | 10:30 - 11:00 AM | Break |
@@ -41,7 +41,7 @@ We want your help putting an agenda together to make sure we're covering the top
 | 2:00 - 3:00 PM | State of interoperability Lightning Talks and Panel Discussion (Cacti, Smoot, LayerZero) | Jack Charlesworth, Cameron Nili, André Augusto, Carlos Amaro, Weijia Zhang
 | 3:00 - 3:30 PM | Break |
 | 3:30 - 4:30 PM | State of Decentralized Identity Lightning Talks and Ecosystem Map Discussion | Wenjing Chu, Sean Bohan
-| 4:30 - 5:00 PM | Wrap-up and review of agenda for tomorrow |
+| 4:30 - 5:00 PM | Wrap-up and review of agenda for tomorrow | Arun S M, Hendrik Ebbers
 
 ### Tuesday, January 27
 | Time | Topic | Speakers |

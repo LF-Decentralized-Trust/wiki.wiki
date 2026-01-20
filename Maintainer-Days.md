@@ -56,7 +56,7 @@ We want your help putting an agenda together to make sure we're covering the top
 | 2:30 - 3:00 PM | Break |
 | 3:00 - 4:00 PM | Break-outs: Fabric-X Deep Dive (in Living Room), other break-outs in other rooms | Yoav Tock, Marcus Brandenburger, Senthilnathan Natarajan
 | 4:00 - 4:30 PM | Wrap up |
-| 6:00 - 8:00 PM | Happy Hour |
+| 6:00 - 8:00 PM | Happy Hour sponsored by Dfns at Battello 502 Washington Blvd, Jersey City, NJ – Subway is best option for getting there (45-60 min) |
 
 # Past Events
 

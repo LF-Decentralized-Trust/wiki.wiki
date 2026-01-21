@@ -38,7 +38,7 @@ We want your help putting an agenda together to make sure we're covering the top
 | 11:30 - 12:00 PM | How Your Project or Lab Can Leverage the LFDT Mentorship Program | Maria Munaro, Marcus Brandenburger, Samuel Venzi
 | 12:00 - 1:30 PM | Lunch |
 | 1:30 - 2:00 PM | State of the Ledgers Lighting Talks (Fabric-X, Hiero, Besu) | Yoav Tock, Alejandro Dovale Padrón
-| 2:00 - 3:00 PM | State of interoperability Lightning Talks and Panel Discussion (Cacti, Smoot, LayerZero) | Jack Charlesworth, Cameron Nili, André Augusto, Carlos Amaro, Weijia Zhang
+| 2:00 - 3:00 PM | State of interoperability Lightning Talks and Panel Discussion (Cacti, Smoot, LayerZero) | Matt Krak, Cameron Nili, André Augusto, Carlos Amaro, Weijia Zhang
 | 3:00 - 3:30 PM | Break |
 | 3:30 - 4:30 PM | State of Decentralized Identity Lightning Talks and Ecosystem Map Discussion | Wenjing Chu, Sean Bohan
 | 4:30 - 5:00 PM | Wrap-up and review of agenda for tomorrow | Arun S M, Hendrik Ebbers
@@ -50,7 +50,7 @@ We want your help putting an agenda together to make sure we're covering the top
 | 9:00 - 9:30 AM | Vendor Neutral by Design: Building Healthy Open Source Ecosystems with Diverse Stakeholders | Hendrik Ebbers
 | 9:30 - 10:30 AM | Project and Lab lightning talks (Minokawa, Fablo, Bevel, Briolette, Naryo, others not covered yesterday) | Kevin Millikin, Umegbewe Nwebedu, Aditya Joshi, Will Drewry, Alejandro Dovale Padrón
 | 10:30 - 11:00 AM | Break |
-| 11:00 - 12:00 PM | Break-outs: Interoperability Deep Dive (in Living Room), Hands on: Token SDK on Fabric-X (in ), other break-outs in other rooms | Jack Charlesworth
+| 11:00 - 12:00 PM | Break-outs: Interoperability Deep Dive (in Living Room), Hands on: Token SDK on Fabric-X (in ), other break-outs in other rooms | Matt Krak
 | 12:00 - 1:30 PM | Lunch |
 | 1:30 - 2:30 PM | Break-outs: Paladin Deep Dive (in Living Room), other break-outs in other rooms | Peter Broadhurst
 | 2:30 - 3:00 PM | Break |

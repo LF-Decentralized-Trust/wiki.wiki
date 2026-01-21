@@ -50,7 +50,7 @@ We want your help putting an agenda together to make sure we're covering the top
 | 9:00 - 9:30 AM | Vendor Neutral by Design: Building Healthy Open Source Ecosystems with Diverse Stakeholders | Hendrik Ebbers
 | 9:30 - 10:30 AM | Project and Lab lightning talks (Minokawa, Fablo, Bevel, Briolette, Naryo, others not covered yesterday) | Kevin Millikin, Umegbewe Nwebedu, Aditya Joshi, Will Drewry, Alejandro Dovale Padrón
 | 10:30 - 11:00 AM | Break |
-| 11:00 - 12:00 PM | Break-outs: Interoperability Deep Dive (in Living Room), other break-outs in other rooms | Jack Charlesworth
+| 11:00 - 12:00 PM | Break-outs: Interoperability Deep Dive (in Living Room), Hands on: Token SDK on Fabric-X (in ), other break-outs in other rooms | Jack Charlesworth
 | 12:00 - 1:30 PM | Lunch |
 | 1:30 - 2:30 PM | Break-outs: Paladin Deep Dive (in Living Room), other break-outs in other rooms | Peter Broadhurst
 | 2:30 - 3:00 PM | Break |

@@ -48,7 +48,7 @@ We want your help putting an agenda together to make sure we're covering the top
 | --- | :-- | --: |
 | 8:30 - 9:00 AM | Registration and Breakfast |
 | 9:00 - 9:30 AM | Vendor Neutral by Design: Building Healthy Open Source Ecosystems with Diverse Stakeholders | Hendrik Ebbers
-| 9:30 - 10:30 AM | Project and Lab lightning talks (Minokawa, Fablo, Bevel, Briolette, Naryo, others not covered yesterday) | Kevin Millikin, Umegbewe Nwebedu, Aditya Joshi, Will Drewry, Alejandro Dovale Padrón
+| 9:30 - 10:30 AM | Project and Lab lightning talks (Minokawa, Fablo, Bevel, Briolette, Naryo, Lockness, others not covered yesterday) | Kevin Millikin, Umegbewe Nwebedu, Aditya Joshi, Will Drewry, Alejandro Dovale Padrón, Noah Cornwell
 | 10:30 - 11:00 AM | Break |
 | 11:00 - 12:00 PM | Break-outs: Interoperability Deep Dive (in Living Room), Hands on: Token SDK on Fabric-X (in Hudson), other break-outs in other rooms | Matt Krak
 | 12:00 - 1:30 PM | Lunch |

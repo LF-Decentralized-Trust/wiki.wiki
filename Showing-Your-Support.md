@@ -24,11 +24,11 @@ All of the following are examples of acceptable ways to refer to your role in a 
 
 LFDT is a global community and we have [over 180 local Meetup groups](https://www.meetup.com/pro/lfdt/) and there are also areas where those local groups have come together as Chapters to organize regional activities. If you are leading one of those Meetups or Chapters, you can call yourself a **LFDT Chapter Lead or LFDT Meetup Organizer**. If you are involved in either, you can call yourself a **LFDT Meetup Member or LFDT Chapter Member**.
 
-## LFDT Special Interest Group/Working Group Chair, Vice Chair and Members
+## LFDT Working Group and Steering Committee Chairs and Members
 
-Members of LFDT special interest groups (SIGs) and working groups (WGs) may identify themselves using the name of the SIG/WG along with their role. It is OK to abbreviate special interest groups and working groups as SIG and WG respectively. The following are examples of what is acceptable:
+Members of LFDT Working Groups (WGs) or Steering Committees may identify themselves using the name of the group or committee along with their role. It is OK to abbreviate Working Groups or Steering Committees as WG and SC respectively. The following are examples of what is acceptable:
 
-* **LFDT Capital Markets Special Interest Group Member**
+* **LFDT Trust Over IP Steering Committee Member**
 * **LFDT Identity WG Chair**
 * **LFDT Outreach Committee Chair**
 

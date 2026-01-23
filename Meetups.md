@@ -18,6 +18,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Tuesday, February 17 at 16:00 UTC / 8:00 PST: [LFDT Cape Town hosts "AIA: An Open-Source Semantic Framework for Universally Interpretable Impact Data"](https://www.meetup.com/lfdt-cape-town/events/312979484)
 
+* Wednesday, February 25 at 16:00 UTC / 8:00 PST: [LFDT San Francisco hosts "Nightstream: Provable Coroutines for Containers and Contracts"](https://www.meetup.com/lfdt-sf/events/313027174)
+
 * Thursday, February 26 at 17:00 UTC / 9:00 PST: [LFDT Hungary hosts "ZK Learning Group: FRI (Fast Reed-Solomon IOP of Proximity)"](https://www.meetup.com/lfdt-hungary/events/312600068/)
 
 * Thursday, March 26 at 17:00 UTC / 10:00 PDT: [LFDT Hungary hosts "ZK Learning Group: Null-Wissen-Beweis (Auf Deutsch)"](https://www.meetup.com/lfdt-hungary/events/312606404/)

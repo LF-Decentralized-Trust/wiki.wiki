@@ -29,7 +29,7 @@ We want your help putting an agenda together to make sure we're covering the top
 **# NOTE TODAYS PROGRAM WILL START AT 1PM** Schedule will be adjusted in the morning to accommodate travel due to snow storm.
 | Time | Topic | Speakers |
 | --- | :-- | --: |
-| 8:30 - 9:00 AM | Registration and Breakfast | **# NOTE TODAYS PROGRAM WILL START AT 1PM**
+| 8:30 - 9:00 AM | Registration and Breakfast- **# NOTE TODAYS PROGRAM WILL START AT 1PM** | **# NOTE TODAYS PROGRAM WILL START AT 1PM**
 | 9:00 - 9:30 AM | Welcome and Introductions | Arun S M, Hendrik Ebbers
 | 9:30 - 9:45 AM | Resources to support your project or lab | David Boswell
 | 9:45 - 10:30 AM | Best Practice break-outs | Andrew Brandt

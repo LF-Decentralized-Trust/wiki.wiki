@@ -29,14 +29,6 @@ We want your help putting an agenda together to make sure we're covering the top
 **# NOTE TODAYS PROGRAM WILL START AT 1PM** Schedule will be adjusted in the morning to accommodate travel due to snow storm.
 | Time | Topic | Speakers |
 | --- | :-- | --: |
-| 8:30 - 9:00 AM | Registration and Breakfast- **# NOTE TODAYS PROGRAM WILL START AT 1PM** | **# NOTE TODAYS PROGRAM WILL START AT 1PM**
-| 9:00 - 9:30 AM | Welcome and Introductions | Arun S M, Hendrik Ebbers
-
-| 11:00 - 11:30 AM | Designing for Contribution: How Good First Issues Accelerate Community Growth and Maintainer Scalability - Insights from Hiero | Sophie Bulloch
-| 11:30 - 12:00 PM | How Your Project or Lab Can Leverage the LFDT Mentorship Program | Maria Munaro, Marcus Brandenburger, Samuel Venzi
-| 12:00 - 1:30 PM | Lunch |
-
-
 | 1:00 - 1:30 PM | Welcome and Introductions | Arun S M, Hendrik Ebbers
 | 1:30 - 1:45 PM | Resources to support your project or lab | David Boswell
 | 1:45 - 2:30 PM | Best Practice break-outs | Andrew Brandt and LFDT Staff

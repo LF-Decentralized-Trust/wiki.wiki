@@ -26,7 +26,7 @@ Note: That the event is free for all attendees and the registration will also in
 We want your help putting an agenda together to make sure we're covering the topics that you're interested in. [If you have feedback on the proposed scheduled below, let us know](mailto:community-architects@lfdecentralizedtrust.org).
 
 ### Monday, January 26
-**# NOTE TODAYS PROGRAM WILL START AT 1PM** Schedule will be adjusted in the morning to accommodate travel due to snow storm.
+**# NOTE TODAYS PROGRAM WILL START AT 1PM** to accommodate travel due to snow storm.
 | Time | Topic | Speakers |
 | --- | :-- | --: |
 | 1:00 - 1:30 PM | Welcome and Introductions | Arun S M, Hendrik Ebbers

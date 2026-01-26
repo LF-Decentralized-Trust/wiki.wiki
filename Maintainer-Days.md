@@ -41,7 +41,7 @@ We want your help putting an agenda together to make sure we're covering the top
 | Time | Topic | Speakers |
 | --- | :-- | --: |
 | 8:30 - 9:00 AM | Registration and Breakfast |
-| 9:00 - 9:30 AM | Vendor Neutral by Design: Building Healthy Open Source Ecosystems with Diverse Stakeholders | Hendrik Ebbers
+| 9:00 - 9:30 AM | Designing for Contribution: How Good First Issues Accelerate Community Growth and Maintainer Scalability - Insights from Hiero | Sophie Bulloch
 | 9:30 - 10:30 AM | Project and Lab lightning talks (Anything not covered yesterday) | Open to all attendees
 | 10:30 - 11:00 AM | Group photo and Break |
 | 11:00 - 12:00 PM | Break-outs: State of interoperability Lightning Talks and Panel Discussion (in Living Room), Hands on: Token SDK on Fabric-X (in Hudson), other break-outs in other rooms | 

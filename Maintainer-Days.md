@@ -31,16 +31,18 @@ We want your help putting an agenda together to make sure we're covering the top
 | --- | :-- | --: |
 | 8:30 - 9:00 AM | Registration and Breakfast- **# NOTE TODAYS PROGRAM WILL START AT 1PM** | **# NOTE TODAYS PROGRAM WILL START AT 1PM**
 | 9:00 - 9:30 AM | Welcome and Introductions | Arun S M, Hendrik Ebbers
-| 9:30 - 9:45 AM | Resources to support your project or lab | David Boswell
-| 9:45 - 10:30 AM | Best Practice break-outs | Andrew Brandt
-| 10:30 - 11:00 AM | Break |
+
 | 11:00 - 11:30 AM | Designing for Contribution: How Good First Issues Accelerate Community Growth and Maintainer Scalability - Insights from Hiero | Sophie Bulloch
 | 11:30 - 12:00 PM | How Your Project or Lab Can Leverage the LFDT Mentorship Program | Maria Munaro, Marcus Brandenburger, Samuel Venzi
 | 12:00 - 1:30 PM | Lunch |
-| 1:30 - 2:00 PM | State of the Ledgers Lighting Talks (Fabric-X, Hiero, Besu) | Yoav Tock, Alejandro Dovale Padrón
-| 2:00 - 3:00 PM | State of interoperability Lightning Talks and Panel Discussion (Cacti, Smoot, LayerZero) | Carlos Amaro, André Augusto, Matt Krak, Cameron Nili, Arne Rutjes, Weijia Zhang
-| 3:00 - 3:30 PM | Break |
-| 3:30 - 4:30 PM | State of Decentralized Identity Lightning Talks and Ecosystem Map Discussion | Wenjing Chu, Sean Bohan
+
+
+| 1:00 - 1:30 PM | Welcome and Introductions | Arun S M, Hendrik Ebbers
+| 1:30 - 1:45 PM | Resources to support your project or lab | David Boswell
+| 1:45 - 2:30 PM | Best Practice break-outs | Andrew Brandt and LFDT Staff
+| 2:30 - 3:00 PM | Break |
+| 3:00 - 4:00 PM | Project and Labs Lightning Talks | Open to all attendees
+| 4:00 - 4:30 PM | How Your Project or Lab Can Leverage the LFDT Mentorship Program? | Maria Munaro?, Marcus Brandenburger?, Samuel Venzi?, Carlos Amaro?
 | 4:30 - 5:00 PM | Wrap-up and review of agenda for tomorrow | Arun S M, Hendrik Ebbers
 
 ### Tuesday, January 27
@@ -48,9 +50,9 @@ We want your help putting an agenda together to make sure we're covering the top
 | --- | :-- | --: |
 | 8:30 - 9:00 AM | Registration and Breakfast |
 | 9:00 - 9:30 AM | Vendor Neutral by Design: Building Healthy Open Source Ecosystems with Diverse Stakeholders | Hendrik Ebbers
-| 9:30 - 10:30 AM | Project and Lab lightning talks (Minokawa, Fablo, Bevel, Briolette, Naryo, Lockness, others not covered yesterday) | Kevin Millikin, Umegbewe Nwebedu, Aditya Joshi, Will Drewry, Alejandro Dovale Padrón, Noah Cornwell
-| 10:30 - 11:00 AM | Break |
-| 11:00 - 12:00 PM | Break-outs: Interoperability Deep Dive (in Living Room), Hands on: Token SDK on Fabric-X (in Hudson), other break-outs in other rooms | Matt Krak
+| 9:30 - 10:30 AM | Project and Lab lightning talks (Anything not covered yesterday) | Open to all attendees
+| 10:30 - 11:00 AM | Group photo and Break |
+| 11:00 - 12:00 PM | Break-outs: State of interoperability Lightning Talks and Panel Discussion (in Living Room), Hands on: Token SDK on Fabric-X (in Hudson), other break-outs in other rooms | 
 | 12:00 - 1:30 PM | Lunch |
 | 1:30 - 2:30 PM | Break-outs: Paladin Deep Dive (in Living Room), other break-outs in other rooms | Peter Broadhurst
 | 2:30 - 3:00 PM | Break |

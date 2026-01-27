@@ -46,9 +46,9 @@ We want your help putting an agenda together to make sure we're covering the top
 | 10:30 - 11:00 AM | Group photo and Break |
 | 11:00 - 12:00 PM | Break-outs: State of interoperability Lightning Talks and Panel Discussion (in Living Room), Hands on: Token SDK on Fabric-X (in Hudson), other break-outs in other rooms | 
 | 12:00 - 1:30 PM | Lunch |
-| 1:30 - 2:30 PM | Break-outs: Paladin Deep Dive (in Living Room), other break-outs in other rooms | Peter Broadhurst
+| 1:30 - 2:30 PM | Break-outs: Fabric-X Deep Dive (in Living Room), other break-outs in other rooms | Yoav Tock, Marcus Brandenburger, Senthilnathan Natarajan
 | 2:30 - 3:00 PM | Break |
-| 3:00 - 4:00 PM | Break-outs: Fabric-X Deep Dive (in Living Room), other break-outs in other rooms | Yoav Tock, Marcus Brandenburger, Senthilnathan Natarajan
+| 3:00 - 4:00 PM | Break-outs: Paladin Deep Dive (in Living Room), other break-outs in other rooms | Peter Broadhurst
 | 4:00 - 4:30 PM | Wrap up |
 | 6:00 - 8:00 PM | Happy Hour sponsored by Dfns at Battello 502 Washington Blvd, Jersey City, NJ – Subway is best option for getting there (45-60 min) |
 

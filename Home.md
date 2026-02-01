@@ -28,8 +28,6 @@ These Hyperledger projects are in the incubation phase (see the [Project Lifecyc
 
 [Hyperledger AnonCreds](https://github.com/hyperledger/anoncreds) – short for “Anonymous Credentials”- is the most commonly used Verifiable Credential (VC) format in the world. Ledger agnostic and with a formal open specification, AnonCreds is a VC format that adds important privacy-protecting ZKP (zero-knowledge proof) capabilities to the core VC assurances.
 
-[Hyperledger Caliper](https://github.com/hyperledger/caliper/) is a blockchain benchmark tool, it allows users to measure the performance of a blockchain implementation with a set of predefined use cases. Hyperledger Caliper will produce reports containing a number of performance indicators to serve as a reference when using the following blockchain solutions: Hyperledger Besu, Hyperledger Burrow, Ethereum, Hyperledger Fabric, FISCO BCOS, Hyperledger Iroha, and Hyperledger Sawtooth.
-
 [CREDEBL](https://github.com/credebl) is an open-source Decentralized Identity & Verifiable Credentials Management Platform that is used to build the Decentralized National Digital ID for [Royal Government of Bhutan](https://www.bhutanndi.com/) & [Papua New Guinea](https://www.biometricupdate.com/202410/papua-new-guinea-advances-digital-id-wallet-and-govt-platform-to-pilot), and [Sovio.id](https://sovio.id/) Platform by AYANWORKS.
 
 [Hyperledger Identus](https://github.com/hyperledger/identus) Identus provides components to develop decentralized identity solutions that adhere to widely recognized self-sovereign identity (SSI) standards. It offers complete DID and verifiable credential functionality and simplifies the complexities of adopting a decentralized identity solution into existing and new workflows.
@@ -68,7 +66,7 @@ have been moved to Archived status.  The code for the projects is still availabl
 
 [LFDT Labs](https://github.com/LF-Decentralized-Trust-labs) provides a space (i.e., GitHub repos) where work can easily be started without the creation of a project.  Labs are a good place to experiment and to start to build a community around an idea.  Several projects initially started out as a lab and then later become official community projects.  Anyone is welcome to [start a new lab](https://lf-decentralized-trust-labs.github.io/) and you're also welcome to contribute to an existing lab.
 
-Note that there are also a number of labs that are in the [Hyperledger Labs](https://github.com/hyperledger-labs/) repositories and have not yet migrated to LFDT Labs. There are also some former projects that have been moved to labs: [Hyperledger Bevel](https://github.com/hyperledger-bevel/), [Hyperledger Cello](https://github.com/hyperledger-cello/), [Hyperledger Explorer](https://github.com/hyperledger-labs/blockchain-explorer).
+Note that there are also a number of labs that are in the [Hyperledger Labs](https://github.com/hyperledger-labs/) repositories and have not yet migrated to LFDT Labs. There are also some former projects that have been moved to labs: [Hyperledger Bevel](https://github.com/hyperledger-bevel/), [Hyperledger Caliper](https://github.com/hyperledger/caliper/), [Hyperledger Cello](https://github.com/hyperledger-cello/), [Hyperledger Explorer](https://github.com/hyperledger-labs/blockchain-explorer).
 
 # Task Forces 
 

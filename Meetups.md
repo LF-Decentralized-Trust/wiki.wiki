@@ -6,7 +6,7 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## In person events
 
-* none scheduled at this time.
+* Tuesday, February 17 at 6:30 PM JST: [LFDT Tokyo Meetup #5](https://www.meetup.com/lfdt-tokyo/events/313122317/)
 
 ## Online events
 

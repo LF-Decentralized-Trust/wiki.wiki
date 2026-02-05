@@ -27,30 +27,30 @@ We want your help putting an agenda together to make sure we're covering the top
 
 ### Monday, January 26
 **# NOTE TODAYS PROGRAM WILL START AT 1PM** to accommodate travel due to snow storm.
-| Time | Topic | Speakers |
-| --- | :-- | --: |
-| 1:00 - 1:30 PM | Welcome and Introductions | Arun S M, Hendrik Ebbers
-| 1:30 - 1:45 PM | Resources to support your project or lab | David Boswell
-| 1:45 - 2:30 PM | Best Practice break-outs | Andrew Brandt and LFDT Staff
+| Time | Topic | Speakers | Recording |
+| --- | :-- | --: | --: |
+| 1:00 - 1:30 PM | Welcome and Introductions | Arun S M, Hendrik Ebbers | <LINK>
+| 1:30 - 1:45 PM | Resources to support your project or lab | David Boswell | <LINK>
+| 1:45 - 2:30 PM | Best Practice break-outs | Andrew Brandt and LFDT Staff | <LINK>
 | 2:30 - 3:00 PM | Break |
 | 3:00 - 4:00 PM | Project and Labs Lightning Talks | Open to all attendees
-| 4:00 - 4:30 PM | How Your Project or Lab Can Leverage the LFDT Mentorship Program? | Maria Munaro?, Marcus Brandenburger?, Samuel Venzi?, Carlos Amaro?
-| 4:30 - 5:00 PM | Wrap-up and review of agenda for tomorrow | Arun S M, Hendrik Ebbers
+| 4:00 - 4:30 PM | How Your Project or Lab Can Leverage the LFDT Mentorship Program? | Maria Munaro?, Marcus Brandenburger?, Samuel Venzi?, Carlos Amaro? | <LINK>
+| 4:30 - 5:00 PM | Wrap-up and review of agenda for tomorrow | Arun S M, Hendrik Ebbers | <LINK>
 
 ### Tuesday, January 27
-| Time | Topic | Speakers |
-| --- | :-- | --: |
+| Time | Topic | Speakers | Recording |
+| --- | :-- | --: | --: |
 | 8:30 - 9:00 AM | Registration and Breakfast |
-| 9:00 - 9:30 AM | Designing for Contribution: How Good First Issues Accelerate Community Growth and Maintainer Scalability - Insights from Hiero | Sophie Bulloch
+| 9:00 - 9:30 AM | Designing for Contribution: How Good First Issues Accelerate Community Growth and Maintainer Scalability - Insights from Hiero | Sophie Bulloch | <LINK>
 | 9:30 - 10:30 AM | Project and Lab lightning talks (Anything not covered yesterday) | Open to all attendees
 | 10:30 - 11:00 AM | Group photo and Break |
-| 11:00 - 12:00 PM | Break-outs: State of interoperability Lightning Talks and Panel Discussion (in Living Room), Hands on: Token SDK on Fabric-X (in Hudson), other break-outs in other rooms | 
+| 11:00 - 12:00 PM | Break-outs: State of interoperability Lightning Talks and Panel Discussion (in Living Room), Hands on: Token SDK on Fabric-X (in Hudson), other break-outs in other rooms | <LINK> 
 | 12:00 - 1:30 PM | Lunch |
-| 1:30 - 2:30 PM | Break-outs: Fabric-X Deep Dive (in Living Room), other break-outs in other rooms | Yoav Tock, Marcus Brandenburger, Senthilnathan Natarajan
+| 1:30 - 2:30 PM | Break-outs: Fabric-X Deep Dive (in Living Room), other break-outs in other rooms | Yoav Tock, Marcus Brandenburger, Senthilnathan Natarajan | <LINK>
 | 2:30 - 3:00 PM | Break |
-| 3:00 - 4:00 PM | Break-outs: Paladin Deep Dive (in Living Room), other break-outs in other rooms | Peter Broadhurst
+| 3:00 - 4:00 PM | Break-outs: Paladin Deep Dive (in Living Room), other break-outs in other rooms | Peter Broadhurst | <LINK>
 | 4:00 - 4:30 PM | Wrap up |
-| 6:00 - 8:00 PM | Happy Hour sponsored by Dfns at Battello 502 Washington Blvd, Jersey City, NJ – Subway is best option for getting there (45-60 min) |
+| 6:00 - 8:00 PM | Happy Hour sponsored by Dfns at Battello 502 Washington Blvd, Jersey City, NJ – Subway is best option for getting there (45-60 min) | <LINK>
 
 # Past Events
 

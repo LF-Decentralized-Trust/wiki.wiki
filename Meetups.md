@@ -10,8 +10,6 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## Online events
 
-* Thursday, February 5 at 16:00 UTC / 8:00 PST: [LFDT San Francisco hosts "Intro to Identity Agents: Solving the World's Largest Problem"](https://www.meetup.com/lfdt-sf/events/312357795)
-
 * Wednesday, February 11 at 15:00 UTC / 7:00 PST: [LFDT Warsaw hosts "European Chapter: SwissLedger - The Swiss Institutional Blockchain"](https://www.meetup.com/lfdt-warsaw/events/313129701/)
 
 * Tuesday, February 17 at 16:00 UTC / 8:00 PST: [LFDT Cape Town hosts "AIA: An Open-Source Semantic Framework for Universally Interpretable Impact Data"](https://www.meetup.com/lfdt-cape-town/events/312979484)

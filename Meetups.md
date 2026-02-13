@@ -10,13 +10,13 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## Online events
 
-* Wednesday, February 11 at 15:00 UTC / 7:00 PST: [LFDT Warsaw hosts "European Chapter: SwissLedger - The Swiss Institutional Blockchain"](https://www.meetup.com/lfdt-warsaw/events/313129701/)
-
 * Tuesday, February 17 at 16:00 UTC / 8:00 PST: [LFDT Cape Town hosts "AIA: An Open-Source Semantic Framework for Universally Interpretable Impact Data"](https://www.meetup.com/lfdt-cape-town/events/312979484)
 
 * Wednesday, February 25 at 16:00 UTC / 8:00 PST: [LFDT San Francisco hosts "Nightstream: Provable Coroutines for Containers and Contracts"](https://www.meetup.com/lfdt-sf/events/313027174)
 
 * Thursday, February 26 at 17:00 UTC / 9:00 PST: [LFDT Hungary hosts "ZK Learning Group: FRI (Fast Reed-Solomon IOP of Proximity)"](https://www.meetup.com/lfdt-hungary/events/312600068/)
+
+* Tuesday, March 3 at 16:00 UTC / 8:00 PST: [LFDT Belgium hosts "Trusted AI Agents by Design: From Trust Ecosystems to Authority Continuity"](https://www.meetup.com/lfdt-belgium/events/313334821)
 
 * Wednesday, March 4 at 16:00 UTC / 8:00 PST: [LFDT San Francisco hosts "LEI and vLEI: Global and Indian Perspectives on Trusted Identity"](https://www.meetup.com/lfdt-sf/events/313101371)
 

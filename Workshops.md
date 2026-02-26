@@ -8,7 +8,7 @@ Workshops are in depth technical events that show you how to get started using a
 
 We've run previous workshops for a number of projects including Besu, Hyperledger Cacti, Hyperledger FireFly, Hyperledger Identus, Web3j and more. [Recordings of all of the past workshops](https://www.youtube.com/playlist?list=PL0MZ85B_96CEe44MIz7C89OXGkrm4zPok) are on the LF Decentralized Trust YouTube channel. Note that information about projects in older workshops may no longer be current with the latest development of those projects, so we recommend that you check out the projects' Github repos for the most up to date information.
 
-* [CREDEBL For Decentralized Identity and Verifiable Credentials Workshop] Wednesday, February 18, 2026 on (https://www.youtube.com/watch?v=PHXTL0Ve3qw)
+* [CREDEBL For Decentralized Identity and Verifiable Credentials Workshop](https://www.youtube.com/watch?v=PHXTL0Ve3qw) on Wednesday, February 18, 2026
 * [Cross‐Network Interoperability with Hyperledger Cacti: Architecture, Secure Asset Transfers, and Building Connectors for New Ledgers](https://www.youtube.com/watch?v=Bcqd475U0WA) on Wednesday November 12, 2025
 * [Introduction to Hiero](https://www.youtube.com/watch?v=Bw_Jr7o021o) on Saturday, August 9, 2025
 * [Launch Your Own Multi-Chain Stablecoin with Hyperledger Firefly](https://www.youtube.com/watch?v=Sj1wwAmGUGI) on Saturday, August 9, 2025

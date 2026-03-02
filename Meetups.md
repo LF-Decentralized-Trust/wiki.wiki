@@ -10,10 +10,6 @@ None Scheduled
 
 ## Online events
 
-* Wednesday, February 25 at 16:00 UTC / 8:00 PST: [LFDT San Francisco hosts "Nightstream: Provable Coroutines for Containers and Contracts"](https://www.meetup.com/lfdt-sf/events/313027174)
-
-* Thursday, February 26 at 17:00 UTC / 9:00 PST: [LFDT Hungary hosts "ZK Learning Group: FRI (Fast Reed-Solomon IOP of Proximity)"](https://www.meetup.com/lfdt-hungary/events/312600068/)
-
 * Tuesday, March 3 at 16:00 UTC / 8:00 PST: [LFDT Belgium hosts "Trusted AI Agents by Design: From Trust Ecosystems to Authority Continuity"](https://www.meetup.com/lfdt-belgium/events/313334821)
 
 * Wednesday, March 4 at 16:00 UTC / 8:00 PST: [LFDT San Francisco hosts "LEI and vLEI: Global and Indian Perspectives on Trusted Identity"](https://www.meetup.com/lfdt-sf/events/313101371)

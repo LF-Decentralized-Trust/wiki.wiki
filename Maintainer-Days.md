@@ -4,22 +4,16 @@
 
 Monday, January 26 and Tuesday, January 27 in New York City at 300 Kent Avenue, Suite 707, Brooklyn, NY. Thank you to [LayerZero](https://layerzero.network/) for hosting this event.
 
-Here is information about few hotels close to the event: 
-* [Moxy Williamsburg](https://www.guestreservations.com/moxy-brooklyn-williamsburg/booking?utm_source=google&utm_medium=cpc&utm_campaign=20343017970&gad_source=1&gad_campaignid=20343017970&gbraid=0AAAAADiMQMat2ceqwh4VxlZHQ9LFP91Op&gclid=CjwKCAjwisnGBhAXEiwA0zEORzwvzfgu4r7da9L1VI4MGVlKHXuN-bicE2jUH3g_wIZe4KqOSaeOVxoCaigQAvD_BwE&ctTriggered=true) (closest)
-* [Arlo Williamsburg](https://arlohotels.com/williamsburg/)
-* [Wythe Hotel](https://www.wythehotel.com/)
-* [The Hoxton Williamsburg](https://thehoxton.com/williamsburg/?utm_source=google&utm_medium=local&utm_campaign=hotel-thehoxtonwilliamsburg)
-* [The William Vale](https://www.thewilliamvale.com/?gad_source=1&gad_campaignid=22062062310&gbraid=0AAAAAq0Hhm51n8fNPJwYBX1suC27w9xKD&gclid=Cj0KCQjwmYzIBhC6ARIsAHA3IkSXKsioAzCabLdAOM0pYiA4_UKZDnCvgGZlAAXLBGnXhHdNyv_rM-UaAqPNEALw_wcB)
-
 ## Who Can Attend
 
 Anyone can attend as long as you are a maintainer of a LF Decentralized Trust project or lab. If you'd like to attend but aren't a maintainer yet, there is still time to get involved with an existing project or lab or to start your own project or lab and become a maintainer before the event. [If you'd like help with the process for how to become a maintainer, reach out and we're happy to help](mailto:community-architects@lfdecentralizedtrust.org).
 
-## How To Register
+## Videos and Photos
 
-[Register for the event](https://register.linuxfoundation.org/event/lfdt-member-summit-2026/register)
+Most of the sessions were recorded and we also have photos of the event.
 
-Note: That the event is free for all attendees and the registration will also include a registration for the LFDT Member Summit happening on January 28-29. All maintainers attending Maintainer Days are welcome to apply to attend Member Summit even if you are not from a LFDT member company. Member Summit Attendance is subject to space availability and is offered on a first-come basis, with priority given to maintainers from graduated projects.
+* [Maintainer Days playlist](https://www.youtube.com/watch?v=zVpEh7McxCM&list=PL0MZ85B_96CFJDRjq6gJgBeBLWkXMTaHX)
+* [Photos from Maintainer Days](https://drive.google.com/drive/folders/1Q-SoKAF9ILbcEk094YcFyvBJhhkqEJMk)
 
 ## Schedule and Agenda
 

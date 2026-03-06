@@ -62,15 +62,13 @@ Once you’ve got your event scheduled, you’ll want to let people in your area
 
 If you let us know about your event, we can also promote it on LFDT's channels, including social media, newsletters and project lists. There is no requirement to share news about your events, although we will be able to provide you with better support if we understand what you are doing with your meetup group.
 
-# Creating An Image and Slides For Your Event
+# Creating an image for your event
 
 We have a design template that you're welcome to use to create a digital image to promote your event on Meetup and on other channels. To use the templates:
 
 * Go to the [Google Doc presentation version of the template](https://docs.google.com/presentation/d/13aIvaVbTj1AzxnRbh1mk4UlbGOTo0EyvMGKMt0oIsIU/edit?usp=sharing)
-* Please make a copy of these slides in this file before modifying them so this template can be saved for other people to use
+* Please make a copy of these slides before modifying them so this template can be saved for other people to use
 * Go to File > Download As to get a version of the image in a format you can use on your meetup page, Twitter or wherever you'd like to share it
-
-We also have a [slide template](https://docs.google.com/presentation/d/1AUdBhtrVysDJj-C2W-uhAcGLOnkA_zis1_CRHEBOb-M/edit#slide=id.g2d3297a1121_0_0) you can use to create slides for your event that use the LFDT branding.
 
 # Finding content and speakers
 
@@ -81,6 +79,12 @@ Topics you cover should be tied in some way to the LFDT ecosystem, such as intro
 Note that there is no language requirement for a meetup. If you think that it will make more sense to host it in your native language, please do. And if you’d like to translate any English language materials that you've seen into your preferred language, you are welcome to do that.
 
 If you're looking to bring in speakers for an event, you can find speakers by meeting other community members in your area and finding out the interesting things they’re working on. We recommend that you use the Meetup tools to reach out to the members of your group and see if anyone there would like to speak at an event. You can also reach out beyond your local area and invite other people from the community to speak during an online event. You can also reach out to LFDT staff members who can help you find speakers on specific topics.
+
+We also have some existing slides you can use that can give people an overview of the LFDT community:
+
+* [LF Decentralized Trust Master Slide Deck](https://docs.google.com/presentation/d/1LXn0QAF7kvJfFMiS-U8qfvAxN1FDm9wmr7DW4F36LH0/edit?slide=i)
+* [LF Decentralized Trust Full Briefing](https://docs.google.com/presentation/d/1YbcKZO-fHykhDQtJCMf4G0em90TU_NtvU_PK3zw06Sg/edit?usp=sharing)
+* [LF Decentralized Trust Ethereum Ecosystem](https://docs.google.com/presentation/d/1IxHnLs9nXXCKnP7yYQ_Og32d0lk6a0xmsYr_SwmcciQ/edit?usp=sharing)
 
 # Selecting a venue
 
@@ -94,7 +98,7 @@ For more ideas about venue options, check out Meetup.com's [Finding the right ve
 
 # Providing a positive experience
 
-LFDT is committed to providing a positive experience for community members in both online and offline events. Please make sure to read our [Code of Conduct](https://lf-decentralized-trust.github.io/governance/governing-documents/code-of-conduct.html) to learn more about the acceptable behaviors that all meetups groups should follow.
+LFDT is committed to providing a positive experience for community members in both online and offline events. Please make sure to read our [Code of Conduct](https://lf-decentralized-trust.github.io/governance/governing-documents/code-of-conduct.html) to learn more about the acceptable behaviors that all meetups groups should follow.  For both in-person and online meetups, we also ask that you start any presentation by sharing this [Code Of Conduct slide](https://docs.google.com/presentation/d/1CSXuIjE99Aeqi2o4WMA5jPdXHsmFWfBeAIwNlB44RvI/edit?slide=id.g2757c1c4ad8_0_0#slide=id.g2757c1c4ad8_0_0) and reminding people to act respectfully.
 
 Meetup.com also provides a way for you to [receive feedback from attendees of your events](https://help.meetup.com/hc/en-us/articles/360013054151-Viewing-event-feedback-from-members).  We encourage you to look through this feedback to learn both about what people are liking about your activities and where people are providing suggestions about how to improve the experience.
 

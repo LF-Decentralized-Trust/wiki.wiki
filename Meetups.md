@@ -10,12 +10,6 @@ None Scheduled
 
 ## Online events
 
-* Tuesday, March 3 at 16:00 UTC / 8:00 PST: [LFDT Belgium hosts "Trusted AI Agents by Design: From Trust Ecosystems to Authority Continuity"](https://www.meetup.com/lfdt-belgium/events/313334821)
-
-* Wednesday, March 4 at 16:00 UTC / 8:00 PST: [LFDT San Francisco hosts "LEI and vLEI: Global and Indian Perspectives on Trusted Identity"](https://www.meetup.com/lfdt-sf/events/313101371)
-
-* Thursday, March 5 at 16:00 UTC / 8:00 PST: [LFDT San Francisco hosts "Inside the LF Decentralized Trust Mentorship Program: Real Stories, Real Impact"](https://www.meetup.com/lfdt-sf/events/313424047/)
-
 * Thursday, March 26 at 17:00 UTC / 10:00 PDT: [LFDT Hungary hosts "ZK Learning Group: Null-Wissen-Beweis (Auf Deutsch)"](https://www.meetup.com/lfdt-hungary/events/312606404/)
 
 ## Past events

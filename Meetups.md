@@ -10,7 +10,11 @@ None Scheduled
 
 ## Online events
 
+* Monday, March 23 at 16:00 UTC / 9:00 PDT: [LFDT Washington D.C. hosts "Agentic AI: The Technology, Where It Is Going, Where Open Source Works"](https://www.meetup.com/lfdt-washington-dc/events/313658117/)
+
 * Thursday, March 26 at 17:00 UTC / 10:00 PDT: [LFDT Hungary hosts "ZK Learning Group: Null-Wissen-Beweis (Auf Deutsch)"](https://www.meetup.com/lfdt-hungary/events/312606404/)
+
+* Thursday, April 2 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts: Briolette: An Experimental Framework For Offline-First Currency"](https://www.meetup.com/lfdt-sf/events/313658280/)
 
 ## Past events
 

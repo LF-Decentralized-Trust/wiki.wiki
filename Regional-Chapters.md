@@ -5,7 +5,7 @@ LF Decentralized Trust Regional Chapters are organized groups of community membe
 * [Brazil Chapter](https://github.com/LFDT-Regional-Chapters/LFDT-Brazil-Chapter)
 * [European Chapter](https://github.com/LFDT-Regional-Chapters/LFDT-European-Chapter)
 * [India Chapter](https://github.com/LFDT-Regional-Chapters/LFDT-India-Chapter)
-* Japan Chapter
+* [Japan Chapter](https://lf-hyperledger.atlassian.net/wiki/spaces/CP/pages/17432792/LF+Decentralized+Trust+Japan+Chapter)
 
 # Proposed Chapters
 

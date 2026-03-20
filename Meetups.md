@@ -20,7 +20,13 @@ None Scheduled
 
 * Thursday, April 2 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts: "Briolette: An Experimental Framework For Offline-First Currency"](https://www.meetup.com/lfdt-sf/events/313658280/)
 
+* Wednesday, April 15 at 16:00 UTC / 9:00 PDT: [LFDT NYC hosts: "Open Standards for Institutional Tokenization: Why Interoperability Matters for Capital Markets"](https://www.meetup.com/lfdt-nyc/events/313872052)
+
+* Thursday, April 16 at 16:00 UTC / 9:00 PDT: [LFDT Paris hosts: "Introduction to Lockness – Production-Ready MPC ecosystem"](https://www.meetup.com/lfdt-paris/events/313872273)
+
 * Friday, April 24 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts: "ZK Learning Group: ZoKrates"](https://www.meetup.com/lfdt-hungary/events/313781257/)
+
+* Monday, May 11 at 16:00 UTC / 9:00 PDT: [LFDT Seattle hosts: "Enabling Anyone to Build and Operate Decentralized Networks with Hiero"]( )
 
 ## Past events
 

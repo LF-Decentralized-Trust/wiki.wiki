@@ -20,6 +20,8 @@ None Scheduled
 
 * Thursday, April 2 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts: "Briolette: An Experimental Framework For Offline-First Currency"](https://www.meetup.com/lfdt-sf/events/313658280/)
 
+* Monday, April 6 at 22:00 UTC / 19:00 BRT: [LFDT Brazil Chapter hosts:"O Futuro das Tecnologias Descentralizadas e o Protagonismo Brasileiro"](https://www.meetup.com/lfdt-sao-paulo/events/313916794/)
+
 * Tuesday, April 14 at ? [LFDT Belgium hosts: "From Identity-First to Authority Continuity: Correcting the mistakes that brought us here"](https://www.meetup.com/lfdt-belgium/events/313914812/)
 
 * Wednesday, April 15 at 16:00 UTC / 9:00 PDT: [LFDT NYC hosts: "Open Standards for Institutional Tokenization: Why Interoperability Matters for Capital Markets"](https://www.meetup.com/lfdt-nyc/events/313872052)

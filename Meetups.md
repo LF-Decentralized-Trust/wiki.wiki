@@ -10,27 +10,25 @@ None Scheduled
 
 ## Online events
 
-* Monday, March 23 at 16:00 UTC / 9:00 PDT: [LFDT Washington D.C. hosts "Agentic AI: The Technology, Where It Is Going, Where Open Source Works"](https://www.meetup.com/lfdt-washington-dc/events/313658117/)
-
 * Thursday, March 26 at 17:00 UTC / 10:00 PDT: [LFDT Hungary hosts "ZK Learning Group: Null-Wissen-Beweis (Auf Deutsch)"](https://www.meetup.com/lfdt-hungary/events/312606404/)
 
 * Saturday, March 28 at 11:00 IST / Friday, March 27 at 22:30 PDT: [LFDT Pune hosts "Women in Blockchain 2026 - LFDT India Chapter"](https://www.meetup.com/lfdt-pune/events/313809998/)
 
-* Wednesday, April 1 at 16:00 UTC / 9:00 PDT: [LFDT NYC hosts: "Hyperledger Indy on Besu in Production: Advancing Brazil’s Digital Infrastructure"](https://www.meetup.com/lfdt-nyc/events/313733107)
+* Wednesday, April 1 at 16:00 UTC / 9:00 PDT: [LFDT NYC hosts "Hyperledger Indy on Besu in Production: Advancing Brazil’s Digital Infrastructure"](https://www.meetup.com/lfdt-nyc/events/313733107)
 
-* Thursday, April 2 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts: "Briolette: An Experimental Framework For Offline-First Currency"](https://www.meetup.com/lfdt-sf/events/313658280/)
+* Thursday, April 2 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Briolette: An Experimental Framework For Offline-First Currency"](https://www.meetup.com/lfdt-sf/events/313658280/)
 
-* Monday, April 6 at 22:00 UTC / 19:00 BRT: [LFDT Brazil Chapter hosts:"O Futuro das Tecnologias Descentralizadas e o Protagonismo Brasileiro"](https://www.meetup.com/lfdt-sao-paulo/events/313916794/)
+* Monday, April 6 at 22:00 UTC / 19:00 BRT: [LFDT Brazil Chapter hosts "O Futuro das Tecnologias Descentralizadas e o Protagonismo Brasileiro"](https://www.meetup.com/lfdt-sao-paulo/events/313916794/)
 
-* Tuesday, April 14 at ? [LFDT Belgium hosts: "From Identity-First to Authority Continuity: Correcting the mistakes that brought us here"](https://www.meetup.com/lfdt-belgium/events/313914812/)
+* Tuesday, April 14 at 16:00 UTC / 9:00 PDT: [LFDT Belgium hosts "From Identity-First to Authority Continuity: Correcting the mistakes that brought us here"](https://www.meetup.com/lfdt-belgium/events/313914812/)
 
-* Wednesday, April 15 at 16:00 UTC / 9:00 PDT: [LFDT NYC hosts: "Open Standards for Institutional Tokenization: Why Interoperability Matters for Capital Markets"](https://www.meetup.com/lfdt-nyc/events/313872052)
+* Wednesday, April 15 at 16:00 UTC / 9:00 PDT: [LFDT NYC hosts "Open Standards for Institutional Tokenization: Why Interoperability Matters for Capital Markets"](https://www.meetup.com/lfdt-nyc/events/313872052)
 
-* Thursday, April 16 at 16:00 UTC / 9:00 PDT: [LFDT Paris hosts: "Introduction to Lockness – Production-Ready MPC ecosystem"](https://www.meetup.com/lfdt-paris/events/313872273)
+* Thursday, April 16 at 16:00 UTC / 9:00 PDT: [LFDT Paris hosts "Introduction to Lockness – Production-Ready MPC ecosystem"](https://www.meetup.com/lfdt-paris/events/313872273)
 
-* Friday, April 24 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts: "ZK Learning Group: ZoKrates"](https://www.meetup.com/lfdt-hungary/events/313781257/)
+* Friday, April 24 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts "ZK Learning Group: ZoKrates"](https://www.meetup.com/lfdt-hungary/events/313781257/)
 
-* Monday, May 11 at 16:00 UTC / 9:00 PDT: [LFDT Seattle hosts: "Enabling Anyone to Build and Operate Decentralized Networks with Hiero"](https://www.meetup.com/lfdt-seattle-chapter/events/313873105)
+* Monday, May 11 at 16:00 UTC / 9:00 PDT: [LFDT Seattle hosts "Enabling Anyone to Build and Operate Decentralized Networks with Hiero"](https://www.meetup.com/lfdt-seattle-chapter/events/313873105)
 
 ## Past events
 

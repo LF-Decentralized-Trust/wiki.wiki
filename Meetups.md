@@ -10,8 +10,6 @@ None Scheduled
 
 ## Online events
 
-* Thursday, March 26 at 17:00 UTC / 10:00 PDT: [LFDT Hungary hosts "ZK Learning Group: Null-Wissen-Beweis (Auf Deutsch)"](https://www.meetup.com/lfdt-hungary/events/312606404/)
-
 * Saturday, March 28 at 11:00 IST / Friday, March 27 at 22:30 PDT: [LFDT Pune hosts "Women in Blockchain 2026 - LFDT India Chapter"](https://www.meetup.com/lfdt-pune/events/313809998/)
 
 * Wednesday, April 1 at 16:00 UTC / 9:00 PDT: [LFDT NYC hosts "Hyperledger Indy on Besu in Production: Advancing Brazil’s Digital Infrastructure"](https://www.meetup.com/lfdt-nyc/events/313733107)
@@ -29,6 +27,8 @@ None Scheduled
 * Friday, April 24 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts "ZK Learning Group: ZoKrates"](https://www.meetup.com/lfdt-hungary/events/313781257/)
 
 * Monday, May 11 at 16:00 UTC / 9:00 PDT: [LFDT Seattle hosts "Enabling Anyone to Build and Operate Decentralized Networks with Hiero"](https://www.meetup.com/lfdt-seattle-chapter/events/313873105)
+
+* Thursday, May 28 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts "ZK Learning Group: Null-Wissen-Beweis (Auf Deutsch)"](https://www.meetup.com/lfdt-hungary/events/312606404/)
 
 ## Past events
 

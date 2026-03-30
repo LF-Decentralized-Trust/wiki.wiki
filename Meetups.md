@@ -10,8 +10,6 @@ None Scheduled
 
 ## Online events
 
-* Saturday, March 28 at 11:00 IST / Friday, March 27 at 22:30 PDT: [LFDT Pune hosts "Women in Blockchain 2026 - LFDT India Chapter"](https://www.meetup.com/lfdt-pune/events/313809998/)
-
 * Wednesday, April 1 at 16:00 UTC / 9:00 PDT: [LFDT NYC hosts "Hyperledger Indy on Besu in Production: Advancing Brazil’s Digital Infrastructure"](https://www.meetup.com/lfdt-nyc/events/313733107)
 
 * Thursday, April 2 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Briolette: An Experimental Framework For Offline-First Currency"](https://www.meetup.com/lfdt-sf/events/313658280/)

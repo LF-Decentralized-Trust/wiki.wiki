@@ -18,9 +18,9 @@ None Scheduled
 
 * Tuesday, April 14 at 16:00 UTC / 9:00 PDT: [LFDT Belgium hosts "From Identity-First to Authority Continuity: Correcting the mistakes that brought us here"](https://www.meetup.com/lfdt-belgium/events/313914812/)
 
-* Wednesday, April 15 at 16:00 UTC / 9:00 PDT: [LFDT NYC hosts "Open Standards for Institutional Tokenization: Why Interoperability Matters for Capital Markets"](https://www.meetup.com/lfdt-nyc/events/313872052)
-
 * Thursday, April 16 at 16:00 UTC / 9:00 PDT: [LFDT Paris hosts "Introduction to Lockness – Production-Ready MPC ecosystem"](https://www.meetup.com/lfdt-paris/events/313872273)
+
+* Wednesday, April 22 at 16:00 UTC / 9:00 PDT: [LFDT NYC hosts "Open Standards for Tokenization: Why Interoperability Matters for Capital Markets"](https://www.meetup.com/lfdt-nyc/events/313872052)
 
 * Friday, April 24 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts "ZK Learning Group: ZoKrates"](https://www.meetup.com/lfdt-hungary/events/313781257/)
 

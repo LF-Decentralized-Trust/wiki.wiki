@@ -10,8 +10,6 @@ None Scheduled
 
 ## Online events
 
-* Tuesday, April 14 at 16:00 UTC / 9:00 PDT: [LFDT Belgium hosts "From Identity-First to Authority Continuity: Correcting the mistakes that brought us here"](https://www.meetup.com/lfdt-belgium/events/313914812/)
-
 * Thursday, April 16 at 16:00 UTC / 9:00 PDT: [LFDT Paris hosts "Introduction to Lockness – Production-Ready MPC ecosystem"](https://www.meetup.com/lfdt-paris/events/313872273)
 
 * Wednesday, April 22 at 16:00 UTC / 9:00 PDT: [LFDT NYC hosts "Open Standards for Tokenization: Why Interoperability Matters for Capital Markets"](https://www.meetup.com/lfdt-nyc/events/313872052)
@@ -19,6 +17,8 @@ None Scheduled
 * Friday, April 24 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts "ZK Learning Group: ZoKrates"](https://www.meetup.com/lfdt-hungary/events/313781257/)
 
 * Monday, May 11 at 16:00 UTC / 9:00 PDT: [LFDT Seattle hosts "Enabling Anyone to Build and Operate Decentralized Networks with Hiero"](https://www.meetup.com/lfdt-seattle-chapter/events/313873105)
+
+* Thursday, May 21 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Hiero Heka: A Ready-To-Use Decentralized Identity Solution"](https://www.meetup.com/lfdt-sf/events/314285133)
 
 * Thursday, May 28 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts "ZK Learning Group: Null-Wissen-Beweis (Auf Deutsch)"](https://www.meetup.com/lfdt-hungary/events/312606404/)
 

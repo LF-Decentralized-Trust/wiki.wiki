@@ -6,13 +6,15 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## In person events
 
-None Scheduled
+None Scheduled.
 
 ## Online events
 
 * Wednesday, April 22 at 16:00 UTC / 9:00 PDT: [LFDT NYC hosts "Open Standards for Tokenization: Why Interoperability Matters for Capital Markets"](https://www.meetup.com/lfdt-nyc/events/313872052)
 
 * Friday, April 24 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts "ZK Learning Group: ZoKrates"](https://www.meetup.com/lfdt-hungary/events/313781257/)
+
+* Wednesday, May 6 at 14:00 UTC / 7:00 PDT: [LFDT Poland hosts "The State of Distributed Ledger Technology Report 2026"](https://www.meetup.com/lfdt-poland/events/314389923)
 
 * Monday, May 11 at 16:00 UTC / 9:00 PDT: [LFDT Seattle hosts "Enabling Anyone to Build and Operate Decentralized Networks with Hiero"](https://www.meetup.com/lfdt-seattle-chapter/events/313873105)
 

@@ -10,8 +10,6 @@ None Scheduled.
 
 ## Online events
 
-* Friday, April 24 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts "ZK Learning Group: ZoKrates"](https://www.meetup.com/lfdt-hungary/events/313781257/)
-
 * Wednesday, May 6 at 14:00 UTC / 7:00 PDT: [LFDT Poland hosts "The State of Distributed Ledger Technology Report 2026"](https://www.meetup.com/lfdt-poland/events/314389923)
 
 * Monday, May 11 at 16:00 UTC / 9:00 PDT: [LFDT Seattle hosts "Enabling Anyone to Build and Operate Decentralized Networks with Hiero"](https://www.meetup.com/lfdt-seattle-chapter/events/313873105)

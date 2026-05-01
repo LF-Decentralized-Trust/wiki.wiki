@@ -16,6 +16,8 @@ None Scheduled.
 
 * Thursday, May 21 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Hiero Heka: A Ready-To-Use Decentralized Identity Solution"](https://www.meetup.com/lfdt-sf/events/314285133)
 
+* Tuesday, May 26 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Quantum Threat Landscape: Where We Stand and How to Prepare"](https://www.meetup.com/lfdt-sf/events/314584696)
+
 * Thursday, May 28 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts "ZK Learning Group: Null-Wissen-Beweis (Auf Deutsch)"](https://www.meetup.com/lfdt-hungary/events/312606404/)
 
 ## Past events

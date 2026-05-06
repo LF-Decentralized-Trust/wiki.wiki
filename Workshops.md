@@ -2,7 +2,7 @@ Workshops are in depth technical events that show you how to get started using a
 
 ### Upcoming Workshops
 
-* More details coming soon
+* [Lineth Technical Deep Dive: Inside the Production-Grade ZK Rollup Stack](https://zoom.us/meeting/register/dBWDdu0oSZCRJRXCDae1qQ#/registration) on Wednesday, June 10 at 6AM Pacific
 
 ### Completed Workshops
 

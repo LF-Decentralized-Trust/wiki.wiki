@@ -10,15 +10,18 @@ None Scheduled.
 
 ## Online events
 
-* Wednesday, May 6 at 14:00 UTC / 7:00 PDT: [LFDT Poland hosts "The State of Distributed Ledger Technology Report 2026"](https://www.meetup.com/lfdt-poland/events/314389923)
-
 * Monday, May 11 at 16:00 UTC / 9:00 PDT: [LFDT Seattle hosts "Enabling Anyone to Build and Operate Decentralized Networks with Hiero"](https://www.meetup.com/lfdt-seattle-chapter/events/313873105)
 
 * Thursday, May 21 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Hiero Heka: A Ready-To-Use Decentralized Identity Solution"](https://www.meetup.com/lfdt-sf/events/314285133)
 
-* Tuesday, May 26 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Quantum Threat Landscape: Where We Stand and How to Prepare"](https://www.meetup.com/lfdt-sf/events/314584696)
-
 * Thursday, May 28 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts "ZK Learning Group: Null-Wissen-Beweis (Auf Deutsch)"](https://www.meetup.com/lfdt-hungary/events/312606404/)
+
+* Thursday, June 4 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Quantum Threat Landscape: Where We Stand and How to Prepare"](https://www.meetup.com/lfdt-sf/events/314584696)
+
+* Thursday, June 10 at 13:00 UTC / 6:00 PDT: [LFDT Paris hosts "Lineth Technical Deep Dive: Inside the Production-Grade ZK Rollup Stack"](https://www.meetup.com/lfdt-paris/events/314651651/)
+
+* Thursday, June 25 at 16:00 UTC / 9:00 PDT: [LFDT Poland hosts "ZK Learning Group: Cairo and Starknet"](https://www.meetup.com/lfdt-hungary/events/314591527/)
+
 
 ## Past events
 

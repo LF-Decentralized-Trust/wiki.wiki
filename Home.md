@@ -30,7 +30,9 @@ These Hyperledger projects are in the incubation phase (see the [Project Lifecyc
 
 [CREDEBL](https://github.com/credebl) is an open-source Decentralized Identity & Verifiable Credentials Management Platform that is used to build the Decentralized National Digital ID for [Royal Government of Bhutan](https://www.bhutanndi.com/) & [Papua New Guinea](https://www.biometricupdate.com/202410/papua-new-guinea-advances-digital-id-wallet-and-govt-platform-to-pilot), and [Sovio.id](https://sovio.id/) Platform by AYANWORKS.
 
-[Hyperledger Identus](https://github.com/hyperledger/identus) Identus provides components to develop decentralized identity solutions that adhere to widely recognized self-sovereign identity (SSI) standards. It offers complete DID and verifiable credential functionality and simplifies the complexities of adopting a decentralized identity solution into existing and new workflows.
+[Hyperledger Identus](https://github.com/hyperledger/identus) provides components to develop decentralized identity solutions that adhere to widely recognized self-sovereign identity (SSI) standards. It offers complete DID and verifiable credential functionality and simplifies the complexities of adopting a decentralized identity solution into existing and new workflows.
+
+[Lineth](https://github.com/LFDT-Lineth) is a production-grade, EVM-equivalent zk-rollup stack for Ethereum. It covers the full Layer 2 pipeline. The execution is built on Besu with L2-specific plugins.
 
 [Lockness](https://github.com/LFDT-Lockness) aims to establish a new open source ecosystem focused on key management and digital signature protocols, including technologies like Multi-Party Computation (MPC), Threshold Signature Schemes (TSS), Hardware Security Modules (HSM) and other state-of-the-art protocols in public key cryptography and cryptographic modules.
 

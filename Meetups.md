@@ -20,7 +20,7 @@ None Scheduled.
 
 * Thursday, June 10 at 13:00 UTC / 6:00 PDT: [LFDT Paris hosts "Lineth Technical Deep Dive: Inside the Production-Grade ZK Rollup Stack"](https://www.meetup.com/lfdt-paris/events/314651651/)
 
-* Thursday, June 25 at 16:00 UTC / 9:00 PDT: [LFDT Poland hosts "ZK Learning Group: Cairo and Starknet"](https://www.meetup.com/lfdt-hungary/events/314591527/)
+* Thursday, June 25 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts "ZK Learning Group: Cairo and Starknet"](https://www.meetup.com/lfdt-hungary/events/314591527/)
 
 
 ## Past events

@@ -10,9 +10,9 @@ None Scheduled.
 
 ## Online events
 
-* Monday, May 11 at 16:00 UTC / 9:00 PDT: [LFDT Seattle hosts "Enabling Anyone to Build and Operate Decentralized Networks with Hiero"](https://www.meetup.com/lfdt-seattle-chapter/events/313873105)
-
 * Thursday, May 21 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Hiero Heka: A Ready-To-Use Decentralized Identity Solution"](https://www.meetup.com/lfdt-sf/events/314285133)
+
+* Tuesday, May 26 at 16:00 UTC / 9:00 PDT: [LFDT Seattle hosts "Enabling Anyone to Build and Operate Decentralized Networks with Hiero"](https://www.meetup.com/lfdt-seattle-chapter/events/313873105)
 
 * Thursday, May 28 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts "ZK Learning Group: Null-Wissen-Beweis (Auf Deutsch)"](https://www.meetup.com/lfdt-hungary/events/312606404/)
 

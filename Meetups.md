@@ -24,6 +24,7 @@ None Scheduled.
 
 * Thursday, June 25 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts "ZK Learning Group: Cairo and Starknet"](https://www.meetup.com/lfdt-hungary/events/314591527/)
 
+* Thursday, July 2 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts "Financial security tokenization"](https://www.meetup.com/lfdt-hungary/events/314680764/)
 
 ## Past events
 

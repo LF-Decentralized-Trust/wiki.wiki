@@ -18,7 +18,7 @@ None Scheduled.
 
 * Thursday, May 28 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts "ZK Learning Group: Null-Wissen-Beweis (Auf Deutsch)"](https://www.meetup.com/lfdt-hungary/events/312606404/)
 
-* Tuesday, June 2 at 16:00 UTC / 9:00 PDT: [LFDT New York hosts "DNS, Agents, and Consensus: Open Standards powered by HCS for Verifiable AI Identity"](https://www.meetup.com/lfdt-nyc/events/314804788/)
+* Tuesday, June 2 at 16:00 UTC / 9:00 PDT: [LFDT New York hosts "ANS, Agents & Consensus: HCS for verifiable AI Identity"](https://www.meetup.com/lfdt-nyc/events/314804788/)
 
 * Thursday, June 4 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Quantum Threat Landscape: Where We Stand and How to Prepare"](https://www.meetup.com/lfdt-sf/events/314584696)
 

@@ -10,8 +10,6 @@ None Scheduled.
 
 ## Online events
 
-* Tuesday, May 19 at 23:00 UTC / 3:00 PDT: [LFDT Rio De Janiero hosts: "Blockchain, Padrões ISO e Tokenização de Ativos do Mundo Real (RWA)"](https://www.meetup.com/lfdt-rio-de-janeiro/events/314754423)
-
 * Thursday, May 21 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Hiero Heka: A Ready-To-Use Decentralized Identity Solution"](https://www.meetup.com/lfdt-sf/events/314285133)
 
 * Tuesday, May 26 at 16:00 UTC / 9:00 PDT: [LFDT Seattle hosts "Enabling Anyone to Build and Operate Decentralized Networks with Hiero"](https://www.meetup.com/lfdt-seattle-chapter/events/313873105)

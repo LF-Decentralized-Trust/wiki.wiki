@@ -6,7 +6,7 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## In person events
 
-None Scheduled.
+* Monday, June 29 at 6:45 CEST: [LFDT Netherlands hosts "Meetup Digital Freedom - SEDI & KERI Protocol and eIDAS-based EUDI Wallet"](https://www.meetup.com/lfdt-netherlands/events/314921548/)
 
 ## Online events
 

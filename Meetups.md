@@ -10,11 +10,11 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## Online events
 
-* Tuesday, May 26 at 16:00 UTC / 9:00 PDT: [LFDT Seattle hosts "Enabling Anyone to Build and Operate Decentralized Networks with Hiero"](https://www.meetup.com/lfdt-seattle-chapter/events/313873105)
-
 * Thursday, May 28 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts "ZK Learning Group: Null-Wissen-Beweis (Auf Deutsch)"](https://www.meetup.com/lfdt-hungary/events/312606404/)
 
 * Tuesday, June 2 at 16:00 UTC / 9:00 PDT: [LFDT New York hosts "ANS, Agents & Consensus: HCS for verifiable AI Identity"](https://www.meetup.com/lfdt-nyc/events/314804788/)
+
+* Wednesday, June 3 at 14:00 UTC / 7:00 PDT: [LFDT Poland hosts "Deploying Hyperledger Networks with ChainLaunch - a Business Perspective"](https://www.meetup.com/lfdt-poland/events/314981356/)
 
 * Thursday, June 4 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Quantum Threat Landscape: Where We Stand and How to Prepare"](https://www.meetup.com/lfdt-sf/events/314584696)
 

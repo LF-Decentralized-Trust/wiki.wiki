@@ -10,8 +10,6 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## Online events
 
-* Thursday, May 28 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts "ZK Learning Group: Null-Wissen-Beweis (Auf Deutsch)"](https://www.meetup.com/lfdt-hungary/events/312606404/)
-
 * Tuesday, June 2 at 16:00 UTC / 9:00 PDT: [LFDT New York hosts "ANS, Agents & Consensus: HCS for verifiable AI Identity"](https://www.meetup.com/lfdt-nyc/events/314804788/)
 
 * Wednesday, June 3 at 14:00 UTC / 7:00 PDT: [LFDT Poland hosts "Deploying Hyperledger Networks with ChainLaunch - a Business Perspective"](https://www.meetup.com/lfdt-poland/events/314981356/)

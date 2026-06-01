@@ -14,9 +14,9 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Wednesday, June 3 at 14:00 UTC / 7:00 PDT: [LFDT Poland hosts "Deploying Hyperledger Networks with ChainLaunch - a Business Perspective"](https://www.meetup.com/lfdt-poland/events/314981356/)
 
-* Thursday, June 4 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Quantum Threat Landscape: Where We Stand and How to Prepare"](https://www.meetup.com/lfdt-sf/events/314584696)
-
 * Thursday, June 10 at 13:00 UTC / 6:00 PDT: [LFDT Paris hosts "Lineth Technical Deep Dive: Inside the Production-Grade ZK Rollup Stack"](https://www.meetup.com/lfdt-paris/events/314651651/)
+
+* Thursday, June 11 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Quantum Threat Landscape: Where We Stand and How to Prepare"](https://www.meetup.com/lfdt-sf/events/314584696)
 
 * Thursday, June 25 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts "ZK Learning Group: Cairo and Starknet"](https://www.meetup.com/lfdt-hungary/events/314591527/)
 

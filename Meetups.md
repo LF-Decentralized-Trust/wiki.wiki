@@ -16,6 +16,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Thursday, June 25 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts "ZK Learning Group: Cairo and Starknet"](https://www.meetup.com/lfdt-hungary/events/314591527/)
 
+* Tuesday, June 30 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Increasing Trust on Ethereum with ENS and Enscribe"](https://www.meetup.com/lfdt-sf/events/315123342/)
+
 * Thursday, July 2 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts "Financial security tokenization"](https://www.meetup.com/lfdt-hungary/events/314680764/)
 
 * Wednesday, July 8 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Architecture for Sustaining Open Source in Web 3"](https://www.meetup.com/lfdt-sf/events/314981940/)

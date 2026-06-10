@@ -2,12 +2,13 @@ Workshops are in depth technical events that show you how to get started using a
 
 ### Upcoming Workshops
 
-* [Lineth Technical Deep Dive: Inside the Production-Grade ZK Rollup Stack](https://zoom.us/meeting/register/dBWDdu0oSZCRJRXCDae1qQ#/registration) on Wednesday, June 10 at 6AM Pacific
+* More details coming soon
 
 ### Completed Workshops
 
 We've run previous workshops for a number of projects including Besu, Hyperledger Cacti, Hyperledger FireFly, Hyperledger Identus, Web3j and more. [Recordings of all of the past workshops](https://www.youtube.com/playlist?list=PL0MZ85B_96CEe44MIz7C89OXGkrm4zPok) are on the LF Decentralized Trust YouTube channel. Note that information about projects in older workshops may no longer be current with the latest development of those projects, so we recommend that you check out the projects' Github repos for the most up to date information.
 
+* [Lineth Technical Deep Dive: Inside the Production-Grade ZK Rollup Stack](https://youtube.com/live/Um8ASBmLKrg) on Wednesday, June 10
 * [CREDEBL For Decentralized Identity and Verifiable Credentials Workshop](https://www.youtube.com/watch?v=PHXTL0Ve3qw) on Wednesday, February 18, 2026
 * [Cross‐Network Interoperability with Hyperledger Cacti: Architecture, Secure Asset Transfers, and Building Connectors for New Ledgers](https://www.youtube.com/watch?v=Bcqd475U0WA) on Wednesday November 12, 2025
 * [Introduction to Hiero](https://www.youtube.com/watch?v=Bw_Jr7o021o) on Saturday, August 9, 2025

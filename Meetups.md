@@ -10,10 +10,6 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## Online events
 
-* Wednesday, June 10 at 13:00 UTC / 6:00 PDT: [LFDT Paris hosts "Lineth Technical Deep Dive: Inside the Production-Grade ZK Rollup Stack"](https://www.meetup.com/lfdt-paris/events/314651651/)
-
-* Thursday, June 11 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Quantum Threat Landscape: Where We Stand and How to Prepare"](https://www.meetup.com/lfdt-sf/events/314584696)
-
 * Thursday, June 25 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts "ZK Learning Group: Cairo and Starknet"](https://www.meetup.com/lfdt-hungary/events/314591527/)
 
 * Tuesday, June 30 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Increasing Trust on Ethereum with ENS and Enscribe"](https://www.meetup.com/lfdt-sf/events/315123342/)

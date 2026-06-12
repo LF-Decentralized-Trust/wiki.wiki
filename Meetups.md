@@ -16,6 +16,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Thursday, July 2 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts "Financial security tokenization"](https://www.meetup.com/lfdt-hungary/events/314680764/)
 
+* Wednesday, July 8 at 13:00 UTC / 6:00 PDT: [LFDT San Francisco hosts "Lineth Technical Deep Dive: Inside the Production-Grade ZK Rollup Stack"](https://www.meetup.com/lfdt-sf/events/315234108/)
+
 * Wednesday, July 8 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Architecture for Sustaining Open Source in Web 3"](https://www.meetup.com/lfdt-sf/events/314981940/)
 
 ## Past events

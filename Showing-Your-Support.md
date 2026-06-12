@@ -36,8 +36,8 @@ Members of LFDT Working Groups (WGs) or Steering Committees may identify themsel
 
 Each year we have a group of people that contribute as mentees and community members that contribute as mentors on our various mentorship programs. They should identify themselves using the year and role. Optionally, the name of the project may be included. The following are examples of what is acceptable:
 
-* **LFDT 2025 Mentee**
-* **LFDT 2025 Mentor, Git Commit Signing with DIDs**
+* **LFDT 2026 Mentee**
+* **LFDT 2026 Mentor, Git Commit Signing with DIDs**
 
 ## LFDT TAC Chair, Vice Chair, and Members
 

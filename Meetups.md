@@ -6,15 +6,9 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## In person events
 
-* Monday, June 29 at 6:45 CEST: [LFDT Netherlands hosts "Meetup Digital Freedom - SEDI & KERI Protocol and eIDAS-based EUDI Wallet"](https://www.meetup.com/lfdt-netherlands/events/314921548/)
+* More details coming soon
 
 ## Online events
-
-* Thursday, June 25 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts "ZK Learning Group: Cairo and Starknet"](https://www.meetup.com/lfdt-hungary/events/314591527/)
-
-* Tuesday, June 30 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Increasing Trust on Ethereum with ENS and Enscribe"](https://www.meetup.com/lfdt-sf/events/315123342/)
-
-* Thursday, July 2 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts "Financial security tokenization"](https://www.meetup.com/lfdt-hungary/events/314680764/)
 
 * Wednesday, July 8 at 13:00 UTC / 6:00 PDT: [LFDT San Francisco hosts "Lineth Technical Deep Dive: Inside the Production-Grade ZK Rollup Stack"](https://www.meetup.com/lfdt-sf/events/315234108/)
 

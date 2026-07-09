@@ -40,6 +40,8 @@ These Hyperledger projects are in the incubation phase (see the [Project Lifecyc
 
 [Paladin](https://github.com/LFDT-Paladin) is a platform for building programmable privacy preserving tokens on EVM, with integrated client and wallet. Support for several privacy frameworks including ZKP tokens, issuer-backed tokens, and private smart contracts. 
 
+[Panurus](https://github.com/LFDT-Panurus) is building a collection of APIs and services that streamline development for token-based distributed applications. 
+
 [Smoot](https://github.com/LFDT-Smoot) is a modular, vendor-agnostic interoperability framework designed to enable seamless communication and execution across diverse blockchain networks.
 
 [Web3j](https://github.com/hyperledger/web3j) is a highly modular, reactive, type safe Java and Android library for working with Smart Contracts and integrating with clients (nodes) on the Ethereum network.

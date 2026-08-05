@@ -16,6 +16,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Thursday, September 17 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "VeltoraCore - The Optimization Layer for Fragmented Markets"](https://www.meetup.com/lfdt-sf/events/315617411/)
 
+* Friday, October 2 at 14:00 UTC / 7:00 PDT: [LFDT San Francisco hosts: "Policy-Checked, Attributable, Revocable, Provable AI Agent Authorization"](https://www.meetup.com/lfdt-sf/events/315990301/)
+
 ## Past events
 
 Recordings of most previous meetups can be found on the [LFDT YouTube channel](https://www.youtube.com/playlist?list=PL0MZ85B_96CEmmy0C6NF52ZCMNcY1Wryf).

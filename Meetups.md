@@ -10,6 +10,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## Online events
 
+* Wednesday, August 26 at 15:00 UTC / 8:00 PDT: LFDT San Francisco hosts: "LFDT Mentorship: Talent Angels - MVP  Presentation"
+
 * Thursday, August 27 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts: "ZK Learning Group: Introduction to ZkSync"](https://www.meetup.com/lfdt-hungary/events/315946671/)
 
 * Tuesday, September 8 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Introducing the IPRAM Lab: Interoperability Patterns for Tokenised Regulated Asset Markets"](https://www.meetup.com/lfdt-sf/events/315909002/)

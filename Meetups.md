@@ -20,6 +20,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Friday, October 2 at 14:00 UTC / 7:00 PDT: [LFDT San Francisco hosts: "Policy-Checked, Attributable, Revocable, Provable AI Agent Authorization"](https://www.meetup.com/lfdt-sf/events/315990301/)
 
+* Wednesday, October 14 at 16:00 UTC / 9:00 PDT: [LFDT San Francisco hosts: "FabricOps: Operating Hyperledger Fabric Networks on Kubernetes"](https://www.meetup.com/lfdt-sf/events/316118514/)
+
 ## Past events
 
 Recordings of most previous meetups can be found on the [LFDT YouTube channel](https://www.youtube.com/playlist?list=PL0MZ85B_96CEmmy0C6NF52ZCMNcY1Wryf).

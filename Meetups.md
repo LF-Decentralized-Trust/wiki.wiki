@@ -20,7 +20,7 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Thursday, September 17 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "VeltoraCore - The Optimization Layer for Fragmented Markets"](https://www.meetup.com/lfdt-sf/events/315617411/)
 
-* Tuesday, September 22 at 17:00 UTC / 10:00 PDT: [LFDT Oregon hosts: "How To Improve The Quality Of Your Code Quality With AI Tools"](https://www.meetup.com/lfdt-oregon/events/316184963/)
+* Tuesday, September 22 at 17:00 UTC / 10:00 PDT: [LFDT Oregon hosts: "How To Improve The Quality Of Your Project With AI Powered Tools"](https://www.meetup.com/lfdt-oregon/events/316184963/)
 
 * Thursday, October 1 at 16:00 UTC / 9:00 PDT: [LFDT San Francisco hosts: "Open Source Climate Accounting: What Exists, What's Missing and Where To Contribute"](https://www.meetup.com/lfdt-sf/events/316185541/)
 

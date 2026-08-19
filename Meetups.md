@@ -20,6 +20,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Thursday, September 17 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "VeltoraCore - The Optimization Layer for Fragmented Markets"](https://www.meetup.com/lfdt-sf/events/315617411/)
 
+* Tuesday, September 22 at 17:00 UTC / 10:00 PDT: [LFDT Oregon hosts: "How To Improve The Quality Of Your Code Quality With AI Tools"](https://www.meetup.com/lfdt-oregon/events/316184963/)
+
 * Friday, October 2 at 14:00 UTC / 7:00 PDT: [LFDT San Francisco hosts: "Policy-Checked, Attributable, Revocable, Provable AI Agent Authorization"](https://www.meetup.com/lfdt-sf/events/315990301/)
 
 * Wednesday, October 14 at 16:00 UTC / 9:00 PDT: [LFDT San Francisco hosts: "FabricOps: Operating Hyperledger Fabric Networks on Kubernetes"](https://www.meetup.com/lfdt-sf/events/316118514/)

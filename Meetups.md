@@ -10,8 +10,6 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## Online events
 
-* Wednesday, August 26 at 15:00 UTC / 8:00 PDT: LFDT San Francisco hosts: ["LFDT Mentorship: Talent Angels - MVP  Presentation"](https://www.meetup.com/lfdt-sf/events/316078834/)
-
 * Thursday, August 27 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts: "ZK Learning Group: Introduction to ZkSync"](https://www.meetup.com/lfdt-hungary/events/315946671/)
 
 * Tuesday, September 8 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Introducing the IPRAM Lab: Interoperability Patterns for Tokenised Regulated Asset Markets"](https://www.meetup.com/lfdt-sf/events/315909002/)
@@ -21,6 +19,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 * Thursday, September 17 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "VeltoraCore - The Optimization Layer for Fragmented Markets"](https://www.meetup.com/lfdt-sf/events/315617411/)
 
 * Tuesday, September 22 at 17:00 UTC / 10:00 PDT: [LFDT Seattle hosts: "How To Improve The Quality Of Your Project With AI Powered Tools"](https://www.meetup.com/lfdt-seattle-chapter/events/316185044/)
+
+* Tuesday, September 29 at 15:00 UTC / 8:00 PDT: LFDT San Francisco hosts: ["LFDT Mentorship: Talent Angels - Pilot Project"](https://www.meetup.com/lfdt-sf/events/316285089/)
 
 * Thursday, October 1 at 16:00 UTC / 9:00 PDT: [LFDT San Francisco hosts: "Open Source Climate Accounting: What Exists, What's Missing and Where To Contribute"](https://www.meetup.com/lfdt-sf/events/316185541/)
 

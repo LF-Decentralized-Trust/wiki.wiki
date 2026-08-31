@@ -18,11 +18,11 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Tuesday, September 22 at 17:00 UTC / 10:00 PDT: [LFDT Seattle hosts: "How To Improve The Quality Of Your Project With AI Powered Tools"](https://www.meetup.com/lfdt-seattle-chapter/events/316185044/)
 
-* Tuesday, September 29 at 15:00 UTC / 8:00 PDT: LFDT San Francisco hosts: ["LFDT Mentorship: Talent Angels - Pilot Project"](https://www.meetup.com/lfdt-sf/events/316285089/)
+* Tuesday, September 29 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts: "LFDT Mentorship: Talent Angels - Pilot Project"](https://www.meetup.com/lfdt-sf/events/316285089/)
 
-* Wednesday, September 30 at 16:00 UTC / 9:00 PDT: LFDT Hungary hosts: ["ZK Learning Group: Zero Knowledge Bridges"](https://www.meetup.com/lfdt-hungary/events/316302060/)
+* Wednesday, September 30 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts: "ZK Learning Group: Zero Knowledge Bridges"](https://www.meetup.com/lfdt-hungary/events/316302060/)
 
-* Thursday, October 1 at 16:00 UTC / 9:00 PDT: [LFDT San Francisco hosts: ["Open Source Climate Accounting: What Exists, What's Missing and Where To Contribute"](https://www.meetup.com/lfdt-sf/events/316185541/)
+* Thursday, October 1 at 16:00 UTC / 9:00 PDT: [LFDT San Francisco hosts: "Open Source Climate Accounting: What Exists, What's Missing and Where To Contribute"](https://www.meetup.com/lfdt-sf/events/316185541/)
 
 * Friday, October 2 at 14:00 UTC / 7:00 PDT: [LFDT San Francisco hosts: "Policy-Checked, Attributable, Revocable, Provable AI Agent Authorization"](https://www.meetup.com/lfdt-sf/events/315990301/)
 

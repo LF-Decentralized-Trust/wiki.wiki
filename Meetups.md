@@ -18,8 +18,6 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Tuesday, September 22 at 17:00 UTC / 10:00 PDT: [LFDT Seattle hosts: "How To Improve The Quality Of Your Project With AI Powered Tools"](https://www.meetup.com/lfdt-seattle-chapter/events/316185044/)
 
-* Tuesday, September 29 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts: "LFDT Mentorship: Talent Angels - Pilot Project"](https://www.meetup.com/lfdt-sf/events/316285089/)
-
 * Wednesday, September 30 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts: "ZK Learning Group: Zero Knowledge Bridges"](https://www.meetup.com/lfdt-hungary/events/316302060/)
 
 * Thursday, October 1 at 16:00 UTC / 9:00 PDT: [LFDT San Francisco hosts: "Open Source Climate Accounting: What Exists, What's Missing and Where To Contribute"](https://www.meetup.com/lfdt-sf/events/316185541/)
@@ -29,6 +27,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 * Tuesday, October 13 at 16:00 UTC / 9:00 PDT: [LFDT San Francisco hosts: "PDP-Connect Technical Deep-Dive: Building Implementers"](https://www.meetup.com/lfdt-sf/events/316360650)
 
 * Wednesday, October 14 at 16:00 UTC / 9:00 PDT: [LFDT San Francisco hosts: "FabricOps: Operating Hyperledger Fabric Networks on Kubernetes"](https://www.meetup.com/lfdt-sf/events/316118514/)
+
+* Thursday, October 15 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts: "LFDT Mentorship: Talent Angels - Pilot Project"](https://www.meetup.com/lfdt-sf/events/316285089/)
 
 ## Past events
 

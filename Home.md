@@ -8,29 +8,29 @@ Note: If you're looking for historical information about the Hyperledger communi
 
 These projects have successfully exited the incubation phase (see the [Project Lifecycle document](https://tsc.hyperledger.org/project-lifecycle.html) for more details about Graduated Projects).  All of these projects are open, so feel free to get involved with anything that looks interesting.  You can also [add all Project calls to your calendar](https://calendar.google.com/calendar/render?cid=c_qft4tjduepk4lo31h8ildo7ehk@group.calendar.google.com) to find out about upcoming meetings.
 
-[Besu](https://github.com/hyperledger/besu) is an Ethereum client designed to be enterprise-friendly for both public and private permissioned network use cases, with an extractable EVM implementation. It can also be run on test networks such as Sepolia and Görli. Hyperledger Besu includes several consensus algorithms including Proof of Stake, Proof of Work, and Proof of Authority (IBFT 2.0, QBFT, and Clique). Its comprehensive permissioning schemes are designed specifically for use in a consortium environment.
+[Besu](https://github.com/besu-eth/) is an Ethereum client designed to be enterprise-friendly for both public and private permissioned network use cases, with an extractable EVM implementation. It can also be run on test networks such as Sepolia and Görli. Hyperledger Besu includes several consensus algorithms including Proof of Stake, Proof of Work, and Proof of Authority (IBFT 2.0, QBFT, and Clique). Its comprehensive permissioning schemes are designed specifically for use in a consortium environment.
 
-[Hyperledger Cacti](https://github.com/hyperledger/cacti) is a blockchain integration tool designed to allow users to securely integrate different blockchains.
+[Hyperledger Cacti](https://github.com/hyperledger-cacti) is a blockchain integration tool designed to allow users to securely integrate different blockchains.
 
-[Hyperledger Fabric](https://github.com/hyperledger/fabric) is intended as a foundation for developing applications or solutions with a modular architecture. Hyperledger Fabric allows components, such as consensus and membership services, to be plug-and-play. Its modular and versatile design satisfies a broad range of industry use cases. It offers a unique approach to consensus that enables performance at scale while preserving privacy.
+[Hyperledger Fabric](https://github.com/hyperledger) is intended as a foundation for developing applications or solutions with a modular architecture. Hyperledger Fabric allows components, such as consensus and membership services, to be plug-and-play. Its modular and versatile design satisfies a broad range of industry use cases. It offers a unique approach to consensus that enables performance at scale while preserving privacy.
 
-[Hyperledger FireFly](https://github.com/hyperledger/firefly) is a multiparty system for enterprise data flows, powered by blockchain. It solves all of the layers of complexity that sit between the low level blockchain and high level business processes and user interfaces. FireFly enables developers to build blockchain apps for enterprise radically faster by allowing them to focus on business logic instead of infrastructure.
+[Hyperledger FireFly](https://github.com/hyperledger-firefly) is a multiparty system for enterprise data flows, powered by blockchain. It solves all of the layers of complexity that sit between the low level blockchain and high level business processes and user interfaces. FireFly enables developers to build blockchain apps for enterprise radically faster by allowing them to focus on business logic instead of infrastructure.
 
 [Hiero](https://github.com/hiero-ledger/) is the open source DLT codebase used to build the Hedera network; including the hashgraph consensus algorithm and all core services, tooling and libraries. Hiero supports the development of a wide range of decentralized applications and core platform features tailored for the Hedera network, including wallets, exchanges, explorers, bridges, SDKs, private ledgers, and advanced cryptographic solutions.
 
-[Hyperledger Indy](https://github.com/hyperledger/indy) provides tools, libraries, and reusable components for providing digital identities rooted on blockchains or other distributed ledgers so that they are interoperable across administrative domains, applications, and any other silo. Indy is interoperable with other blockchains or can be used standalone powering the decentralization of identity.
+[Hyperledger Indy](https://github.com/hyperledger-indy) provides tools, libraries, and reusable components for providing digital identities rooted on blockchains or other distributed ledgers so that they are interoperable across administrative domains, applications, and any other silo. Indy is interoperable with other blockchains or can be used standalone powering the decentralization of identity.
 
-[Hyperledger Iroha](https://github.com/hyperledger/iroha) is designed to be simple and easy to incorporate into infrastructural or IoT projects requiring distributed ledger technology. Hyperledger Iroha features a simple construction, modular, domain-driven C++ design, emphasis on client application development and a new, crash fault tolerant consensus algorithm, called YAC.
+[Hyperledger Iroha](https://github.com/hyperledger-iroha) is designed to be simple and easy to incorporate into infrastructural or IoT projects requiring distributed ledger technology. Hyperledger Iroha features a simple construction, modular, domain-driven C++ design, emphasis on client application development and a new, crash fault tolerant consensus algorithm, called YAC.
 
 # Incubation Projects 
 
 These Hyperledger projects are in the incubation phase (see the [Project Lifecycle document](https://tsc.hyperledger.org/project-lifecycle.html) for more details about Incubation Projects).  All of these projects are open, so feel free to get involved with anything that looks interesting.  You can also [add all Project calls to your calendar](https://calendar.google.com/calendar/render?cid=c_qft4tjduepk4lo31h8ildo7ehk@group.calendar.google.com) to find out about upcoming meetings.
 
-[Hyperledger AnonCreds](https://github.com/hyperledger/anoncreds) – short for “Anonymous Credentials”- is the most commonly used Verifiable Credential (VC) format in the world. Ledger agnostic and with a formal open specification, AnonCreds is a VC format that adds important privacy-protecting ZKP (zero-knowledge proof) capabilities to the core VC assurances.
+[AnonCreds](https://github.com/anoncreds) – short for “Anonymous Credentials”- is the most commonly used Verifiable Credential (VC) format in the world. Ledger agnostic and with a formal open specification, AnonCreds is a VC format that adds important privacy-protecting ZKP (zero-knowledge proof) capabilities to the core VC assurances.
 
 [CREDEBL](https://github.com/credebl) is an open-source Decentralized Identity & Verifiable Credentials Management Platform that is used to build the Decentralized National Digital ID for [Royal Government of Bhutan](https://www.bhutanndi.com/) & [Papua New Guinea](https://www.biometricupdate.com/202410/papua-new-guinea-advances-digital-id-wallet-and-govt-platform-to-pilot), and [Sovio.id](https://sovio.id/) Platform by AYANWORKS.
 
-[Hyperledger Identus](https://github.com/hyperledger/identus) provides components to develop decentralized identity solutions that adhere to widely recognized self-sovereign identity (SSI) standards. It offers complete DID and verifiable credential functionality and simplifies the complexities of adopting a decentralized identity solution into existing and new workflows.
+[Hyperledger Identus](https://github.com/hyperledger-identus/) provides components to develop decentralized identity solutions that adhere to widely recognized self-sovereign identity (SSI) standards. It offers complete DID and verifiable credential functionality and simplifies the complexities of adopting a decentralized identity solution into existing and new workflows.
 
 [Lineth](https://github.com/LFDT-Lineth) is a production-grade, EVM-equivalent zk-rollup stack for Ethereum. It covers the full Layer 2 pipeline. The execution is built on Besu with L2-specific plugins.
 
@@ -44,7 +44,7 @@ These Hyperledger projects are in the incubation phase (see the [Project Lifecyc
 
 [Smoot](https://github.com/LFDT-Smoot) is a modular, vendor-agnostic interoperability framework designed to enable seamless communication and execution across diverse blockchain networks.
 
-[Web3j](https://github.com/hyperledger/web3j) is a highly modular, reactive, type safe Java and Android library for working with Smart Contracts and integrating with clients (nodes) on the Ethereum network.
+[Web3j](https://github.com/LFDT-web3j) is a highly modular, reactive, type safe Java and Android library for working with Smart Contracts and integrating with clients (nodes) on the Ethereum network.
 
 # Joint Development Foundation Projects
 

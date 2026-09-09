@@ -10,8 +10,6 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## Online events
 
-* Tuesday, September 8 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "Introducing the IPRAM Lab: Interoperability Patterns for Tokenised Regulated Asset Markets"](https://www.meetup.com/lfdt-sf/events/315909002/)
-
 * Thursday, September 10 at 16:00 UTC / 9:00 PDT: [LFDT San Francisco hosts "Introducing PDP-Connect: Building An Open Standard For Personal Data Portability"](https://www.meetup.com/lfdt-sf/events/316182770/)
 
 * Thursday, September 17 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts "VeltoraCore - The Optimization Layer for Fragmented Markets"](https://www.meetup.com/lfdt-sf/events/315617411/)
@@ -23,6 +21,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 * Thursday, October 1 at 16:00 UTC / 9:00 PDT: [LFDT San Francisco hosts: "Open Source Climate Accounting: What Exists, What's Missing and Where To Contribute"](https://www.meetup.com/lfdt-sf/events/316185541/)
 
 * Friday, October 2 at 14:00 UTC / 7:00 PDT: [LFDT San Francisco hosts: "Policy-Checked, Attributable, Revocable, Provable AI Agent Authorization"](https://www.meetup.com/lfdt-sf/events/315990301/)
+
+* Tuesday, October 6 at 16:00 UTC / 9:00 PDT: [LFDT San Francisco hosts: "AI × Decentralized Trust: Kickoff of the LFDT AI Working Group"](https://www.meetup.com/lfdt-sf/events/316485550)
 
 * Tuesday, October 13 at 16:00 UTC / 9:00 PDT: [LFDT San Francisco hosts: "PDP-Connect Technical Deep-Dive: Building Implementers"](https://www.meetup.com/lfdt-sf/events/316360650)
 

@@ -24,7 +24,7 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Tuesday, October 6 at 16:00 UTC / 9:00 PDT: [LFDT San Francisco hosts: "AI × Decentralized Trust: Kickoff of the LFDT AI Working Group"](https://www.meetup.com/lfdt-sf/events/316485550)
 
-* Tuesday, October 13 at 16:00 UTC / 9:00 PDT: [LFDT San Francisco hosts: "PDP-Connect Technical Deep-Dive: Building Implementers"](https://www.meetup.com/lfdt-sf/events/316360650)
+* Tuesday, October 13 at 16:00 UTC / 9:00 PDT: [LFDT San Francisco hosts: "What PDPP Unlocks: 4 Builders on What They Built, Why It Was Hard, & What Changes Now"](https://www.meetup.com/lfdt-sf/events/316360650)
 
 * Wednesday, October 14 at 16:00 UTC / 9:00 PDT: [LFDT San Francisco hosts: "FabricOps: Operating Hyperledger Fabric Networks on Kubernetes"](https://www.meetup.com/lfdt-sf/events/316118514/)
 

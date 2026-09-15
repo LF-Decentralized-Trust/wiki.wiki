@@ -14,6 +14,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Tuesday, September 22 at 16:00 UTC / 9:00 PDT: [LFDT Seattle hosts: "How To Improve The Quality Of Your Project With AI Powered Tools"](https://www.meetup.com/lfdt-seattle-chapter/events/316185044/)
 
+* Tuesday, September 29 at 22:00 UTC / 3:00 PDT: [LFDT São Paulo hosts: "Compliance de Ativos Digitais na Prática"](https://www.meetup.com/lfdt-sao-paulo/events/316571924/)
+
 * Wednesday, September 30 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts: "ZK Learning Group: Zero Knowledge Bridges"](https://www.meetup.com/lfdt-hungary/events/316302060/)
 
 * Thursday, October 1 at 16:00 UTC / 9:00 PDT: [LFDT San Francisco hosts: "Open Source Climate Accounting: What Exists, What's Missing and Where To Contribute"](https://www.meetup.com/lfdt-sf/events/316185541/)

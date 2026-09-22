@@ -10,8 +10,6 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## Online events
 
-* Tuesday, September 22 at 16:00 UTC / 9:00 PDT: [LFDT Seattle hosts: "How To Improve The Quality Of Your Project With AI Powered Tools"](https://www.meetup.com/lfdt-seattle-chapter/events/316185044/)
-
 * Tuesday, September 29 at 22:00 UTC / 3:00 PDT: [LFDT São Paulo hosts: "Compliance de Ativos Digitais na Prática"](https://www.meetup.com/lfdt-sao-paulo/events/316571924/)
 
 * Wednesday, September 30 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts: "ZK Learning Group: Zero Knowledge Bridges"](https://www.meetup.com/lfdt-hungary/events/316302060/)
@@ -29,6 +27,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 * Thursday, October 15 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts: "LFDT Mentorship: Talent Angels - Pilot Project"](https://www.meetup.com/lfdt-sf/events/316285089/)
 
 * Thursday, November 12 at 15:00 UTC / 8:00 PST: [LFDT San Francisco hosts: "Building Privacy Preserving Token Applications Using Panurus"](https://www.meetup.com/lfdt-sf/events/316571779/)
+
+* Wednesday, November 18 at 15:00 UTC / 8:00 PST: [LFDT San Francisco hosts: "An Architectural Deep Dive Into A New Cross-Ledger Protocol"](https://www.meetup.com/lfdt-sf/events/316665224/)
 
 ## Past events
 

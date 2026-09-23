@@ -28,7 +28,7 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Thursday, November 12 at 15:00 UTC / 8:00 PST: [LFDT San Francisco hosts: "Building Privacy Preserving Token Applications Using Panurus"](https://www.meetup.com/lfdt-sf/events/316571779/)
 
-* Wednesday, November 18 at 15:00 UTC / 8:00 PST: [LFDT San Francisco hosts: "An Architectural Deep Dive Into A New Cross-Ledger Protocol"](https://www.meetup.com/lfdt-sf/events/316665224/)
+* Wednesday, November 18 at 15:00 UTC / 8:00 PST: [LFDT San Francisco hosts: "An Architectural Deep Dive into New CLPR (Cross-Ledger Protocol) Lab"](https://www.meetup.com/lfdt-sf/events/316665224/)
 
 ## Past events
 

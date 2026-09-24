@@ -42,8 +42,6 @@ These Hyperledger projects are in the incubation phase (see the [Project Lifecyc
 
 [Panurus](https://github.com/LFDT-Panurus) is building a collection of APIs and services that streamline development for token-based distributed applications. 
 
-[Smoot](https://github.com/LFDT-Smoot) is a modular, vendor-agnostic interoperability framework designed to enable seamless communication and execution across diverse blockchain networks.
-
 [Web3j](https://github.com/LFDT-web3j) is a highly modular, reactive, type safe Java and Android library for working with Smart Contracts and integrating with clients (nodes) on the Ethereum network.
 
 # Joint Development Foundation Projects

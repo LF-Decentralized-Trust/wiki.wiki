@@ -10,12 +10,6 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## Online events
 
-* Tuesday, September 29 at 22:00 UTC / 3:00 PDT: [LFDT São Paulo hosts: "Compliance de Ativos Digitais na Prática"](https://www.meetup.com/lfdt-sao-paulo/events/316571924/)
-
-* Wednesday, September 30 at 16:00 UTC / 9:00 PDT: [LFDT Hungary hosts: "ZK Learning Group: Zero Knowledge Bridges"](https://www.meetup.com/lfdt-hungary/events/316302060/)
-
-* Thursday, October 1 at 16:00 UTC / 9:00 PDT: [LFDT San Francisco hosts: "Open Source Climate Accounting: What Exists, What's Missing and Where To Contribute"](https://www.meetup.com/lfdt-sf/events/316185541/)
-
 * Friday, October 2 at 14:00 UTC / 7:00 PDT: [LFDT San Francisco hosts: "Policy-Checked, Attributable, Revocable, Provable AI Agent Authorization"](https://www.meetup.com/lfdt-sf/events/315990301/)
 
 * Tuesday, October 6 at 16:00 UTC / 9:00 PDT: [LFDT San Francisco hosts: "AI × Decentralized Trust: Kickoff of the LFDT AI Working Group"](https://www.meetup.com/lfdt-sf/events/316485550)
@@ -25,6 +19,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 * Wednesday, October 14 at 16:00 UTC / 9:00 PDT: [LFDT San Francisco hosts: "FabricOps: Operating Hyperledger Fabric Networks on Kubernetes"](https://www.meetup.com/lfdt-sf/events/316118514/)
 
 * Thursday, October 15 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts: "LFDT Mentorship: Talent Angels - Pilot Project"](https://www.meetup.com/lfdt-sf/events/316285089/)
+
+* Thursday, October 29 at 17:00 UTC / 10:00 PDT: [LFDT Hungary hosts: "ZK Learning Group: Quantum resistance and ZKP"](https://www.meetup.com/lfdt-hungary/events/316783773/)
 
 * Thursday, November 12 at 15:00 UTC / 8:00 PST: [LFDT San Francisco hosts: "Building Privacy Preserving Token Applications Using Panurus"](https://www.meetup.com/lfdt-sf/events/316571779/)
 

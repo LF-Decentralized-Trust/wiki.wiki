@@ -18,6 +18,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Thursday, October 15 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts: "LFDT Mentorship: Talent Angels - Pilot Project"](https://www.meetup.com/lfdt-sf/events/316285089/)
 
+* Thursday, October 29 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts: "Measuring Ledgers With The Blockchain Decentralisation Index Lab"](https://www.meetup.com/lfdt-sf/events/316859718)
+
 * Thursday, October 29 at 17:00 UTC / 10:00 PDT: [LFDT Hungary hosts: "ZK Learning Group: Quantum resistance and ZKP"](https://www.meetup.com/lfdt-hungary/events/316783773/)
 
 * Thursday, November 12 at 15:00 UTC / 8:00 PST: [LFDT San Francisco hosts: "Building Privacy Preserving Token Applications Using Panurus"](https://www.meetup.com/lfdt-sf/events/316571779/)

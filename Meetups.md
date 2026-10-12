@@ -10,11 +10,11 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## Online events
 
-* Tuesday, October 13 at 16:00 UTC / 9:00 PDT: [LFDT San Francisco hosts: "What PDPP Unlocks: 4 Builders on What They Built, Why It Was Hard, & What Changes Now"](https://www.meetup.com/lfdt-sf/events/316360650)
-
 * Wednesday, October 14 at 16:00 UTC / 9:00 PDT: [LFDT San Francisco hosts: "FabricOps: Operating Hyperledger Fabric Networks on Kubernetes"](https://www.meetup.com/lfdt-sf/events/316118514/)
 
 * Thursday, October 15 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts: "LFDT Mentorship: Talent Angels - Pilot Project"](https://www.meetup.com/lfdt-sf/events/316285089/)
+
+* Wednesday, October 28 at 16:00 UTC / 9:00 PDT: [LFDT San Francisco hosts: "What PDPP Unlocks: 4 Builders on What They Built, Why It Was Hard, & What Changes Now"](https://www.meetup.com/lfdt-sf/events/316360650)
 
 * Thursday, October 29 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts: "Measuring Ledgers With The Blockchain Decentralisation Index Lab"](https://www.meetup.com/lfdt-sf/events/316859718)
 

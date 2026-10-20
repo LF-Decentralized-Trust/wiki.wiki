@@ -22,7 +22,7 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Thursday, November 19 at 16:00 UTC / 9:00 PST: [LFDT Hungary hosts: "ZK Learning Group: ZK Identity, supporting AML/KYC with ZK"](https://www.meetup.com/lfdt-hungary/events/317025022/)
 
-
+* Wednesday, December 9 at 16:00 UTC / 9:00 PST: [LFDT San Francisco hosts: "LFDT Mentorship: Talent Angels - Final Mentorship Presentation"](https://www.meetup.com/lfdt-sf/events/317065270/)
 
 ## Past events
 

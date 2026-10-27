@@ -10,7 +10,7 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## Online events
 
-* Wednesday, October 28 at 16:00 UTC / 9:00 PDT: [LFDT San Francisco hosts: "What PDPP Unlocks: 4 Builders on What They Built, Why It Was Hard, & What Changes Now"](https://www.meetup.com/lfdt-sf/events/316360650)
+* Wednesday, October 28 at 16:00 UTC / 9:00 PDT: [LFDT San Francisco hosts: "What PDPP unlocks: a 30-minute live demo, from Slack to ChatGPT"](https://www.meetup.com/lfdt-sf/events/316360650)
 
 * Thursday, October 29 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts: "Measuring Ledgers With The Blockchain Decentralisation Index Lab"](https://www.meetup.com/lfdt-sf/events/316859718)
 

@@ -10,12 +10,6 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## Online events
 
-* Wednesday, October 28 at 16:00 UTC / 9:00 PDT: [LFDT San Francisco hosts: "What PDPP unlocks: a 30-minute live demo, from Slack to ChatGPT"](https://www.meetup.com/lfdt-sf/events/316360650)
-
-* Thursday, October 29 at 15:00 UTC / 8:00 PDT: [LFDT San Francisco hosts: "Measuring Ledgers With The Blockchain Decentralisation Index Lab"](https://www.meetup.com/lfdt-sf/events/316859718)
-
-* Thursday, October 29 at 17:00 UTC / 10:00 PDT: [LFDT Hungary hosts: "ZK Learning Group: Quantum resistance and ZKP"](https://www.meetup.com/lfdt-hungary/events/316783773/)
-
 * Thursday, November 12 at 15:00 UTC / 8:00 PST: [LFDT San Francisco hosts: "Building Privacy Preserving Token Applications Using Panurus"](https://www.meetup.com/lfdt-sf/events/316571779/)
 
 * Wednesday, November 18 at 15:00 UTC / 8:00 PST: [LFDT San Francisco hosts: "An Architectural Deep Dive into New CLPR (Cross-Ledger Protocol) Lab"](https://www.meetup.com/lfdt-sf/events/316665224/)

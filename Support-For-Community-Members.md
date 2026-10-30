@@ -100,9 +100,11 @@ The following criteria are used by the staff to aid in deciding which requests t
 
 After the event, please submit your expenses within 30 days.
 
-*   Fill out these two [forms](https://drive.google.com/drive/folders/1Z7Ckxvyu8uPpJ3_K3g7JLiH-twDV2fZw?usp=sharing)
+*   Fill out [Linux Foundation expense report](https://docs.google.com/spreadsheets/d/1KUF3GVgr4LsuMBi6o3WhpUi_XIYm7fmQ-ZhXmgGcTiA/copy)
+*   Fill out [Wire Transfer form](https://docs.google.com/document/d/1GfAEY05RgzYvlsx4TJimJu5iTYG9p7qvEMXGIwM6Ajc/edit?tab=t.0)
+
     
-*   Submit the completed forms along with itemized receipts to [community-fund@lfdecentralizedtrust.org](mailto:community-fund@lfdecentralizedtrust.org)
+*   Submit the completed forms along with itemized receipts in PDF format to [community-fund@lfdecentralizedtrust.org](mailto:community-fund@lfdecentralizedtrust.org)
     
 Please note 
 
@@ -110,7 +112,7 @@ Please note 
     
 *   Reimbursements will generally be processed within 30 days.
     
-*   The total reimbursable amount is based on the actuals from submitted itemized receipts and does not exceed $1,500 per domestic trip and $2,000 per international trip.
+*   The total reimbursable amount is based on the actuals from submitted itemized receipts and does not exceed the approved amount and capped at $1,500 per domestic trip and $2,000 per international trip.
 
 **Getting Help**
 

@@ -100,7 +100,7 @@ The following criteria are used by the staff to aid in deciding which requests t
 
 After the event, please submit your expenses within 30 days.
 
-*   Fill out [Linux Foundation expense report](https://docs.google.com/spreadsheets/d/1KUF3GVgr4LsuMBi6o3WhpUi_XIYm7fmQ-ZhXmgGcTiA/copy)
+*   Fill out [Linux Foundation expense report](https://docs.google.com/spreadsheets/d/1KUF3GVgr4LsuMBi6o3WhpUi_XIYm7fmQ-ZhXmgGcTiA/copy): Please use LF Decentralized Trust as the project name, Community Travel Fund as the Job Code, and 6270 as the General Ledger (GL) Code
 *   Fill out [Wire Transfer form](https://docs.google.com/document/d/1GfAEY05RgzYvlsx4TJimJu5iTYG9p7qvEMXGIwM6Ajc/edit?tab=t.0)
 
     

@@ -18,6 +18,10 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Wednesday, December 9 at 16:00 UTC / 9:00 PST: [LFDT San Francisco hosts: "LFDT Mentorship: Talent Angels - Final Mentorship Presentation"](https://www.meetup.com/lfdt-sf/events/317065270/)
 
+* Thursday, December 10 at 16:00 UTC / 9:00 PST: [LFDT Hungary hosts: "ZK Learning Group: Wrap-up 2026, ZK order book matching"](https://www.meetup.com/lfdt-hungary/events/317237690/)
+
+
+
 ## Past events
 
 Recordings of most previous meetups can be found on the [LFDT YouTube channel](https://www.youtube.com/playlist?list=PL0MZ85B_96CEmmy0C6NF52ZCMNcY1Wryf).

@@ -18,9 +18,9 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Wednesday, December 9 at 16:00 UTC / 9:00 PST: [LFDT San Francisco hosts: "LFDT Mentorship: Talent Angels - Final Mentorship Presentation"](https://www.meetup.com/lfdt-sf/events/317065270/)
 
+* Thursday, December 10 at 15:00 UTC / 8:00 PST: [LFDT San Francisco hosts: "Introducing ThunderID: Open Source Identity for Humans, AI Agents, and Machines"](https://www.meetup.com/lfdt-sf/events/317272375/)
+
 * Thursday, December 10 at 16:00 UTC / 9:00 PST: [LFDT Hungary hosts: "ZK Learning Group: Wrap-up 2026, ZK order book matching"](https://www.meetup.com/lfdt-hungary/events/317237690/)
-
-
 
 ## Past events
 

@@ -10,8 +10,6 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## Online events
 
-* Thursday, November 12 at 15:00 UTC / 8:00 PST: [LFDT San Francisco hosts: "Building Privacy Preserving Token Applications Using Panurus"](https://www.meetup.com/lfdt-sf/events/316571779/)
-
 * Wednesday, November 18 at 15:00 UTC / 8:00 PST: [LFDT San Francisco hosts: "An Architectural Deep Dive into New CLPR (Cross-Ledger Protocol) Lab"](https://www.meetup.com/lfdt-sf/events/316665224/)
 
 * Thursday, November 19 at 16:00 UTC / 9:00 PST: [LFDT Hungary hosts: "ZK Learning Group: ZK Identity, supporting AML/KYC with ZK"](https://www.meetup.com/lfdt-hungary/events/317025022/)

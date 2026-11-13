@@ -30,6 +30,10 @@ These Hyperledger projects are in the incubation phase (see the [Project Lifecyc
 
 [CREDEBL](https://github.com/credebl) is an open-source Decentralized Identity & Verifiable Credentials Management Platform that is used to build the Decentralized National Digital ID for [Royal Government of Bhutan](https://www.bhutanndi.com/) & [Papua New Guinea](https://www.biometricupdate.com/202410/papua-new-guinea-advances-digital-id-wallet-and-govt-platform-to-pilot), and [Sovio.id](https://sovio.id/) Platform by AYANWORKS.
 
+[EUDIPLO](https://github.com/EUDIPLO/) is open source, self-hosted middleware for issuing and verifying credentials with European Digital Identity (EUDI) Wallets.
+
+[IBC](https://github.com/lfdt-ibc) is an open source interoperability protocol that lets independent digital ledgers verify and exchange messages and assets directly, without a third-party intermediary.
+
 [Hyperledger Identus](https://github.com/hyperledger-identus/) provides components to develop decentralized identity solutions that adhere to widely recognized self-sovereign identity (SSI) standards. It offers complete DID and verifiable credential functionality and simplifies the complexities of adopting a decentralized identity solution into existing and new workflows.
 
 [Lineth](https://github.com/LFDT-Lineth) is a production-grade, EVM-equivalent zk-rollup stack for Ethereum. It covers the full Layer 2 pipeline. The execution is built on Besu with L2-specific plugins.
@@ -41,6 +45,8 @@ These Hyperledger projects are in the incubation phase (see the [Project Lifecyc
 [Paladin](https://github.com/LFDT-Paladin) is a platform for building programmable privacy preserving tokens on EVM, with integrated client and wallet. Support for several privacy frameworks including ZKP tokens, issuer-backed tokens, and private smart contracts. 
 
 [Panurus](https://github.com/LFDT-Panurus) is building a collection of APIs and services that streamline development for token-based distributed applications. 
+
+[ThunderID](https://github.com/thunder-id) is an open source IAM stack built in Go on open standards, handling identity for humans, AI agents, and machines through fully orchestratable identity flows.
 
 [Web3j](https://github.com/LFDT-web3j) is a highly modular, reactive, type safe Java and Android library for working with Smart Contracts and integrating with clients (nodes) on the Ethereum network.
 

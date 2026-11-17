@@ -28,6 +28,8 @@ These Hyperledger projects are in the incubation phase (see the [Project Lifecyc
 
 [AnonCreds](https://github.com/anoncreds) – short for “Anonymous Credentials”- is the most commonly used Verifiable Credential (VC) format in the world. Ledger agnostic and with a formal open specification, AnonCreds is a VC format that adds important privacy-protecting ZKP (zero-knowledge proof) capabilities to the core VC assurances.
 
+[Chaguar](https://github.com/chaguar) is a distributed ledger technology that unlocks the full spectrum of the digital assets vision. Chaguar brings today’s most popular programming models together on one shared ledger at unprecedented scale, preserving security, speed, and transparency as we move into the post-quantum era.)
+
 [CREDEBL](https://github.com/credebl) is an open-source Decentralized Identity & Verifiable Credentials Management Platform that is used to build the Decentralized National Digital ID for [Royal Government of Bhutan](https://www.bhutanndi.com/) & [Papua New Guinea](https://www.biometricupdate.com/202410/papua-new-guinea-advances-digital-id-wallet-and-govt-platform-to-pilot), and [Sovio.id](https://sovio.id/) Platform by AYANWORKS.
 
 [EUDIPLO](https://github.com/EUDIPLO/) is open source, self-hosted middleware for issuing and verifying credentials with European Digital Identity (EUDI) Wallets.

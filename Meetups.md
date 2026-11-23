@@ -10,8 +10,6 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## Online events
 
-* Thursday, November 19 at 16:00 UTC / 9:00 PST: [LFDT Hungary hosts: "ZK Learning Group: ZK Identity, supporting AML/KYC with ZK"](https://www.meetup.com/lfdt-hungary/events/317025022/)
-
 * Tuesday, December 1 at 16:00 UTC / 9:00 PST: [LFDT San Francisco hosts: "Hyperledger Fabric for Aerospace Part Traceability: A Doctoral Research Overview"](https://www.meetup.com/lfdt-sf/events/317315311/)
 
 * Tuesday, December 8 at 16:00 UTC / 9:00 PST: [LFDT San Francisco hosts: "Talk to EUDI Wallets Without Reading 1,400 Pages of Specs"](https://www.meetup.com/lfdt-sf/events/317415397/)

@@ -20,6 +20,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Thursday, December 10 at 16:00 UTC / 9:00 PST: [LFDT Hungary hosts: "ZK Learning Group: Wrap-up 2026, ZK order book matching"](https://www.meetup.com/lfdt-hungary/events/317237690/)
 
+* Thursday, December 10 at 22:00 UTC / 2:00 PST: [LFDT Brazil Chapter hosts:"Ethereum pós-quântico"](https://www.meetup.com/lfdt-sao-paulo/events/317586164/)
+
 * Tuesday, January 19 at 22:00 UTC / 2:00 PST: [LFDT San Francisco hosts: "VC Profile Validator: A Lightweight, Portable, Profile-Driven Validation Engine"](https://www.meetup.com/lfdt-sf/events/317570564/)
 
 * Tuesday, January 26 at 15:00 UTC / 8:00 PST: [LFDT San Francisco hosts: "Who Governs Blockchains? Decentralisation Across the Five-Stage Proposal Lifecycle of Bitcoin, Ethereum and Cardano"](https://www.meetup.com/lfdt-sf/events/317415642/)

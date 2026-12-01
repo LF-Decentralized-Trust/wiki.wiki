@@ -38,6 +38,8 @@ These Hyperledger projects are in the incubation phase (see the [Project Lifecyc
 
 [Hyperledger Identus](https://github.com/hyperledger-identus/) provides components to develop decentralized identity solutions that adhere to widely recognized self-sovereign identity (SSI) standards. It offers complete DID and verifiable credential functionality and simplifies the complexities of adopting a decentralized identity solution into existing and new workflows.
 
+[Iguazu](https://github.com/LFDT-Iguazu) is a BlockDAG distributed ledger with Proof-of-Stake ordering, EVM compatibility, and low validator hardware requirements. An LFDT incubating project.
+
 [Lineth](https://github.com/LFDT-Lineth) is a production-grade, EVM-equivalent zk-rollup stack for Ethereum. It covers the full Layer 2 pipeline. The execution is built on Besu with L2-specific plugins.
 
 [Lockness](https://github.com/LFDT-Lockness) aims to establish a new open source ecosystem focused on key management and digital signature protocols, including technologies like Multi-Party Computation (MPC), Threshold Signature Schemes (TSS), Hardware Security Modules (HSM) and other state-of-the-art protocols in public key cryptography and cryptographic modules.

@@ -10,8 +10,6 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## Online events
 
-* Tuesday, December 1 at 16:00 UTC / 9:00 PST: [LFDT San Francisco hosts: "Hyperledger Fabric for Aerospace Part Traceability: A Doctoral Research Overview"](https://www.meetup.com/lfdt-sf/events/317315311/)
-
 * Tuesday, December 8 at 16:00 UTC / 9:00 PST: [LFDT San Francisco hosts: "Talk to EUDI Wallets Without Reading 1,400 Pages of Specs"](https://www.meetup.com/lfdt-sf/events/317415397/)
 
 * Wednesday, December 9 at 16:00 UTC / 9:00 PST: [LFDT San Francisco hosts: "LFDT Mentorship: Talent Angels - Final Mentorship Presentation"](https://www.meetup.com/lfdt-sf/events/317065270/)
@@ -23,6 +21,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 * Thursday, December 10 at 22:00 UTC / 2:00 PST: [LFDT Brazil Chapter hosts:"Ethereum pós-quântico"](https://www.meetup.com/lfdt-sao-paulo/events/317586164/)
 
 * Tuesday, January 19 at 22:00 UTC / 2:00 PST: [LFDT San Francisco hosts: "VC Profile Validator: A Lightweight, Portable, Profile-Driven Validation Engine"](https://www.meetup.com/lfdt-sf/events/317570564/)
+
+* Wednesday, January 20 at 15:00 UTC / 8:00 PST: [LFDT San Francisco hosts: "Blockchain Privacy for Institutions"](https://www.meetup.com/lfdt-sf/events/317704567/)
 
 * Tuesday, January 26 at 15:00 UTC / 8:00 PST: [LFDT San Francisco hosts: "Who Governs Blockchains? Decentralisation Across the Five-Stage Proposal Lifecycle of Bitcoin, Ethereum and Cardano"](https://www.meetup.com/lfdt-sf/events/317415642/)
 

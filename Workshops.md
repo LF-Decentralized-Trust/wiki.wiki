@@ -2,7 +2,7 @@ Workshops are in depth technical events that show you how to get started using a
 
 ### Upcoming Workshops
 
-* More events coming soon
+* ["Ethereum pós-quântico"](https://www.meetup.com/lfdt-sao-paulo/events/317586164/) on Thursday, December 10 at 22:00 UTC / 2:00 PST
 
 ### Completed Workshops
 

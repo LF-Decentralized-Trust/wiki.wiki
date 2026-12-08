@@ -10,8 +10,6 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 ## Online events
 
-* Tuesday, December 8 at 16:00 UTC / 9:00 PST: [LFDT San Francisco hosts: "Talk to EUDI Wallets Without Reading 1,400 Pages of Specs"](https://www.meetup.com/lfdt-sf/events/317415397/)
-
 * Wednesday, December 9 at 16:00 UTC / 9:00 PST: [LFDT San Francisco hosts: "LFDT Mentorship: Talent Angels - Final Mentorship Presentation"](https://www.meetup.com/lfdt-sf/events/317065270/)
 
 * Thursday, December 10 at 15:00 UTC / 8:00 PST: [LFDT San Francisco hosts: "Introducing ThunderID: Open Source Identity for Humans, AI Agents, and Machines"](https://www.meetup.com/lfdt-sf/events/317272375/)
@@ -25,6 +23,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 * Wednesday, January 20 at 15:00 UTC / 8:00 PST: [LFDT San Francisco hosts: "Blockchain Privacy for Institutions"](https://www.meetup.com/lfdt-sf/events/317704567/)
 
 * Tuesday, January 26 at 15:00 UTC / 8:00 PST: [LFDT San Francisco hosts: "Who Governs Blockchains? Decentralisation Across the Five-Stage Proposal Lifecycle of Bitcoin, Ethereum and Cardano"](https://www.meetup.com/lfdt-sf/events/317415642/)
+
+* Wednesday, January 27 at 15:00 UTC / 8:00 PST: [LFDT San Francisco hosts: "Decision Receipts for AI Agents: Proving What an Agent Did, After the Fact"](https://www.meetup.com/lfdt-sf/events/317752483/)
 
 ## Past events
 

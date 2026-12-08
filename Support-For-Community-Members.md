@@ -15,7 +15,7 @@ This section provides details about what resources are available for maintainers
 | [Calls on the community calendar](https://zoom-lfx.platform.linuxfoundation.org/meetings/lf-decentralized-trust?view=week) | Optional | Yes | Yes |
 | [Mailing list](https://lists.lfdecentralizedtrust.org/) | Optional | Optional | Optional |
 | Paid Tooling (see below for more) | Yes (with some restrictions at the discretion of LFDT staff) | Yes | Yes |
-| [Free Copilot access](https://docs.releng.linuxfoundation.org/en/latest/github-copilot-access.html) | No | No | Yes |
+| [Free Copilot Enterprise access](https://docs.releng.linuxfoundation.org/en/latest/github-copilot-access.html) | No | No | Yes |
 | [License scanning](https://www.linuxfoundation.org/blog/blog/license-scanning-compliance-foss-projects) | At discretion of LFDT staff | Yes | Yes |
 | **Marketing** |
 | Access to LFDT's channels (social, newsletters, blogs, meetups, etc) | Yes (with some restrictions at the discretion of the Marketing lead) | Yes | Yes |

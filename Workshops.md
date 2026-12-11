@@ -2,12 +2,13 @@ Workshops are in depth technical events that show you how to get started using a
 
 ### Upcoming Workshops
 
-* ["Ethereum pós-quântico"](https://www.meetup.com/lfdt-sao-paulo/events/317586164/) on Thursday, December 10 at 22:00 UTC / 2:00 PST
+
 
 ### Completed Workshops
 
 We've run previous workshops for a number of projects including Besu, Hyperledger Cacti, Hyperledger FireFly, Hyperledger Identus, Web3j and more. [Recordings of all of the past workshops](https://www.youtube.com/playlist?list=PL0MZ85B_96CEe44MIz7C89OXGkrm4zPok) are on the LF Decentralized Trust YouTube channel. Note that information about projects in older workshops may no longer be current with the latest development of those projects, so we recommend that you check out the projects' Github repos for the most up to date information.
 
+* ["Ethereum pós-quântico"](https://www.youtube.com/watch?v=75x1CLqQHqI) on Thursday, December 10, 2026
 * [Lineth Technical Deep Dive: Inside the Production-Grade ZK Rollup Stack](https://www.youtube.com/watch?v=ojrZpINqlQQ) on Wednesday, July 8, 2026
 * [Lineth Overview and Use Cases: Inside the Production-Grade ZK Rollup Stack](https://youtube.com/live/Um8ASBmLKrg) on Wednesday, June 10, 2026
 * [CREDEBL For Decentralized Identity and Verifiable Credentials Workshop](https://www.youtube.com/watch?v=PHXTL0Ve3qw) on Wednesday, February 18, 2026

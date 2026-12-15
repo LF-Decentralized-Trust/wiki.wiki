@@ -14,6 +14,9 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Wednesday, January 20 at 15:00 UTC / 8:00 PST: [LFDT San Francisco hosts: "Blockchain Privacy for Institutions"](https://www.meetup.com/lfdt-sf/events/317704567/)
 
+* Thursday, January 21 at 16:00 UTC / 9:00 PST: [LFDT Hungary hosts: "Post Quantum Cryptography Learning Group: Kickoff
+"](https://www.meetup.com/lfdt-hungary/events/317788597/)
+
 * Tuesday, January 26 at 15:00 UTC / 8:00 PST: [LFDT San Francisco hosts: "Who Governs Blockchains? Decentralisation Across the Five-Stage Proposal Lifecycle of Bitcoin, Ethereum and Cardano"](https://www.meetup.com/lfdt-sf/events/317415642/)
 
 * Wednesday, January 27 at 15:00 UTC / 8:00 PST: [LFDT San Francisco hosts: "Decision Receipts for AI Agents: Proving What an Agent Did, After the Fact"](https://www.meetup.com/lfdt-sf/events/317752483/)

@@ -15,7 +15,7 @@ This section provides details about what resources are available for maintainers
 | [Calls on the community calendar](https://zoom-lfx.platform.linuxfoundation.org/meetings/lf-decentralized-trust?view=week) | Optional | Yes | Yes |
 | [Mailing list](https://lists.lfdecentralizedtrust.org/) | Optional | Optional | Optional |
 | [Project and community metrics](https://insights.linuxfoundation.org/) | Yes | Yes | Yes |
-| [Free Copilot Enterprise access](https://docs.releng.linuxfoundation.org/en/latest/github-copilot-access.html) | No | No | Yes |
+| [Free Copilot Enterprise access](https://docs.releng.linuxfoundation.org/en/latest/github-copilot-access.html) | No | No | [Yes](https://github.com/LFDT-way/maintainer-comms/discussions/1) |
 | [License scanning](https://www.linuxfoundation.org/blog/blog/license-scanning-compliance-foss-projects) | At discretion of LFDT staff | Yes | Yes |
 | Paid Tooling (see below for more) | Yes (with some restrictions at the discretion of LFDT staff) | Yes (with some restrictions at the discretion of LFDT staff) | Yes (with some restrictions at the discretion of LFDT staff) |
 | **Marketing** |
@@ -124,11 +124,8 @@ Please direct any questions to [community-fund@lfdecentralizedtrust.org](mailto:
 
 LFDT does not provide funding for projects, but we do want to help developers identify funding opportunities that may support their efforts. This section contains links to potential funding opportunities that may be relevant to projects and labs in the community.  The Linux Foundation is not directly involved in or responsible for any of these programs.
 
-* [Gitcoin Grants](https://grants.gitcoin.co/) – Gitcoin is focusing further on supporting Open Source Software, supporting both early stage and more mature builders across the Ethereum ecosystem.
 * [GitHub Accelerator](https://accelerator.github.com/) - The future of open source depends on critical funding and curriculum to build durable and sustainable projects, GitHub Accelerator aims to propel new careers and companies for today and tomorrow by providing funding, mentorship, and support to help builders focus on their projects and take it to the next level.
-* [GitHub Fund](https://docs.google.com/forms/d/e/1FAIpQLSds7V3j0GcAGtC5ThW15jB8wFGZNE1_o0YzuACl1XP1rXnGmQ/viewform) - Our investments will create new paths to grow open source companies and careers, and accelerate paradigm shifting technologies. We expect to invest somewhere between 8-10 innovative startups, on pace with last year, with a focus on AI, security, infrastructure, and DevOps. We are excited by the trends we are seeing with Generative AI, LLM, AI-powered developer tools, and security.
 * [GitHub Sponsors ](https://github.com/sponsors)- Sponsor the open source software your team has built its business on. Fund the projects that make up your software supply chain to improve its performance, reliability, and stability.
-* [Hedera Grants and Accelerators](https://hedera.com/ecosystem/grants-accelerators) – The Hedera ecosystem offers supportive grant programs and accelerators.
 * [Interledger Foundation Grants](https://interledger.org/financial-services) – Interledger provides grant opportunities to help organizations join Interledger, the global payments network for inclusive digital financial service providers.
 * [Project Catalyst](https://projectcatalyst.io/) – At the start of each funding round, the Cardano community proposes ideas that solve challenges within the blockchain ecosystem and the wider world. The community then evaluates and votes on which technical, business, creative, and community projects will receive funding.
 * [Stellar Grants and Funding](https://stellar.org/grants-and-funding) – The Stellar Development Foundation offers grants and funding to projects building on and contributing to the growth of both the Stellar network and Soroban, Stellar’s native smart contracts platform.
@@ -143,8 +140,8 @@ Our tool list is as follows:
 
 In order to help projects that may be looking to get started with using tooling/services, we offer the following general recommendations.  They don't necessarily work for every project, but they should be optimal for most projects.
 
-* Technical Documentation: use markdown, GitHub pages, and [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/).
-* Informal documentation and details (e.g. meeting notes, meeting agendas, long-term planning documentation, etc.):  use the wiki (i.e. Confluence).
+* Technical Documentation: use markdown, GitHub pages, and [Zensical](https://zensical.org/docs/get-started/).
+* Informal documentation and details (e.g. meeting notes, meeting agendas, long-term planning documentation, etc.): use a GitHub wiki.
 * CI: use GitHub Actions.  
 * Artifact Storage: Use GitHub packages.
 * Communication: Use Discord, unless it is blocked in your country.
@@ -173,24 +170,6 @@ These are tools or services that we have no imminent plans to change, but would 
 * ReadTheDocs pro
   * Recommendation:  use GitHub pages.
   * Why future in question:  it's very difficult to manage and doesn't offer enough upside compared to just using GitHub pages..
-* Confluence
-  * Recommendation:  We don't have a current recommendation; this is more of a cautionary note–see below.
-  * Why future in question:  due to licensing issues, the LF as a whole may move away from Confluence which would obviously affect us.  We just wanted to warn everyone that this might be a possibility.
-* MKDOCS
-  * Background:  Hyperledger sponsors [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/), used by Besu, but available to all projects and labs.  
-  * Recommendation: use "plain" markdown + Github pages.  We are aware that MKDOCS is essentially a markdown + Github pages solution with better looking output.  We don't want to explicitly discourage people from using this–if enough projects wanted to use it, we would probably be happy to support it long-term.
-  * Why future in question:  not enough projects use it to justify the cost and management overhead.  This might make you more inclined to use it than some of the other things in this category, which is fine!
-
-**Legacy**
-
-We are supporting the projects that are currently using the tools but not rolling these out to new tools because there are better alternatives now.  Please don't start using these!
-
-* JIRA
-  * Current Situation: Almost no current projects use Jira.
-  * Recommendation: Use Github issues.  We can offer help exporting Jira issues and importing them.
-* Azure
-  * Current Situation: Fabric still uses Azure, although in a very limited way.  
-  * Recommendation: Use Github actions (GHA); GHA is on the path to obtaining feature parity with AZP and when this happens AZP will no longer be supported.
 
 **Currently Unsupported/Unfunded**
 

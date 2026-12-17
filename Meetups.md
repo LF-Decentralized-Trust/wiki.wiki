@@ -19,6 +19,8 @@ We have an active community of meetup organizers and you're welcome to attend an
 
 * Tuesday, January 26 at 15:00 UTC / 8:00 PST: [LFDT San Francisco hosts: "Who Governs Blockchains? Decentralisation Across the Five-Stage Proposal Lifecycle of Bitcoin, Ethereum and Cardano"](https://www.meetup.com/lfdt-sf/events/317415642/)
 
+* Wednesday, January 27 at 15:00 UTC / 8:00 PST: [LFDT San Francisco hosts: "A privacy and access-control gateway for EVM permissioned networks"](https://www.meetup.com/lfdt-sf/events/317864316)
+
 * Wednesday, January 27 at 15:00 UTC / 8:00 PST: [LFDT San Francisco hosts: "Decision Receipts for AI Agents: Proving What an Agent Did, After the Fact"](https://www.meetup.com/lfdt-sf/events/317752483/)
 
 ## Past events
